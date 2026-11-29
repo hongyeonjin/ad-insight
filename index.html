@@ -102,8 +102,10 @@ section{padding-block:14vh 6vh}
 .k svg{width:100%;height:44px;display:block;margin-top:8px}
 .sub{margin:56px 0 18px;font-size:1.2rem}.sub small{color:var(--muted);font-weight:400;font-size:.85rem;margin-left:8px}
 .delta{font-family:var(--mono);font-size:.78rem;margin-left:8px}
-.src{display:inline-block;margin-left:12px;padding:3px 10px;border-radius:99px;background:#ff0033;color:#fff;font-size:.72rem;font-weight:700;vertical-align:middle}
+.src{display:inline-block;width:fit-content;align-self:flex-start;margin:6px 0 0;padding:3px 10px;border-radius:99px;background:#ff0033;color:#fff;font-size:.72rem;font-weight:700;vertical-align:middle}
 .plat{position:absolute;top:10px;right:10px;padding:3px 8px;border-radius:99px;background:#ff0033;color:#fff;font-size:.68rem;font-weight:700;font-family:var(--mono)}
+.ig .thumb{aspect-ratio:1/1;display:grid;place-items:center;color:var(--muted);font-family:var(--mono);font-size:.8rem}
+.ig .plat{background:linear-gradient(90deg,#f58529,#dd2a7b,#8134af)}
 .empty{border:1px dashed var(--line);border-radius:18px;padding:28px;color:var(--muted)}
 
 footer{padding-block:10vh 8vh;color:var(--muted);font-size:.85rem;line-height:1.7;border-top:1px solid var(--line)}
@@ -163,6 +165,11 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 <section class="gut">
   <div class="sh"><span class="mono num">06 / Creators</span><span class="src">출처 · YouTube</span><h2>Real reviews<small>사람들이 직접 찾아본 리뷰 영상</small></h2><p>"광고❌", "내돈내산" 같은 크리에이터 영상 중 조회수 상위예요.</p></div>
   <div class="grid" id="creators"></div>
+</section>
+
+<section class="gut" id="ig-sec" hidden>
+  <div class="sh"><span class="mono num">07 / Instagram</span><span class="src" style="background:linear-gradient(90deg,#f58529,#dd2a7b,#8134af)">출처 · Instagram</span><h2>Hot on feed<small>인스타 해시태그 인기 게시물</small></h2><p>#스킨케어추천 같은 해시태그 인기 게시물을 좋아요·댓글 순으로 보여줘요. 인스타는 조회수를 주지 않아요.</p></div>
+  <div class="grid" id="ig"></div>
 </section>
 
 <footer class="gut">
@@ -248,6 +255,14 @@ function render(d) {
   }).join("") : "";
 
   document.getElementById("top").innerHTML = ads.slice(0, 16).map((v, i) => card(v, i)).join("") || empty("광고가 아직 없어요.");
+  const ig = d.instagram || [];
+  document.getElementById("ig-sec").hidden = !ig.length;
+  document.getElementById("ig").innerHTML = ig.slice(0, 16).map((p, i) => `<a class="ad ig" href="${esc(p.link || "")}" target="_blank" rel="noopener">
+    <div class="thumb">${p.image ? `<img loading="lazy" src="${esc(p.image)}" alt="" onerror="this.remove()">` : (p.type === "VIDEO" ? "릴스" : "")}
+      <span class="rank">${String(i + 1).padStart(2, "0")}</span><span class="plat">Instagram</span></div>
+    <div class="body"><span class="t">${esc(p.caption)}</span><span class="c">#${esc(p.hashtags.join(" #"))} · ${p.published}</span>
+      <div class="stats"><span>좋아요 <b>${p.likes == null ? "숨김" : fmt(p.likes)}</b></span><span>댓글 <b>${fmt(p.comments)}</b></span></div>
+      <div class="tags">${p.tags.map(t => `<span class="tag" data-k="${t}">${t}</span>`).join("")}</div></div></a>`).join("");
   document.getElementById("creators").innerHTML = creators.slice(0, 8).map((v, i) => card(v, i)).join("") || empty("리뷰 영상이 아직 없어요.");
 }
 

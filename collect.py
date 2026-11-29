@@ -168,6 +168,38 @@ def ad_keywords(videos, previous):
     return rows
 
 
+# ---------------- Instagram (Graph API hashtag search, free) ----------------
+# Instagram allows 30 different hashtags per 7 days, so keep this list short.
+IG_HASHTAGS = ["스킨케어추천", "화장품추천", "선크림추천", "쿠션추천", "올리브영추천", "립추천"]
+GRAPH = "https://graph.facebook.com/v21.0/"
+
+
+def collect_instagram(token, ig_user):
+    posts = {}
+    for tag in IG_HASHTAGS:
+        q = urllib.parse.urlencode({"user_id": ig_user, "q": tag, "access_token": token})
+        found = get_json(GRAPH + "ig_hashtag_search?" + q).get("data", [])
+        if not found:
+            continue
+        q = urllib.parse.urlencode({
+            "user_id": ig_user, "limit": 50, "access_token": token,
+            "fields": "id,caption,media_type,media_url,permalink,timestamp,like_count,comments_count",
+        })
+        for m in get_json(GRAPH + found[0]["id"] + "/top_media?" + q).get("data", []):
+            cap = m.get("caption", "")
+            if not HANGUL.search(cap):
+                continue
+            p = posts.setdefault(m["id"], {
+                "id": m["id"], "caption": cap[:200], "type": m.get("media_type"),
+                "image": m.get("media_url") if m.get("media_type") != "VIDEO" else None,
+                "link": m.get("permalink"), "published": m.get("timestamp", "")[:10],
+                "likes": m.get("like_count"), "comments": m.get("comments_count", 0),
+                "hashtags": [], "tags": tags_for(cap),
+            })
+            p["hashtags"].append(tag)
+    return sorted(posts.values(), key=lambda p: -((p["likes"] or 0) + (p["comments"] or 0) * 3))
+
+
 # ---------------- Naver blog mentions (developers.naver.com search API, free) ----------------
 def naver_blog_mentions(cid, secret, previous):
     """Blog posts written in the last 7 days that mention each keyword."""
@@ -245,6 +277,13 @@ def main():
         except Exception as e:
             print("Naver blog search failed:", e)
 
+    instagram = []
+    if os.environ.get("IG_TOKEN") and os.environ.get("IG_USER_ID"):
+        try:
+            instagram = collect_instagram(os.environ["IG_TOKEN"], os.environ["IG_USER_ID"])
+        except Exception as e:
+            print("Instagram failed:", e)
+
     HISTORY.mkdir(parents=True, exist_ok=True)
     snapshot = {"date": TODAY, "videos": videos, "blog": blog}
     (HISTORY / f"{TODAY}.json").write_text(json.dumps(snapshot, ensure_ascii=False), encoding="utf-8")
@@ -256,6 +295,7 @@ def main():
         "trends": trends,
         "ad_keywords": ad_keywords(videos, previous),
         "blog": blog,
+        "instagram": instagram[:24],
         "queries": QUERIES,
     }
     (DATA / "latest.json").write_text(json.dumps(latest, ensure_ascii=False, indent=1), encoding="utf-8")
