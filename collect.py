@@ -32,7 +32,7 @@ KEYWORDS = [
 
 # Style rules: a video gets every tag whose words appear in its title or description.
 STYLE_RULES = {
-    "스타 모델": ["×", " x ", " X ", "와 함께", "모델", "앰버서더", "@"],
+    "스타 모델": ["×", " x ", " X ", "와 함께", "앰버서더", "모델 ", "의 PICK", "추천하는"],
     "제약·더마": ["약국", "제약", "더마", "의약품", "피부과", "임상", "derma"],
     "성분·기술": ["PDRN", "세라마이드", "레티놀", "펩타이드", "콜라겐", "엑소좀",
                "나이아신", "시카", "히알루론", "비타민", "테크놀로지", "특허"],
@@ -41,6 +41,7 @@ STYLE_RULES = {
 }
 NOT_AD = ["광고❌", "광고 X", "광고X", "광고 x", "내돈내산", "광고아님", "노광고", "NO광고", "No 광고"]
 AD_MAX_SECONDS = 75
+HANGUL = re.compile(r"[\uac00-\ud7a3]")
 
 
 def get_json(url, data=None, headers=None):
@@ -83,6 +84,9 @@ def yt_videos(key, ids):
             sn, st = v["snippet"], v.get("statistics", {})
             text = sn.get("title", "") + "\n" + sn.get("description", "")
             dur = seconds(v.get("contentDetails", {}).get("duration"))
+            # Korean-market only: keep videos whose title or channel has Hangul.
+            if not HANGUL.search(sn.get("title", "") + sn.get("channelTitle", "")):
+                continue
             is_ad = dur <= AD_MAX_SECONDS and not any(w in text for w in NOT_AD)
             out[v["id"]] = {
                 "id": v["id"],
