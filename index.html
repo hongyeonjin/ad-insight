@@ -6,127 +6,139 @@
 <title>Beauty Ad Insight</title>
 <meta name="description" content="매주 자동으로 모으는 국내 뷰티 광고 트렌드 보드">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=JetBrains+Mono:wght@400&display=swap">
 <style>
-/* Dark stage, oversized display type, acid + blush accents. Motion carries the hierarchy. */
+/* White gallery wall, black type, one indigo spotlight. Light display weights; color only where data lives. */
 :root{
-  --bg:#0d0c0e; --bg2:#161418; --card:#1c1a1f; --fg:#f4f0f2; --muted:#9a929d; --line:#2c2830;
-  --pink:#ff7eb6; --lime:#c6f432; --lilac:#b9a4ff; --orange:#ff9b52;
-  --display:"Space Grotesk","Pretendard Variable",Pretendard,system-ui,sans-serif;
-  --sans:"Pretendard Variable",Pretendard,system-ui,-apple-system,sans-serif;
+  --bg:#ffffff; --bg2:#f4f4f4; --card:#ffffff; --fg:#000000; --muted:#595959; --line:#e2e2e2;
+  --accent:#4d49fc; --up:#13814b; --down:#d4332f;
+  --lime-wash:#e4ff97; --lilac:#c4baff; --blush:#ffc9c1; --aqua:#c7f8fb; --mist:#e2e2e2;
+  --display:"Inter","Pretendard Variable",Pretendard,system-ui,sans-serif;
+  --sans:"Inter","Pretendard Variable",Pretendard,system-ui,-apple-system,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
-  color-scheme:dark;
+  --shadow-xl:rgba(0,0,0,.1) 0 24px 70px 0;
+  color-scheme:light;
 }
 *{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);-webkit-font-smoothing:antialiased;letter-spacing:-.01em;word-break:keep-all}
+html,body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-feature-settings:"kern";-webkit-font-smoothing:antialiased;letter-spacing:-.007em;word-break:keep-all}
 body{overflow-x:hidden}
 a{color:inherit}
-.gut{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
-.mono{font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase}
+.gut{padding-left:max(24px,env(safe-area-inset-left));padding-right:max(24px,env(safe-area-inset-right));max-width:1248px;margin-inline:auto}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 
 /* HERO */
-.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:4vh;padding-block:12vh 8vh;position:relative;overflow:hidden;z-index:0;isolation:isolate}
-.hero .mono{color:var(--lime)}
-.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(3rem,11vw,10.5rem);line-height:.88;letter-spacing:-.04em;margin:0;text-transform:uppercase}
-.hero h1 .line{display:block;overflow:hidden}
+.hero{min-height:92svh;display:flex;flex-direction:column;justify-content:center;gap:32px;padding-block:120px 80px;position:relative;z-index:0;isolation:isolate}
+.hero h1{font-family:var(--display);font-weight:320;font-size:clamp(3rem,8vw,6.5rem);line-height:1.02;letter-spacing:-.035em;margin:0}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
 .hero h1 .line span{display:inline-block}
-.hero h1 .pink{color:var(--pink)}
-.hero .kr{font-size:clamp(1rem,2vw,1.35rem);color:var(--muted);max-width:36ch;margin:0;line-height:1.5}
-.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none;z-index:-1}
-.b1{width:42vw;height:42vw;background:var(--pink);right:-12vw;top:-10vw}
-.b2{width:30vw;height:30vw;background:var(--lilac);right:18vw;bottom:-14vw;opacity:.35}
-.counters{display:flex;gap:clamp(24px,5vw,72px);flex-wrap:wrap}
-.counter b{display:block;font-family:var(--display);font-size:clamp(2.2rem,5vw,4rem);line-height:1;font-variant-numeric:tabular-nums}
-.counter span{color:var(--muted);font-size:.9rem}
-.scrollhint{position:absolute;bottom:4vh;left:max(20px,env(safe-area-inset-left));color:var(--muted)}
+.hero h1 .pink{color:var(--accent)}
+.hero .kr{font-size:clamp(1.05rem,1.6vw,1.25rem);font-weight:400;color:var(--muted);max-width:38ch;margin:0;line-height:1.45}
+.collage{position:absolute;right:max(24px,env(safe-area-inset-right));top:50%;width:min(46vw,560px);height:min(60vh,560px);translate:0 -50%;z-index:-1}
+.collage img{position:absolute;width:58%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;box-shadow:var(--shadow-xl);background:var(--bg2)}
+@media (max-width:900px){.collage{display:none}}
+.counters{display:flex;gap:16px;flex-wrap:wrap}
+.counter{background:var(--card);border-radius:16px;box-shadow:var(--shadow-xl);padding:20px 24px;min-width:160px}
+.counter b{display:block;font-family:var(--display);font-weight:320;font-size:clamp(2.2rem,4vw,3.5rem);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.counter span{color:var(--muted);font-size:14px;display:block;margin-top:8px}
+.scrollhint{position:absolute;bottom:32px;left:max(24px,env(safe-area-inset-left))}
 
 /* MARQUEE */
-.marquee{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding-block:14px;background:var(--bg2)}
+.marquee{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding-block:16px;background:var(--bg)}
 .marquee .track{display:inline-flex;gap:56px;will-change:transform}
 .marquee .logo{display:inline-flex;align-items:center;gap:10px}
-.marquee .logo img{width:28px;height:28px;border-radius:50%;object-fit:cover;background:#fff;flex:none}
-.marquee span{font-family:var(--display);font-size:1.15rem;font-weight:600;letter-spacing:-.01em}
-.marquee .logo > span{color:var(--fg);text-transform:none}
+.marquee .logo img{width:28px;height:28px;border-radius:50%;object-fit:cover;background:#fff;border:1px solid var(--line);flex:none}
+.marquee span{font-family:var(--display);font-size:18px;font-weight:450;letter-spacing:-.01em;color:var(--fg)}
 
 /* SECTION HEADERS */
-section{padding-block:14vh 6vh}
-.sh{display:flex;flex-direction:column;gap:12px;margin-bottom:6vh}
-.sh .num{color:var(--pink)}
-.sh h2{font-family:var(--display);font-weight:700;font-size:clamp(2.2rem,6.5vw,6rem);line-height:.92;letter-spacing:-.035em;margin:0;text-transform:uppercase}
-.sh h2 small{display:block;font-family:var(--sans);font-size:clamp(1rem,1.6vw,1.25rem);letter-spacing:-.02em;text-transform:none;color:var(--fg);font-weight:600;margin-top:14px}
-.sh p{color:var(--muted);margin:0;max-width:56ch;line-height:1.6}
-
-/* HORIZONTAL RAIL */
+section{padding-block:120px 0}
+.sh{display:flex;flex-direction:column;gap:14px;margin-bottom:48px}
+.sh .num{color:var(--muted)}
+.sh h2{font-family:var(--display);font-weight:320;font-size:clamp(2.4rem,5vw,3.5rem);line-height:1.1;letter-spacing:-.025em;margin:0}
+.sh h2 small{display:block;font-family:var(--sans);font-size:clamp(1.05rem,1.5vw,1.25rem);letter-spacing:-.01em;color:var(--fg);font-weight:480;margin-top:12px}
+.sh p{color:var(--muted);margin:0;max-width:60ch;line-height:1.45;font-size:16px}
 
 /* CARD */
-.ad{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:border-color .25s,translate .25s}
-.ad:hover,.ad:focus-visible{border-color:var(--lime);translate:0 -4px;outline:none}
+.ad{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:border-color .25s,translate .25s}
+.ad:hover,.ad:focus-visible{border-color:var(--fg);translate:0 -4px;outline:none}
 .thumb{position:relative;aspect-ratio:16/9;background:var(--bg2);overflow:hidden}
 .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
-.ad:hover .thumb img{transform:scale(1.06)}
-.rank{position:absolute;left:12px;top:10px;font-family:var(--display);font-weight:700;font-size:2.4rem;line-height:1;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6)}
-.gain{position:absolute;right:10px;bottom:10px;background:var(--lime);color:#111;font-family:var(--mono);font-size:.78rem;padding:3px 8px;border-radius:99px}
-.ad .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
-.ad .t{font-weight:600;font-size:.95rem;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.ad .c{color:var(--muted);font-size:.8rem}
-.stats{display:flex;gap:14px;font-family:var(--sans);font-variant-numeric:tabular-nums;letter-spacing:-.01em;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
-.stats b{color:var(--fg);font-weight:500}
-.tags{display:flex;gap:6px;flex-wrap:wrap}
-.tag{font-size:.72rem;border:1px solid var(--line);border-radius:99px;padding:2px 9px;color:var(--fg)}
-.tag[data-k="스타 모델"]{border-color:var(--pink);color:var(--pink)}
-.tag[data-k="제약·더마"]{border-color:var(--lilac);color:var(--lilac)}
-.tag[data-k="성분·기술"]{border-color:var(--lime);color:var(--lime)}
-.tag[data-k="제형·무드"]{border-color:var(--orange);color:var(--orange)}
+.ad:hover .thumb img{transform:scale(1.04)}
+.rank{position:absolute;left:12px;top:10px;font-family:var(--display);font-weight:500;font-size:13px;line-height:1;color:var(--fg);background:#fff;border-radius:8px;padding:5px 8px}
+.gain{position:absolute;right:10px;bottom:10px;background:var(--accent);color:#fff;font-size:12px;font-weight:600;padding:4px 10px;border-radius:50px}
+.ad .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.ad .t{font-weight:520;font-size:16px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ad .c{color:var(--muted);font-size:13px}
+.stats{display:flex;gap:14px;font-variant-numeric:tabular-nums;font-size:13px;color:var(--muted);flex-wrap:wrap}
+.stats b{color:var(--fg);font-weight:520}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.tag{font-size:12px;border-radius:8px;padding:3px 8px;color:var(--fg);background:var(--bg2)}
+.tag[data-k="스타 모델"]{background:var(--blush)}
+.tag[data-k="제약·더마"]{background:var(--lilac)}
+.tag[data-k="성분·기술"]{background:var(--lime-wash)}
+.tag[data-k="제형·무드"]{background:var(--aqua)}
+.tag[data-k="혜택·세일"]{background:#ffe9a8}
+.tag.prod{background:transparent;border:1px solid var(--line);color:var(--muted)}
 
-/* STYLE BARS */
-.bars{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;counter-reset:r}
-.bar-row{counter-increment:r;display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 18px 20px;position:relative}
-.bar-row::before{content:counter(r,decimal-leading-zero);font-family:var(--mono);font-size:.72rem;color:var(--pink)}
-.bar-row .name{order:1;font-family:var(--sans);font-weight:700;letter-spacing:-.03em;font-size:clamp(1.25rem,1.6vw,1.6rem);line-height:1.2;word-break:keep-all;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px}
-.bar-row .val{order:2;font-family:var(--sans);font-size:.85rem;letter-spacing:-.01em;color:var(--muted)}
-.bar-track{order:3;height:6px;background:var(--bg2);border-radius:99px;overflow:hidden;margin-top:auto}
-.bar-fill{height:100%;border-radius:99px;transform-origin:left;width:0}
+/* STAT TILES */
+.bars{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;counter-reset:r}
+.bar-row{counter-increment:r;display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 20px 22px;position:relative}
+.bar-row::before{content:counter(r,decimal-leading-zero);font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--muted)}
+.bar-row .name{order:1;font-weight:520;letter-spacing:-.015em;font-size:20px;line-height:1.3;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px}
+.bar-row .val{order:2;font-size:13px;color:var(--muted)}
+.bar-row .val b{display:block;font-family:var(--display);font-size:44px;font-weight:320;color:var(--fg);line-height:1.1;letter-spacing:-.03em;margin-bottom:2px}
+.bar-track{order:3;height:4px;background:var(--bg2);border-radius:2px;overflow:hidden;margin-top:auto}
+.bar-fill{height:100%;border-radius:2px;transform-origin:left;width:0;background:var(--accent)!important}
 .bar-row .delta{margin-left:0}
 .bar-row[data-go]{cursor:pointer;transition:border-color .2s,translate .2s}
-.bar-row[data-go]:hover{border-color:var(--lime);translate:0 -3px}
-.bar-row[data-go]::after{content:"광고 보기 →";position:absolute;top:16px;right:16px;font-size:.72rem;color:var(--muted);opacity:0;transition:opacity .2s}
+.bar-row[data-go]:hover{border-color:var(--fg);translate:0 -3px}
+.bar-row[data-go]::after{content:"광고 보기 →";position:absolute;top:18px;right:18px;font-size:12px;color:var(--accent);opacity:0;transition:opacity .2s}
 .bar-row[data-go]:hover::after{opacity:1}
 .bar-row[data-ext]::after{content:"블로그 보기 ↗"}
-@media (max-width:600px){.bars{grid-template-columns:1fr 1fr;gap:10px}.bar-row{padding:14px 14px 16px;border-radius:14px}}
-.bar-row .val b{display:block;font-family:var(--display);font-size:clamp(2rem,3vw,2.6rem);font-weight:700;color:var(--fg);line-height:1.1;letter-spacing:-.02em}
+@media (max-width:600px){.bars{grid-template-columns:1fr 1fr;gap:10px}.bar-row{padding:16px}.bar-row .val b{font-size:34px}}
 
-/* GRID */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px}
+@media (min-width:1100px){.grid{grid-template-columns:repeat(4,1fr)}}
 
-/* KEYWORDS */
+/* SEARCH TREND CARDS */
 .kw{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
-.k{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
-.k .name{font-weight:700;font-size:1.1rem}
-.k .chg{font-family:var(--display);font-size:2rem;font-weight:700}
+.k{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.k .name{font-weight:520;font-size:18px}
+.k .chg{font-family:var(--display);font-size:36px;font-weight:320;letter-spacing:-.03em}
 .k svg{width:100%;height:44px;display:block;margin-top:8px}
-.sub{margin:56px 0 18px;font-size:1.2rem}.sub small{color:var(--muted);font-weight:400;font-size:.85rem;margin-left:8px}
-.delta{font-family:var(--sans);font-weight:600;font-size:.8rem;margin-left:8px;letter-spacing:0}
-.src{display:inline-block;width:fit-content;align-self:flex-start;margin:6px 0 0;padding:3px 10px;border-radius:99px;background:#ff0033;color:#fff;font-size:.72rem;font-weight:700;vertical-align:middle}
-.plat{position:absolute;top:10px;right:10px;padding:3px 8px;border-radius:99px;background:#ff0033;color:#fff;font-size:.68rem;font-weight:700;font-family:var(--mono)}
-.ig .thumb{aspect-ratio:1/1;display:grid;place-items:center;color:var(--muted);font-family:var(--mono);font-size:.8rem}
-.ig .plat{background:linear-gradient(90deg,#f58529,#dd2a7b,#8134af)}
-.brief{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:b}
-.brief li{counter-increment:b;display:grid;grid-template-columns:3.2em 1fr;gap:12px;align-items:baseline;font-size:clamp(1.05rem,1.8vw,1.45rem);line-height:1.5;border-top:1px solid var(--line);padding-top:14px;word-break:keep-all}
-.brief li::before{content:counter(b,decimal-leading-zero);font-family:var(--mono);color:var(--pink);font-size:.8rem}
-.brief b{color:var(--lime);font-weight:700}
-.filters{display:grid;gap:10px;margin-bottom:28px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.chips .lbl{font-family:var(--sans);font-size:.8rem;font-weight:600;color:var(--muted);width:5.5em}
-.chip{font:inherit;font-size:.85rem;background:transparent;color:var(--fg);border:1px solid var(--line);border-radius:99px;padding:6px 14px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.chip:hover{border-color:var(--lime)}
-.chip.on{background:var(--lime);color:#111;border-color:var(--lime)}
-.chip .blogo{width:22px;height:22px;border-radius:50%;vertical-align:middle;margin:-3px 8px -3px -6px;background:#fff}
-.chip small{opacity:.6;margin-left:4px}
-#brand-chips{margin-bottom:28px}
-.tag.prod{border-style:dashed;color:var(--muted)}
-.empty{border:1px dashed var(--line);border-radius:18px;padding:28px;color:var(--muted)}
+.sub{margin:64px 0 20px;font-size:20px;font-weight:520;display:flex;align-items:center;gap:10px;flex-wrap:wrap}.sub small{color:var(--muted);font-weight:400;font-size:14px}
+.delta{font-weight:600;font-size:13px;margin-left:8px;letter-spacing:0}
 
-footer{padding-block:10vh 8vh;color:var(--muted);font-size:.85rem;line-height:1.7;border-top:1px solid var(--line)}
+/* SOURCE LABELS: neutral pill + colored dot */
+.src{display:inline-flex;align-items:center;gap:6px;width:fit-content;align-self:flex-start;margin:0;padding:4px 10px;border-radius:8px;background:var(--bg2);color:var(--fg);font-size:12px;font-weight:500;vertical-align:middle}
+.src::before{content:"";width:7px;height:7px;border-radius:50%;background:#ff0033}
+.src.nv::before{background:#03c75a}
+.src.ig::before{background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af)}
+.src.all::before{background:var(--accent)}
+.plat{position:absolute;top:10px;right:10px;padding:4px 8px;border-radius:8px;background:#fff;color:var(--fg);font-size:11px;font-weight:600}
+.ig .thumb{aspect-ratio:1/1;display:grid;place-items:center;color:var(--muted);font-size:13px}
+.ig .plat{background:#fff}
+
+/* BRIEF: floating card */
+.brief{list-style:none;margin:0;padding:8px 32px;display:grid;counter-reset:b;background:var(--card);border-radius:16px;box-shadow:var(--shadow-xl)}
+.brief li{counter-increment:b;display:grid;grid-template-columns:3em 1fr;gap:12px;align-items:baseline;font-size:clamp(1.05rem,1.6vw,1.3rem);font-weight:400;line-height:1.45;padding-block:20px;border-top:1px solid var(--line)}
+.brief li:first-child{border-top:0}
+.brief li::before{content:counter(b,decimal-leading-zero);font-family:var(--mono);color:var(--muted);font-size:12px;letter-spacing:.04em}
+.brief b{color:var(--accent);font-weight:600}
+@media (max-width:600px){.brief{padding:4px 20px}}
+
+/* FILTER CHIPS */
+.filters{display:grid;gap:10px;margin-bottom:32px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chips .lbl{font-size:13px;font-weight:500;color:var(--muted);width:5em}
+.chip{font:inherit;font-size:14px;font-weight:450;background:#fff;color:var(--fg);border:1px solid var(--line);border-radius:50px;padding:7px 16px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.chip:hover{border-color:var(--fg)}
+.chip.on{background:var(--fg);color:#fff;border-color:var(--fg)}
+.chip .blogo{width:22px;height:22px;border-radius:50%;vertical-align:middle;margin:-3px 8px -3px -8px;background:#fff;border:1px solid var(--line)}
+.chip small{opacity:.6;margin-left:4px}
+#brand-chips{margin-bottom:32px}
+.empty{border:1px dashed var(--line);border-radius:16px;padding:28px;color:var(--muted)}
+
+footer{margin-top:120px;padding-block:64px 80px;color:var(--muted);font-size:14px;line-height:1.6;border-top:1px solid var(--line)}
 footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 
 @media (prefers-reduced-motion:reduce){.ad,.thumb img{transition:none}}
@@ -135,7 +147,7 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 <body>
 
 <header class="hero gut" id="hero">
-  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="collage" id="collage" aria-hidden="true"></div>
   <div class="mono">K-Beauty Ad Insight · <span id="updated">매주 월요일 업데이트</span></div>
   <h1>
     <span class="line"><span>This week</span></span>
@@ -154,7 +166,7 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
 
 <section class="gut" id="brief-sec">
-  <div class="sh"><span class="mono num">00 / Brief</span><span class="src" style="background:var(--fg);color:var(--bg)">출처 · YouTube · 네이버 종합</span><h2>This week's brief<small>이번 주 자동 요약 리포트</small></h2><p>매주 모은 숫자를 규칙대로 읽어서 자동으로 써요. AI 비용은 들지 않아요.</p></div>
+  <div class="sh"><span class="mono num">00 / Brief</span><span class="src all">출처 · YouTube · 네이버 종합</span><h2>This week's brief<small>이번 주 자동 요약 리포트</small></h2><p>매주 모은 숫자를 규칙대로 읽어서 자동으로 써요. AI 비용은 들지 않아요.</p></div>
   <ol class="brief" id="brief"></ol>
 </section>
 
@@ -176,8 +188,8 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 <section class="gut">
   <div class="sh"><span class="mono num">04 / Keywords</span><span class="src">출처 · YouTube 광고</span><h2>Keyword signals<small>광고에 많이 나온 키워드</small></h2><p>이번 주 광고 제목·설명에 각 단어가 나온 광고 수예요. 지난주와 비교한 증감도 같이 보여요.</p></div>
   <div class="bars" id="adkw"></div>
-  <div id="blog-wrap" hidden><h3 class="sub">네이버 블로그 언급량 <span class="src" style="background:#03c75a">출처 · 네이버 블로그</span> <small>최근 7일 동안 쓴 블로그 글 수 (많은 키워드는 추정치)</small></h3><div class="bars" id="blog"></div></div>
-  <div id="naver-wrap" hidden><h3 class="sub">네이버 검색량 <span class="src" style="background:#03c75a">출처 · 네이버 검색</span> <small>지난주 대비 변화율 · 최근 12주 흐름</small></h3><div class="kw" id="keywords"></div></div>
+  <div id="blog-wrap" hidden><h3 class="sub">네이버 블로그 언급량 <span class="src nv">출처 · 네이버 블로그</span> <small>최근 7일 동안 쓴 블로그 글 수 (많은 키워드는 추정치)</small></h3><div class="bars" id="blog"></div></div>
+  <div id="naver-wrap" hidden><h3 class="sub">네이버 검색량 <span class="src nv">출처 · 네이버 검색</span> <small>지난주 대비 변화율 · 최근 12주 흐름</small></h3><div class="kw" id="keywords"></div></div>
 </section>
 
 <section class="gut">
@@ -198,7 +210,7 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 </section>
 
 <section class="gut" id="ig-sec" hidden>
-  <div class="sh"><span class="mono num">08 / Instagram</span><span class="src" style="background:linear-gradient(90deg,#f58529,#dd2a7b,#8134af)">출처 · Instagram</span><h2>Hot on feed<small>인스타 해시태그 인기 게시물</small></h2><p>#스킨케어추천 같은 해시태그 인기 게시물을 좋아요·댓글 순으로 보여줘요. 인스타는 조회수를 주지 않아요.</p></div>
+  <div class="sh"><span class="mono num">08 / Instagram</span><span class="src ig">출처 · Instagram</span><h2>Hot on feed<small>인스타 해시태그 인기 게시물</small></h2><p>#스킨케어추천 같은 해시태그 인기 게시물을 좋아요·댓글 순으로 보여줘요. 인스타는 조회수를 주지 않아요.</p></div>
   <div class="grid" id="ig"></div>
 </section>
 
@@ -216,7 +228,7 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 <script>
 const fmt = n => n == null ? "–" : n >= 1e8 ? (n/1e8).toFixed(1)+"억" : n >= 1e4 ? Math.round(n/1e4).toLocaleString()+"만" : n.toLocaleString();
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const BAR_COLORS = {"스타 모델":"var(--pink)","제약·더마":"var(--lilac)","성분·기술":"var(--lime)","제형·무드":"var(--orange)","혜택·세일":"#ffd84d"};
+const BAR_COLORS = {"스타 모델":"var(--pink)","제약·더마":"var(--lilac)","성분·기술":"var(--accent)","제형·무드":"var(--orange)","혜택·세일":"#ffd84d"};
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 function card(v, i, gain) {
@@ -233,7 +245,7 @@ function spark(points) {
   const vals = points.map(p => p.value), max = Math.max(...vals, 1), w = 200, h = 44;
   const xy = vals.map((v, i) => [i / Math.max(vals.length - 1, 1) * w, h - 4 - v / max * (h - 8)]);
   const d = xy.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
-  return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><path class="sp" d="${d}" fill="none" stroke="var(--lime)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
+  return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><path class="sp" d="${d}" fill="none" stroke="var(--accent)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
 }
 const empty = m => `<div class="empty">${m}</div>`;
 
@@ -331,6 +343,8 @@ function brief(d, ads, fresh, styleRows) {
 function render(d) {
   const ads = d.videos.filter(v => v.type === "ad"), creators = d.videos.filter(v => v.type === "creator");
   const fresh = ads.filter(v => v.new_this_week);
+  const spots = [[0,4,-4],[40,0,3],[8,36,2],[44,40,-3],[20,70,-2],[50,76,4]];
+  document.getElementById("collage").innerHTML = ads.slice(0, 6).map((v, i) => `<img src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt="" style="left:${spots[i][0]}%;top:${spots[i][1]}%;rotate:${spots[i][2]}deg;z-index:${6 - i}" onerror="this.remove()">`).join("");
   document.getElementById("updated").textContent = `Updated ${d.updated}`;
   document.getElementById("queries").textContent = d.queries.map(q => `"${q}"`).join(", ");
   document.getElementById("c-videos").dataset.count = d.videos.length;
@@ -358,21 +372,21 @@ function render(d) {
   const akw = (d.ad_keywords || []).slice(0, 12), maxK = akw.length ? akw[0].count : 1;
   document.getElementById("adkw").innerHTML = akw.length ? akw.map(k => {
     const diff = k.prev == null ? null : k.count - k.prev;
-    const delta = diff == null ? "" : `<span class="delta" style="color:${diff > 0 ? "var(--lime)" : diff < 0 ? "var(--pink)" : "var(--muted)"}">${diff > 0 ? "▲" + diff : diff < 0 ? "▼" + -diff : "–"}</span>`;
-    return `<div class="bar-row" data-go="word" data-v="${esc(k.keyword)}"><span class="name">${esc(k.keyword)}${delta}</span><div class="bar-track"><div class="bar-fill" data-w="${k.count / maxK * 100}" style="background:var(--lime)"></div></div><span class="val"><b>${k.count}</b>개 광고 · ${fmt(k.views)}회</span></div>`;
+    const delta = diff == null ? "" : `<span class="delta" style="color:${diff > 0 ? "var(--up)" : diff < 0 ? "var(--down)" : "var(--muted)"}">${diff > 0 ? "▲" + diff : diff < 0 ? "▼" + -diff : "–"}</span>`;
+    return `<div class="bar-row" data-go="word" data-v="${esc(k.keyword)}"><span class="name">${esc(k.keyword)}${delta}</span><div class="bar-track"><div class="bar-fill" data-w="${k.count / maxK * 100}" style="background:var(--accent)"></div></div><span class="val"><b>${k.count}</b>개 광고 · ${fmt(k.views)}회</span></div>`;
   }).join("") : empty("다음 수집(월요일 아침)부터 광고 속 키워드가 여기에 쌓여요.");
 
   const blog = d.blog || [], maxB = blog.length ? Math.max(blog[0].week, 1) : 1;
   document.getElementById("blog-wrap").hidden = !blog.length;
   document.getElementById("blog").innerHTML = blog.map(k => {
     const diff = k.prev == null ? null : k.week - k.prev;
-    const delta = diff == null ? "" : `<span class="delta" style="color:${diff > 0 ? "var(--lime)" : diff < 0 ? "var(--pink)" : "var(--muted)"}">${diff > 0 ? "▲" + fmt(diff) : diff < 0 ? "▼" + fmt(-diff) : "–"}</span>`;
+    const delta = diff == null ? "" : `<span class="delta" style="color:${diff > 0 ? "var(--up)" : diff < 0 ? "var(--down)" : "var(--muted)"}">${diff > 0 ? "▲" + fmt(diff) : diff < 0 ? "▼" + fmt(-diff) : "–"}</span>`;
     return `<div class="bar-row" data-go="blog" data-ext="1" data-v="${esc(k.keyword)}"><span class="name">${esc(k.keyword)}${delta}</span><div class="bar-track"><div class="bar-fill" data-w="${k.week / maxB * 100}" style="background:#03c75a"></div></div><span class="val"><b>${k.estimated ? "~" : ""}${fmt(k.week)}</b>개 블로그 글</span></div>`;
   }).join("");
   document.getElementById("naver-wrap").hidden = !d.trends.length;
   document.getElementById("keywords").innerHTML = d.trends.length ? d.trends.map(t => {
     const c = t.change, txt = c == null ? "–" : (c >= 0 ? "+" : "") + c + "%";
-    return `<div class="k"><div class="name">${esc(t.keyword)}</div><div class="chg" style="color:${c == null ? "var(--muted)" : c >= 0 ? "var(--lime)" : "var(--pink)"}">${txt}</div>${spark(t.points)}</div>`;
+    return `<div class="k"><div class="name">${esc(t.keyword)}</div><div class="chg" style="color:${c == null ? "var(--muted)" : c >= 0 ? "var(--up)" : "var(--down)"}">${txt}</div>${spark(t.points)}</div>`;
   }).join("") : "";
 
   explorer(ads);
@@ -401,8 +415,8 @@ function animate() {
   // Hero: lines rise in, blobs drift, counters count up
   gsap.from(".hero h1 .line span", {yPercent: 110, duration: 1.1, ease: "expo.out", stagger: .12});
   gsap.from(".hero .kr, .counters, .hero .mono", {y: 24, opacity: 0, duration: .9, delay: .5, stagger: .1, ease: "power3.out"});
-  gsap.to(".b1", {x: -60, y: 40, scale: 1.15, duration: 6, yoyo: true, repeat: -1, ease: "sine.inOut"});
-  gsap.to(".b2", {x: 80, y: -30, duration: 7, yoyo: true, repeat: -1, ease: "sine.inOut"});
+  gsap.from(".collage img", {y: 80, opacity: 0, duration: 1.2, stagger: .08, delay: .3, ease: "expo.out"});
+  gsap.utils.toArray(".collage img").forEach((im, i) => gsap.to(im, {y: (i % 2 ? -1 : 1) * 14, duration: 4 + i * .4, yoyo: true, repeat: -1, ease: "sine.inOut"}));
   counters.forEach(el => {
     const o = {v: 0};
     gsap.to(o, {v: +el.dataset.count, duration: 1.8, delay: .6, ease: "power2.out", onUpdate: () => el.textContent = Math.round(o.v).toLocaleString()});
