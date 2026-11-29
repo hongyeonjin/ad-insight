@@ -102,6 +102,19 @@ section{padding-block:14vh 6vh}
 .plat{position:absolute;top:10px;right:10px;padding:3px 8px;border-radius:99px;background:#ff0033;color:#fff;font-size:.68rem;font-weight:700;font-family:var(--mono)}
 .ig .thumb{aspect-ratio:1/1;display:grid;place-items:center;color:var(--muted);font-family:var(--mono);font-size:.8rem}
 .ig .plat{background:linear-gradient(90deg,#f58529,#dd2a7b,#8134af)}
+.brief{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:b}
+.brief li{counter-increment:b;display:grid;grid-template-columns:3.2em 1fr;gap:12px;align-items:baseline;font-size:clamp(1.05rem,1.8vw,1.45rem);line-height:1.5;border-top:1px solid var(--line);padding-top:14px;word-break:keep-all}
+.brief li::before{content:counter(b,decimal-leading-zero);font-family:var(--mono);color:var(--pink);font-size:.8rem}
+.brief b{color:var(--lime);font-weight:700}
+.filters{display:grid;gap:10px;margin-bottom:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chips .lbl{font-family:var(--mono);font-size:.75rem;color:var(--muted);width:5.5em}
+.chip{font:inherit;font-size:.85rem;background:transparent;color:var(--fg);border:1px solid var(--line);border-radius:99px;padding:6px 14px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.chip:hover{border-color:var(--lime)}
+.chip.on{background:var(--lime);color:#111;border-color:var(--lime)}
+.chip small{opacity:.6;margin-left:4px}
+#brand-chips{margin-bottom:28px}
+.tag.prod{border-style:dashed;color:var(--muted)}
 .empty{border:1px dashed var(--line);border-radius:18px;padding:28px;color:var(--muted)}
 
 footer{padding-block:10vh 8vh;color:var(--muted);font-size:.85rem;line-height:1.7;border-top:1px solid var(--line)}
@@ -131,6 +144,11 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 
 <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
 
+<section class="gut" id="brief-sec">
+  <div class="sh"><span class="mono num">00 / Brief</span><span class="src" style="background:var(--fg);color:var(--bg)">출처 · YouTube · 네이버 종합</span><h2>This week's brief<small>이번 주 자동 요약 리포트</small></h2><p>매주 모은 숫자를 규칙대로 읽어서 자동으로 써요. AI 비용은 들지 않아요.</p></div>
+  <ol class="brief" id="brief"></ol>
+</section>
+
 <section class="gut" id="sec-rising">
   <div class="sh"><span class="mono num">01 / Rising</span><span class="src">출처 · YouTube</span><h2>Rising this week<small>이번 주 급상승 광고</small></h2><p>지난주보다 조회수가 가장 많이 늘어난 광고예요.</p></div>
   <div class="grid" id="rail-rising"></div>
@@ -154,17 +172,24 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 </section>
 
 <section class="gut">
-  <div class="sh"><span class="mono num">05 / Top 90 days</span><span class="src">출처 · YouTube</span><h2>Most watched<small>최근 90일 조회수 TOP 광고</small></h2><p>조회수에는 유료 노출이 포함돼요. 실제 반응은 좋아요 비율로 보세요.</p></div>
+  <div class="sh"><span class="mono num">05 / Explorer</span><span class="src">출처 · YouTube</span><h2>Creative explorer<small>소재 태그로 골라보는 최근 90일 TOP 광고</small></h2><p>제품군·소구점·길이로 눌러서 걸러보세요. 조회수에는 유료 노출이 포함돼서, 실제 반응은 좋아요 비율로 보는 게 정확해요.</p></div>
+  <div class="filters" id="filters"></div>
   <div class="grid" id="top"></div>
 </section>
 
+<section class="gut" id="brands-sec" hidden>
+  <div class="sh"><span class="mono num">06 / Brand watch</span><span class="src">출처 · YouTube</span><h2>Brand watch<small>경쟁 브랜드 소재 라이브러리</small></h2><p>등록한 브랜드의 최근 30일 유튜브 광고를 매주 모아요. 브랜드를 눌러 보세요.</p></div>
+  <div class="chips" id="brand-chips"></div>
+  <div class="grid" id="brand-grid"></div>
+</section>
+
 <section class="gut">
-  <div class="sh"><span class="mono num">06 / Creators</span><span class="src">출처 · YouTube</span><h2>Real reviews<small>사람들이 직접 찾아본 리뷰 영상</small></h2><p>"광고❌", "내돈내산" 같은 크리에이터 영상 중 조회수 상위예요.</p></div>
+  <div class="sh"><span class="mono num">07 / Creators</span><span class="src">출처 · YouTube</span><h2>Real reviews<small>사람들이 직접 찾아본 리뷰 영상</small></h2><p>"광고❌", "내돈내산" 같은 크리에이터 영상 중 조회수 상위예요.</p></div>
   <div class="grid" id="creators"></div>
 </section>
 
 <section class="gut" id="ig-sec" hidden>
-  <div class="sh"><span class="mono num">07 / Instagram</span><span class="src" style="background:linear-gradient(90deg,#f58529,#dd2a7b,#8134af)">출처 · Instagram</span><h2>Hot on feed<small>인스타 해시태그 인기 게시물</small></h2><p>#스킨케어추천 같은 해시태그 인기 게시물을 좋아요·댓글 순으로 보여줘요. 인스타는 조회수를 주지 않아요.</p></div>
+  <div class="sh"><span class="mono num">08 / Instagram</span><span class="src" style="background:linear-gradient(90deg,#f58529,#dd2a7b,#8134af)">출처 · Instagram</span><h2>Hot on feed<small>인스타 해시태그 인기 게시물</small></h2><p>#스킨케어추천 같은 해시태그 인기 게시물을 좋아요·댓글 순으로 보여줘요. 인스타는 조회수를 주지 않아요.</p></div>
   <div class="grid" id="ig"></div>
 </section>
 
@@ -192,7 +217,7 @@ function card(v, i, gain) {
       <span class="rank">${String(i + 1).padStart(2, "0")}</span><span class="plat">YouTube</span>${gain ? `<span class="gain">+${fmt(gain)}</span>` : ""}</div>
     <div class="body"><span class="t">${esc(v.title)}</span><span class="c">${esc(v.channel)} · ${v.published}</span>
       <div class="stats"><span>조회 <b>${fmt(v.views)}</b></span>${rate}</div>
-      <div class="tags">${v.tags.map(t => `<span class="tag" data-k="${t}">${t}</span>`).join("")}</div></div></a>`;
+      <div class="tags">${(v.product || []).map(t => `<span class="tag prod">${t}</span>`).join("")}${v.tags.map(t => `<span class="tag" data-k="${t}">${t}</span>`).join("")}</div></div></a>`;
 }
 function spark(points) {
   if (!points.length) return "";
@@ -202,6 +227,81 @@ function spark(points) {
   return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><path class="sp" d="${d}" fill="none" stroke="var(--lime)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
 }
 const empty = m => `<div class="empty">${m}</div>`;
+
+const LEN = [["≤15초", v => v.seconds <= 15], ["16~30초", v => v.seconds > 15 && v.seconds <= 30], ["31초+", v => v.seconds > 30]];
+function regrid(el) {
+  if (window.gsap && !reduce) gsap.from(el.children, {y: 30, opacity: 0, duration: .5, stagger: .04, ease: "power2.out", clearProps: "transform,opacity"});
+}
+
+function explorer(ads) {
+  const sel = {product: null, tag: null, len: null};
+  const groups = [
+    ["제품군", "product", [...new Set(ads.flatMap(v => v.product || []))]],
+    ["소구점", "tag", Object.keys(BAR_COLORS)],
+    ["길이", "len", LEN.map(l => l[0])],
+  ];
+  const box = document.getElementById("filters"), grid = document.getElementById("top");
+  const match = v => (!sel.product || (v.product || []).includes(sel.product)) && (!sel.tag || v.tags.includes(sel.tag)) && (!sel.len || LEN.find(l => l[0] === sel.len)[1](v));
+  const draw = first => {
+    box.innerHTML = groups.filter(g => g[2].length).map(([label, key, opts]) => `<div class="chips"><span class="lbl">${label}</span><button class="chip${sel[key] ? "" : " on"}" data-k="${key}" data-v="">전체</button>${opts.map(o => `<button class="chip${sel[key] === o ? " on" : ""}" data-k="${key}" data-v="${esc(o)}">${esc(o)}<small>${ads.filter(v => key === "len" ? LEN.find(l => l[0] === o)[1](v) : key === "tag" ? v.tags.includes(o) : (v.product || []).includes(o)).length}</small></button>`).join("")}</div>`).join("");
+    const list = ads.filter(match);
+    grid.innerHTML = list.slice(0, 16).map((v, i) => card(v, i)).join("") || empty("이 조건에 맞는 광고가 없어요.");
+    if (!first) regrid(grid);
+  };
+  box.addEventListener("click", e => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    sel[b.dataset.k] = b.dataset.v || null; draw(false);
+  });
+  draw(true);
+}
+
+function brandWatch(brands) {
+  const list = brands.filter(b => b.count);
+  document.getElementById("brands-sec").hidden = !list.length;
+  if (!list.length) return;
+  list.sort((a, b) => b.views - a.views);
+  let cur = list[0].brand;
+  const chips = document.getElementById("brand-chips"), grid = document.getElementById("brand-grid");
+  const draw = first => {
+    chips.innerHTML = list.map(b => `<button class="chip${b.brand === cur ? " on" : ""}" data-b="${esc(b.brand)}">${esc(b.brand)}<small>${b.count}개 · ${fmt(b.views)}회</small></button>`).join("");
+    grid.innerHTML = list.find(b => b.brand === cur).videos.map((v, i) => card(v, i)).join("");
+    if (!first) regrid(grid);
+  };
+  chips.addEventListener("click", e => { const b = e.target.closest(".chip"); if (b) { cur = b.dataset.b; draw(false); } });
+  draw(true);
+}
+
+function brief(d, ads, fresh, styleRows) {
+  const out = [], top30 = Math.min(ads.length, 30);
+  if (fresh.length) {
+    const f = [...fresh].sort((a, b) => b.views - a.views)[0];
+    out.push(`이번 주 새 뷰티 광고는 <b>${fresh.length}개</b>예요. 가장 많이 본 건 ${esc(f.channel)}의 "${esc(f.title.slice(0, 40))}"(<b>${fmt(f.views)}회</b>)예요.`);
+  }
+  const rising = ads.filter(v => v.views_gain > 0).sort((a, b) => b.views_gain - a.views_gain)[0];
+  if (rising) out.push(`지난주보다 조회수가 가장 많이 늘어난 광고는 ${esc(rising.channel)}의 "${esc(rising.title.slice(0, 40))}"(<b>+${fmt(rising.views_gain)}회</b>)예요.`);
+  if (styleRows.length) {
+    const [t, c] = styleRows[0];
+    out.push(`조회수 상위 ${top30}개 광고 중 <b>${t}</b> 스타일이 ${c.n}개로 가장 많아요${styleRows[1] ? `. 다음은 ${styleRows[1][0]}(${styleRows[1][1].n}개)예요` : ""}.`);
+  }
+  const prods = {};
+  ads.slice(0, 30).forEach(v => (v.product || []).forEach(p => prods[p] = (prods[p] || 0) + 1));
+  const pTop = Object.entries(prods).sort((a, b) => b[1] - a[1])[0];
+  if (pTop) out.push(`상위 광고에서 가장 많이 보이는 제품군은 <b>${pTop[0]}</b>(${pTop[1]}개)예요.`);
+  const akw = (d.ad_keywords || []).filter(k => k.keyword !== "올리브영");
+  if (akw.length) {
+    const up = akw.filter(k => k.prev != null && k.count > k.prev).sort((a, b) => (b.count - b.prev) - (a.count - a.prev))[0];
+    out.push(`광고 문구에 가장 많이 나온 단어는 <b>${esc(akw[0].keyword)}</b>(${akw[0].count}개 광고)예요${up ? `. 지난주보다 가장 많이 늘어난 건 <b>${esc(up.keyword)}</b>(+${up.count - up.prev})예요` : ""}.`);
+  }
+  const tr = (d.trends || []).filter(t => t.change != null);
+  if (tr.length) {
+    const hi = tr[0], lo = tr[tr.length - 1];
+    out.push(`네이버 검색량은 <b>${esc(hi.keyword)}</b>가 ${hi.change >= 0 ? "+" : ""}${hi.change}%로 가장 많이 올랐고, ${esc(lo.keyword)}는 ${lo.change}%로 가장 많이 빠졌어요.`);
+  }
+  if ((d.blog || []).length) out.push(`네이버 블로그에서는 <b>${esc(d.blog[0].keyword)}</b> 이야기가 가장 많았어요(최근 7일 ${d.blog[0].estimated ? "약 " : ""}${fmt(d.blog[0].week)}개 글).`);
+  const br = (d.brands || []).filter(b => b.count).sort((a, b) => b.views - a.views)[0];
+  if (br) out.push(`지켜보는 브랜드 중 최근 30일 광고 조회수 1위는 <b>${esc(br.brand)}</b>(${br.count}개 광고, ${fmt(br.views)}회)예요.`);
+  document.getElementById("brief").innerHTML = out.map(t => `<li><span>${t}</span></li>`).join("") || "<li><span>데이터가 쌓이면 요약이 나와요.</span></li>";
+}
 
 function render(d) {
   const ads = d.videos.filter(v => v.type === "ad"), creators = d.videos.filter(v => v.type === "creator");
@@ -250,7 +350,9 @@ function render(d) {
     return `<div class="k"><div class="name">${esc(t.keyword)}</div><div class="chg" style="color:${c == null ? "var(--muted)" : c >= 0 ? "var(--lime)" : "var(--pink)"}">${txt}</div>${spark(t.points)}</div>`;
   }).join("") : "";
 
-  document.getElementById("top").innerHTML = ads.slice(0, 16).map((v, i) => card(v, i)).join("") || empty("광고가 아직 없어요.");
+  explorer(ads);
+  brandWatch(d.brands || []);
+  brief(d, ads, fresh, rows);
   const ig = d.instagram || [];
   document.getElementById("ig-sec").hidden = !ig.length;
   document.getElementById("ig").innerHTML = ig.slice(0, 16).map((p, i) => `<a class="ad ig" href="${esc(p.link || "")}" target="_blank" rel="noopener">
@@ -300,6 +402,7 @@ function animate() {
   });
   if (document.querySelector(".k")) gsap.from(".k", {y: 40, opacity: 0, stagger: .05, duration: .8, ease: "power3.out", scrollTrigger: {trigger: "#keywords", start: "top 85%"}});
 
+  gsap.from(".brief li", {x: -40, opacity: 0, duration: .8, stagger: .08, ease: "power3.out", scrollTrigger: {trigger: "#brief", start: "top 85%"}});
   window.addEventListener("load", () => ScrollTrigger.refresh());
 }
 

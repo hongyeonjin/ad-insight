@@ -39,6 +39,14 @@ STYLE_RULES = {
     "제형·무드": ["광채", "물광", "윤광", "꿀광", "엔젤링", "글로우", "제형", "텍스처", "발색", "촉촉", "물광", "윤기"],
     "혜택·세일": ["세일", "할인", "특가", "증정", "1+1", "기획", "혜택"],
 }
+# Product group: what kind of product the ad sells.
+PRODUCT_RULES = {
+    "선케어": ["선크림", "선세럼", "선스틱", "선쿠션", "자외선", "SPF"],
+    "베이스": ["쿠션", "파운데이션", "파데", "프라이머", "컨실러", "톤업"],
+    "립·색조": ["립", "틴트", "블러셔", "아이섀도", "섀도우", "마스카라", "글로스", "아이라이너"],
+    "바디·헤어": ["바디", "헤어", "샴푸", "트리트먼트", "향수", "핸드크림"],
+    "스킨케어": ["세럼", "앰플", "토너", "크림", "에센스", "패드", "마스크팩", "클렌징", "로션", "스킨케어"],
+}
 NOT_AD = ["광고❌", "광고없", "광고 X", "광고X", "광고 x", "내돈내산", "광고아님", "노광고", "NO광고", "No 광고"]
 AD_MAX_SECONDS = 75
 BEAUTY = ["피부", "화장", "메이크업", "세럼", "크림", "쿠션", "립", "선크림", "선세럼", "앰플", "올영",
@@ -106,6 +114,7 @@ def yt_videos(key, ids):
                 "likes": int(st["likeCount"]) if "likeCount" in st else None,
                 "type": "ad" if is_ad else "creator",
                 "tags": tags_for(text),
+                "product": [n for n, ws in PRODUCT_RULES.items() if any(w.lower() in text.lower() for w in ws)][:2],
                 "words": [w for w in AD_WORDS if w.lower() in text.lower()],
             }
     return out
@@ -166,6 +175,25 @@ def ad_keywords(videos, previous):
             for w, c in now.items()]
     rows.sort(key=lambda r: (-r["count"], -r["views"]))
     return rows
+
+
+# ---------------- Brand watch (competitor creative library) ----------------
+BRANDS = ["메디큐브", "달바", "토리든", "아누아", "라운드랩", "닥터지", "에스트라", "클리오", "롬앤", "마녀공장"]
+
+
+def collect_brands(key):
+    month_ago = NOW - timedelta(days=30)
+    out = []
+    for b in BRANDS:
+        ids = yt_search(key, f"{b} 광고", month_ago)
+        vids = yt_videos(key, ids)
+        mine = [v for v in vids.values()
+                if b in v["title"] or b in v["channel"]]
+        for v in mine:
+            v["like_rate"] = round(v["likes"] / v["views"] * 100, 4) if v["likes"] is not None and v["views"] else None
+        mine.sort(key=lambda v: -v["views"])
+        out.append({"brand": b, "count": len(mine), "views": sum(v["views"] for v in mine), "videos": mine[:8]})
+    return out
 
 
 # ---------------- Instagram (Graph API hashtag search, free) ----------------
@@ -284,6 +312,12 @@ def main():
         except Exception as e:
             print("Naver blog search failed:", e)
 
+    brands = []
+    try:
+        brands = collect_brands(yt_key)
+    except Exception as e:
+        print("Brand watch failed:", e)
+
     instagram = []
     if os.environ.get("IG_TOKEN") and os.environ.get("IG_USER_ID"):
         try:
@@ -303,6 +337,7 @@ def main():
         "ad_keywords": ad_keywords(videos, previous),
         "blog": blog,
         "instagram": instagram[:24],
+        "brands": brands,
         "queries": QUERIES,
     }
     (DATA / "latest.json").write_text(json.dumps(latest, ensure_ascii=False, indent=1), encoding="utf-8")
