@@ -63,8 +63,8 @@ section{padding-block:14vh 6vh}
 @media (max-width:760px){.rail-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}.rail{padding-right:20px}}
 
 /* CARD */
-.ad{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:border-color .25s,transform .25s}
-.ad:hover,.ad:focus-visible{border-color:var(--lime);transform:translateY(-4px);outline:none}
+.ad{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:border-color .25s,translate .25s}
+.ad:hover,.ad:focus-visible{border-color:var(--lime);translate:0 -4px;outline:none}
 .thumb{position:relative;aspect-ratio:16/9;background:var(--bg2);overflow:hidden}
 .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
 .ad:hover .thumb img{transform:scale(1.06)}
@@ -283,7 +283,7 @@ function animate() {
 
   // Bars grow, grid cards stagger in, sparklines draw
   gsap.utils.toArray(".bars").forEach(g => g.querySelectorAll(".bar-fill").forEach((b, i) => gsap.to(b, {width: b.dataset.w + "%", duration: 1.4, ease: "expo.out", delay: i * .06, scrollTrigger: {trigger: g, start: "top 80%"}})));
-  gsap.utils.toArray(".grid").forEach(g => gsap.from(g.children, {y: 80, opacity: 0, rotate: 1.5, duration: .9, ease: "power3.out", stagger: {each: .06, grid: "auto"}, scrollTrigger: {trigger: g, start: "top 85%"}}));
+  gsap.utils.toArray(".grid").forEach(g => gsap.from(g.children, {y: 80, opacity: 0, duration: .9, ease: "power3.out", clearProps: "transform", stagger: {each: .06, grid: "auto"}, scrollTrigger: {trigger: g, start: "top 85%"}}));
   gsap.utils.toArray(".sp").forEach(p => {
     const len = p.getTotalLength();
     gsap.fromTo(p, {strokeDasharray: len, strokeDashoffset: len}, {strokeDashoffset: 0, duration: 1.6, ease: "power2.out", scrollTrigger: {trigger: p, start: "top 90%"}});
