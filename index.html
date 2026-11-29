@@ -43,10 +43,11 @@ a{color:inherit}
 /* MARQUEE */
 .marquee{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding-block:18px;background:var(--bg2)}
 .marquee .track{display:inline-flex;gap:48px;will-change:transform}
+.marquee .logo{display:inline-flex;align-items:center;gap:16px}
+.marquee .logo img{width:clamp(40px,5vw,64px);height:clamp(40px,5vw,64px);border-radius:50%;object-fit:cover;background:#fff;flex:none}
 .marquee span{font-family:var(--display);font-size:clamp(1.6rem,4vw,3rem);font-weight:700;text-transform:uppercase;letter-spacing:-.02em}
-.marquee span:nth-child(3n+1){color:var(--lime)}
-.marquee span:nth-child(3n+2){color:var(--fg);-webkit-text-stroke:0}
-.marquee span:nth-child(3n){color:transparent;-webkit-text-stroke:1.5px var(--pink)}
+.marquee .logo > span{color:var(--fg);text-transform:none}
+.marquee .logo:nth-child(even) > span{color:transparent;-webkit-text-stroke:1.5px var(--fg)}
 
 /* SECTION HEADERS */
 section{padding-block:14vh 6vh}
@@ -115,6 +116,7 @@ section{padding-block:14vh 6vh}
 .chip{font:inherit;font-size:.85rem;background:transparent;color:var(--fg);border:1px solid var(--line);border-radius:99px;padding:6px 14px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
 .chip:hover{border-color:var(--lime)}
 .chip.on{background:var(--lime);color:#111;border-color:var(--lime)}
+.chip .blogo{width:22px;height:22px;border-radius:50%;vertical-align:middle;margin:-3px 8px -3px -6px;background:#fff}
 .chip small{opacity:.6;margin-left:4px}
 #brand-chips{margin-bottom:28px}
 .tag.prod{border-style:dashed;color:var(--muted)}
@@ -231,6 +233,7 @@ function spark(points) {
 }
 const empty = m => `<div class="empty">${m}</div>`;
 
+const BRAND_EN = {"메디큐브":"medicube","달바":"d'Alba","토리든":"Torriden","아누아":"ANUA","라운드랩":"ROUND LAB","닥터지":"Dr.G","에스트라":"AESTURA","클리오":"CLIO","롬앤":"rom&nd","마녀공장":"ma:nyo"};
 const LEN = [["≤15초", v => v.seconds <= 15], ["16~30초", v => v.seconds > 15 && v.seconds <= 30], ["31초+", v => v.seconds > 30]];
 function regrid(el) {
   if (window.gsap && !reduce) gsap.from(el.children, {y: 30, opacity: 0, duration: .5, stagger: .04, ease: "power2.out", clearProps: "transform,opacity"});
@@ -270,7 +273,7 @@ function brandWatch(brands) {
   let cur = list[0].brand;
   const chips = document.getElementById("brand-chips"), grid = document.getElementById("brand-grid");
   const draw = first => {
-    chips.innerHTML = list.map(b => `<button class="chip${b.brand === cur ? " on" : ""}" data-b="${esc(b.brand)}">${esc(b.brand)}<small>${b.count}개 · ${fmt(b.views)}회</small></button>`).join("");
+    chips.innerHTML = list.map(b => `<button class="chip${b.brand === cur ? " on" : ""}" data-b="${esc(b.brand)}">${b.logo ? `<img class="blogo" src="${esc(b.logo)}" alt="" onerror="this.remove()">` : ""}${esc(b.brand)}<small>${b.count}개 · ${fmt(b.views)}회</small></button>`).join("");
     grid.innerHTML = list.find(b => b.brand === cur).videos.map((v, i) => card(v, i)).join("");
     if (!first) regrid(grid);
   };
@@ -319,9 +322,9 @@ function render(d) {
   document.getElementById("c-ads").dataset.count = ads.length;
   document.getElementById("c-new").dataset.count = fresh.length;
 
-  // Marquee: style tags + keywords + top channels
-  const words = [...new Set([...(d.ad_keywords || []).slice(0, 6).map(k => k.keyword), ...d.trends.map(t => t.keyword), "PDRN", "스타 모델", "제약·더마", "성분·기술", "제형·무드", ...ads.slice(0, 6).map(v => v.channel)])];
-  const m = words.map(w => `<span>${esc(w)}</span>`).join("");
+  // Marquee: logos of the brands we watch (official YouTube channel avatar + English name)
+  const bl = d.brands && d.brands.length ? d.brands : Object.keys(BRAND_EN).map(brand => ({brand}));
+  const m = bl.map(b => `<span class="logo">${b.logo ? `<img src="${esc(b.logo)}" alt="" loading="lazy" onerror="this.remove()">` : ""}<span>${esc(BRAND_EN[b.brand] || b.brand)}</span></span>`).join("");
   document.getElementById("marquee").innerHTML = m + m;
 
   const rising = ads.filter(v => v.views_gain > 0).sort((a, b) => b.views_gain - a.views_gain).slice(0, 12);

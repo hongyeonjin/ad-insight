@@ -108,6 +108,7 @@ def yt_videos(key, ids):
                 "id": v["id"],
                 "title": sn.get("title", ""),
                 "channel": sn.get("channelTitle", ""),
+                "channel_id": sn.get("channelId", ""),
                 "published": sn.get("publishedAt", "")[:10],
                 "seconds": dur,
                 "views": int(st.get("viewCount", 0)),
@@ -193,7 +194,17 @@ def collect_brands(key):
         for v in mine:
             v["like_rate"] = round(v["likes"] / v["views"] * 100, 4) if v["likes"] is not None and v["views"] else None
         mine.sort(key=lambda v: -v["views"])
-        out.append({"brand": b, "count": len(mine), "views": sum(v["views"] for v in mine), "videos": mine[:8]})
+        # Official channel = the channel named after the brand (used for its logo).
+        official = next((v["channel_id"] for v in vids.values() if b in v["channel"] and v.get("channel_id")), None)
+        out.append({"brand": b, "count": len(mine), "views": sum(v["views"] for v in mine),
+                    "channel_id": official, "videos": mine[:8]})
+    ids = [b["channel_id"] for b in out if b["channel_id"]]
+    if ids:
+        q = urllib.parse.urlencode({"part": "snippet", "id": ",".join(ids), "key": key})
+        logos = {c["id"]: c["snippet"]["thumbnails"].get("medium", c["snippet"]["thumbnails"].get("default", {})).get("url")
+                 for c in get_json("https://www.googleapis.com/youtube/v3/channels?" + q).get("items", [])}
+        for b in out:
+            b["logo"] = logos.get(b["channel_id"])
     return out
 
 
