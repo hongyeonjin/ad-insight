@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 09:24 KST",
+ "updated": "2026-11-29 10:02 KST",
  "previous": null,
  "videos": [
   {
@@ -8,16 +8,22 @@
    "channel": "아가리어터",
    "published": "2026-10-31",
    "seconds": 55,
-   "views": 3503741,
+   "views": 3508652,
    "likes": 5389,
    "type": "ad",
    "tags": [
     "성분·기술",
     "혜택·세일"
    ],
+   "words": [
+    "시카",
+    "수분",
+    "탄력",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.1538,
+   "like_rate": 0.1536,
    "new_this_week": false
   },
   {
@@ -32,6 +38,9 @@
    "tags": [
     "스타 모델"
    ],
+   "words": [
+    "모공"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.0396,
@@ -43,15 +52,16 @@
    "channel": "SK-II Korea",
    "published": "2026-10-06",
    "seconds": 57,
-   "views": 2532093,
+   "views": 2533210,
    "likes": 1004,
    "type": "ad",
    "tags": [
     "스타 모델"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.0397,
+   "like_rate": 0.0396,
    "new_this_week": false
   },
   {
@@ -60,11 +70,14 @@
    "channel": "청담동 마녀",
    "published": "2026-09-10",
    "seconds": 64,
-   "views": 2499753,
+   "views": 2501049,
    "likes": 1407,
    "type": "ad",
    "tags": [
     "제형·무드"
+   ],
+   "words": [
+    "모공"
    ],
    "views_gain": null,
    "likes_gain": null,
@@ -77,11 +90,14 @@
    "channel": "이상한 과자가게  weird sweets shop",
    "published": "2026-09-04",
    "seconds": 72,
-   "views": 2062590,
+   "views": 2062602,
    "likes": 26571,
    "type": "ad",
    "tags": [
     "혜택·세일"
+   ],
+   "words": [
+    "올리브영"
    ],
    "views_gain": null,
    "likes_gain": null,
@@ -100,6 +116,9 @@
    "tags": [
     "제약·더마"
    ],
+   "words": [
+    "수분"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.0003,
@@ -111,16 +130,19 @@
    "channel": "더마비 Derma:B",
    "published": "2026-10-01",
    "seconds": 30,
-   "views": 1984050,
+   "views": 1984116,
    "likes": 8092,
    "type": "ad",
    "tags": [
     "제약·더마",
     "성분·기술"
    ],
+   "words": [
+    "세라마이드"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.4079,
+   "like_rate": 0.4078,
    "new_this_week": false
   },
   {
@@ -133,6 +155,7 @@
    "likes": 7246,
    "type": "creator",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.3654,
@@ -150,6 +173,17 @@
    "tags": [
     "성분·기술"
    ],
+   "words": [
+    "PDRN",
+    "엑소좀",
+    "레티놀",
+    "시카",
+    "히알루론",
+    "선세럼",
+    "탄력",
+    "쿨링",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.4227,
@@ -161,10 +195,11 @@
    "channel": "Easy Bites",
    "published": "2026-09-12",
    "seconds": 31,
-   "views": 1471746,
+   "views": 1471752,
    "likes": 4033,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.274,
@@ -176,12 +211,13 @@
    "channel": "꿀템리뷰",
    "published": "2026-10-18",
    "seconds": 35,
-   "views": 730676,
+   "views": 729465,
    "likes": 124,
    "type": "ad",
    "tags": [
     "혜택·세일"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.017,
@@ -193,16 +229,19 @@
    "channel": "소살 Sora Salon",
    "published": "2026-09-01",
    "seconds": 1114,
-   "views": 633846,
+   "views": 633960,
    "likes": 2629,
    "type": "creator",
    "tags": [
     "제형·무드",
     "혜택·세일"
    ],
+   "words": [
+    "물광"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.4148,
+   "like_rate": 0.4147,
    "new_this_week": false
   },
   {
@@ -211,15 +250,16 @@
    "channel": "곰민영",
    "published": "2026-09-14",
    "seconds": 874,
-   "views": 611625,
-   "likes": 3431,
+   "views": 611639,
+   "likes": 3430,
    "type": "creator",
    "tags": [
     "제약·더마"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.561,
+   "like_rate": 0.5608,
    "new_this_week": false
   },
   {
@@ -234,9 +274,30 @@
    "tags": [
     "스타 모델"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.0316,
+   "new_this_week": false
+  },
+  {
+   "id": "EltOVp6KjEc",
+   "title": "K-뷰티로 외화 쓸어담는 중인 한국 브랜드 #CJ올리브영",
+   "channel": "의외로21",
+   "published": "2026-09-08",
+   "seconds": 43,
+   "views": 532091,
+   "likes": 2263,
+   "type": "ad",
+   "tags": [
+    "혜택·세일"
+   ],
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 0.4253,
    "new_this_week": false
   },
   {
@@ -245,15 +306,36 @@
    "channel": "아누누",
    "published": "2026-11-05",
    "seconds": 788,
-   "views": 529862,
+   "views": 529859,
    "likes": 2303,
    "type": "creator",
    "tags": [
     "혜택·세일"
    ],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.4346,
+   "new_this_week": false
+  },
+  {
+   "id": "i2T3C5WzlRM",
+   "title": "11월 올영 신상 + 세일템 살⁉️말 딱 정해줌!! #일리윤 [유료광고]",
+   "channel": "코덕요정🧚‍♀️",
+   "published": "2026-10-27",
+   "seconds": 49,
+   "views": 525360,
+   "likes": 8636,
+   "type": "ad",
+   "tags": [
+    "혜택·세일"
+   ],
+   "words": [],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 1.6438,
    "new_this_week": false
   },
   {
@@ -262,15 +344,18 @@
    "channel": "겸다미",
    "published": "2026-11-05",
    "seconds": 107,
-   "views": 523699,
-   "likes": 8870,
+   "views": 523909,
+   "likes": 8877,
    "type": "creator",
    "tags": [
     "혜택·세일"
    ],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.6937,
+   "like_rate": 1.6944,
    "new_this_week": false
   },
   {
@@ -279,15 +364,18 @@
    "channel": "피부조아정 강민정 - 피부과 전문의",
    "published": "2026-09-02",
    "seconds": 44,
-   "views": 484696,
-   "likes": 1572,
+   "views": 484820,
+   "likes": 1573,
    "type": "ad",
    "tags": [
     "제약·더마"
    ],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.3243,
+   "like_rate": 0.3245,
    "new_this_week": false
   },
   {
@@ -301,6 +389,9 @@
    "type": "creator",
    "tags": [
     "혜택·세일"
+   ],
+   "words": [
+    "올리브영"
    ],
    "views_gain": null,
    "likes_gain": null,
@@ -319,6 +410,9 @@
    "tags": [
     "혜택·세일"
    ],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.988,
@@ -335,6 +429,9 @@
    "type": "ad",
    "tags": [
     "혜택·세일"
+   ],
+   "words": [
+    "올리브영"
    ],
    "views_gain": null,
    "likes_gain": null,
@@ -354,6 +451,12 @@
     "성분·기술",
     "제형·무드"
    ],
+   "words": [
+    "세라마이드",
+    "나이아신",
+    "글로우",
+    "쿨링"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.5495,
@@ -372,6 +475,12 @@
     "성분·기술",
     "제형·무드"
    ],
+   "words": [
+    "세라마이드",
+    "시카",
+    "수분",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.8009,
@@ -389,6 +498,7 @@
    "tags": [
     "제형·무드"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.1649,
@@ -400,10 +510,14 @@
    "channel": "트렌드바구니",
    "published": "2026-10-09",
    "seconds": 30,
-   "views": 368888,
+   "views": 368924,
    "likes": 1808,
    "type": "ad",
    "tags": [],
+   "words": [
+    "수분",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.4901,
@@ -415,15 +529,16 @@
    "channel": "박지윤의 피부 설명서",
    "published": "2026-10-15",
    "seconds": 629,
-   "views": 366386,
+   "views": 366468,
    "likes": 2161,
    "type": "creator",
    "tags": [
     "제약·더마"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.5898,
+   "like_rate": 0.5897,
    "new_this_week": false
   },
   {
@@ -438,6 +553,10 @@
    "tags": [
     "제약·더마",
     "성분·기술"
+   ],
+   "words": [
+    "시카",
+    "모공"
    ],
    "views_gain": null,
    "likes_gain": null,
@@ -456,6 +575,7 @@
    "tags": [
     "제약·더마"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.2919,
@@ -467,12 +587,15 @@
    "channel": "파우치털이범",
    "published": "2026-09-22",
    "seconds": 27,
-   "views": 342501,
+   "views": 342503,
    "likes": 4935,
    "type": "ad",
    "tags": [
     "성분·기술",
     "제형·무드"
+   ],
+   "words": [
+    "PDRN"
    ],
    "views_gain": null,
    "likes_gain": null,
@@ -491,6 +614,7 @@
    "tags": [
     "혜택·세일"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 2.8366,
@@ -502,16 +626,21 @@
    "channel": "LeoJ Makeup",
    "published": "2026-11-27",
    "seconds": 1262,
-   "views": 303377,
-   "likes": 2527,
+   "views": 305844,
+   "likes": 2556,
    "type": "creator",
    "tags": [
     "성분·기술",
     "혜택·세일"
    ],
+   "words": [
+    "히알루론",
+    "수분",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.833,
+   "like_rate": 0.8357,
    "new_this_week": true
   },
   {
@@ -520,13 +649,14 @@
    "channel": "김퍼프PUFF",
    "published": "2026-09-18",
    "seconds": 35,
-   "views": 296317,
-   "likes": 4943,
+   "views": 296348,
+   "likes": 4944,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.6681,
+   "like_rate": 1.6683,
    "new_this_week": false
   },
   {
@@ -539,6 +669,7 @@
    "likes": 3403,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.1943,
@@ -550,12 +681,16 @@
    "channel": "Daily소현",
    "published": "2026-10-27",
    "seconds": 47,
-   "views": 278579,
-   "likes": 6079,
+   "views": 278631,
+   "likes": 6080,
    "type": "ad",
    "tags": [
     "성분·기술",
     "혜택·세일"
+   ],
+   "words": [
+    "시카",
+    "진정"
    ],
    "views_gain": null,
    "likes_gain": null,
@@ -572,6 +707,7 @@
    "likes": 2564,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.9246,
@@ -583,11 +719,15 @@
    "channel": "시온이야",
    "published": "2026-09-22",
    "seconds": 36,
-   "views": 272723,
+   "views": 272736,
    "likes": 2858,
    "type": "creator",
    "tags": [
     "제형·무드"
+   ],
+   "words": [
+    "글로우",
+    "올리브영"
    ],
    "views_gain": null,
    "likes_gain": null,
@@ -604,6 +744,9 @@
    "likes": 4385,
    "type": "creator",
    "tags": [],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.6524,
@@ -615,15 +758,16 @@
    "channel": "하나둘세민 SEMIN",
    "published": "2026-09-01",
    "seconds": 174,
-   "views": 261167,
-   "likes": 7751,
+   "views": 261179,
+   "likes": 7752,
    "type": "creator",
    "tags": [
     "혜택·세일"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.9678,
+   "like_rate": 2.9681,
    "new_this_week": false
   },
   {
@@ -636,6 +780,7 @@
    "likes": 4125,
    "type": "creator",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.6148,
@@ -651,6 +796,7 @@
    "likes": 3039,
    "type": "creator",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.2117,
@@ -662,13 +808,14 @@
    "channel": "만불",
    "published": "2026-11-07",
    "seconds": 54,
-   "views": 250373,
+   "views": 250744,
    "likes": 1185,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.4733,
+   "like_rate": 0.4726,
    "new_this_week": false
   },
   {
@@ -677,15 +824,23 @@
    "channel": "최종시안",
    "published": "2026-10-30",
    "seconds": 1338,
-   "views": 246350,
-   "likes": 2217,
+   "views": 246368,
+   "likes": 2218,
    "type": "creator",
    "tags": [
     "성분·기술"
    ],
+   "words": [
+    "세라마이드",
+    "펩타이드",
+    "히알루론",
+    "진정",
+    "모공",
+    "수분"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.8999,
+   "like_rate": 0.9003,
    "new_this_week": false
   },
   {
@@ -694,15 +849,16 @@
    "channel": "오션 OCEAN",
    "published": "2026-10-30",
    "seconds": 523,
-   "views": 246221,
+   "views": 246254,
    "likes": 2387,
    "type": "creator",
    "tags": [
     "제약·더마"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.9695,
+   "like_rate": 0.9693,
    "new_this_week": false
   },
   {
@@ -711,15 +867,16 @@
    "channel": "코덕요정🧚‍♀️",
    "published": "2026-09-23",
    "seconds": 25,
-   "views": 243918,
-   "likes": 2860,
+   "views": 243936,
+   "likes": 2861,
    "type": "ad",
    "tags": [
     "스타 모델"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.1725,
+   "like_rate": 1.1728,
    "new_this_week": false
   },
   {
@@ -728,16 +885,22 @@
    "channel": "디에디트 라이프 THE EDIT",
    "published": "2026-10-06",
    "seconds": 1170,
-   "views": 215078,
+   "views": 215198,
    "likes": 1158,
    "type": "creator",
    "tags": [
     "제약·더마",
     "성분·기술"
    ],
+   "words": [
+    "콜라겐",
+    "나이아신",
+    "비타민",
+    "수분"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.5384,
+   "like_rate": 0.5381,
    "new_this_week": false
   },
   {
@@ -746,13 +909,16 @@
    "channel": "로빗 lobit🐰🫧",
    "published": "2026-10-03",
    "seconds": 24,
-   "views": 204260,
+   "views": 204300,
    "likes": 2706,
    "type": "ad",
    "tags": [],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.3248,
+   "like_rate": 1.3245,
    "new_this_week": false
   },
   {
@@ -765,6 +931,7 @@
    "likes": 1352,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.6651,
@@ -782,6 +949,9 @@
    "tags": [
     "제형·무드"
    ],
+   "words": [
+    "글로우"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 5.9569,
@@ -793,13 +963,14 @@
    "channel": "Nilatelier",
    "published": "2026-11-10",
    "seconds": 28,
-   "views": 198009,
-   "likes": 4992,
+   "views": 198093,
+   "likes": 4995,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.5211,
+   "like_rate": 2.5215,
    "new_this_week": false
   },
   {
@@ -812,6 +983,9 @@
    "likes": 3600,
    "type": "creator",
    "tags": [],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.8791,
@@ -829,6 +1003,9 @@
    "tags": [
     "스타 모델"
    ],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.5769,
@@ -840,7 +1017,7 @@
    "channel": "지안씨JIANSSI",
    "published": "2026-10-26",
    "seconds": 1552,
-   "views": 184452,
+   "views": 184468,
    "likes": 1982,
    "type": "creator",
    "tags": [
@@ -848,9 +1025,19 @@
     "성분·기술",
     "제형·무드"
    ],
+   "words": [
+    "PDRN",
+    "세라마이드",
+    "어성초",
+    "글로우",
+    "진정",
+    "주름",
+    "수분",
+    "쿨링"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.0745,
+   "like_rate": 1.0744,
    "new_this_week": false
   },
   {
@@ -859,31 +1046,14 @@
    "channel": "이프 if",
    "published": "2026-10-03",
    "seconds": 45,
-   "views": 172269,
-   "likes": 3453,
+   "views": 172379,
+   "likes": 3454,
    "type": "creator",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.0044,
-   "new_this_week": false
-  },
-  {
-   "id": "ObSYSrZY-7M",
-   "title": "꼭 이렇게 쓰셔야해요‼️ 처음 보는 말랑쿠션 어뮤즈 누 세럼 쿠션 (어른여자 엔젤링광?)",
-   "channel": "Minsco 민스코",
-   "published": "2026-09-28",
-   "seconds": 790,
-   "views": 164926,
-   "likes": 875,
-   "type": "creator",
-   "tags": [
-    "제형·무드",
-    "혜택·세일"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.5305,
+   "like_rate": 2.0037,
    "new_this_week": false
   },
   {
@@ -892,17 +1062,42 @@
    "channel": "푸디젠 Foodie Jen",
    "published": "2026-11-28",
    "seconds": 60,
-   "views": 159182,
-   "likes": 2875,
+   "views": 169039,
+   "likes": 2992,
    "type": "ad",
    "tags": [
     "성분·기술",
     "혜택·세일"
    ],
+   "words": [
+    "PDRN"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.8061,
+   "like_rate": 1.77,
    "new_this_week": true
+  },
+  {
+   "id": "ObSYSrZY-7M",
+   "title": "꼭 이렇게 쓰셔야해요‼️ 처음 보는 말랑쿠션 어뮤즈 누 세럼 쿠션 (어른여자 엔젤링광?)",
+   "channel": "Minsco 민스코",
+   "published": "2026-09-28",
+   "seconds": 790,
+   "views": 164932,
+   "likes": 876,
+   "type": "creator",
+   "tags": [
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "words": [
+    "글로우",
+    "올리브영"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 0.5311,
+   "new_this_week": false
   },
   {
    "id": "4_YNWq5Kr7w",
@@ -916,6 +1111,7 @@
    "tags": [
     "혜택·세일"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.3347,
@@ -927,7 +1123,7 @@
    "channel": "현징이",
    "published": "2026-11-10",
    "seconds": 33,
-   "views": 150432,
+   "views": 150521,
    "likes": 2204,
    "type": "ad",
    "tags": [
@@ -935,9 +1131,13 @@
     "제형·무드",
     "혜택·세일"
    ],
+   "words": [
+    "모공",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.4651,
+   "like_rate": 1.4642,
    "new_this_week": false
   },
   {
@@ -946,13 +1146,14 @@
    "channel": "이노마 nomma",
    "published": "2026-10-01",
    "seconds": 114,
-   "views": 144872,
+   "views": 144888,
    "likes": 3551,
    "type": "creator",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.4511,
+   "like_rate": 2.4509,
    "new_this_week": false
   },
   {
@@ -961,13 +1162,16 @@
    "channel": "진뉴 JINNEW",
    "published": "2026-09-05",
    "seconds": 36,
-   "views": 143151,
+   "views": 143161,
    "likes": 1829,
    "type": "creator",
    "tags": [],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.2777,
+   "like_rate": 1.2776,
    "new_this_week": false
   },
   {
@@ -976,16 +1180,19 @@
    "channel": "조말랭Jomalraeng",
    "published": "2026-10-25",
    "seconds": 1860,
-   "views": 142565,
-   "likes": 1054,
+   "views": 142622,
+   "likes": 1055,
    "type": "creator",
    "tags": [
     "제형·무드",
     "혜택·세일"
    ],
+   "words": [
+    "글로우"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.7393,
+   "like_rate": 0.7397,
    "new_this_week": false
   },
   {
@@ -1001,6 +1208,10 @@
     "제형·무드",
     "혜택·세일"
    ],
+   "words": [
+    "글로우",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.3676,
@@ -1012,16 +1223,17 @@
    "channel": "동화약품(DongWha Pharm)",
    "published": "2026-11-27",
    "seconds": 48,
-   "views": 137806,
-   "likes": 6065,
+   "views": 138225,
+   "likes": 6082,
    "type": "ad",
    "tags": [
     "스타 모델",
     "제약·더마"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 4.4011,
+   "like_rate": 4.4001,
    "new_this_week": true
   },
   {
@@ -1030,15 +1242,20 @@
    "channel": "현징이",
    "published": "2026-11-20",
    "seconds": 42,
-   "views": 137687,
-   "likes": 1989,
+   "views": 137719,
+   "likes": 1990,
    "type": "ad",
    "tags": [
     "제형·무드"
    ],
+   "words": [
+    "톤업",
+    "미백",
+    "주름"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.4446,
+   "like_rate": 1.445,
    "new_this_week": false
   },
   {
@@ -1047,15 +1264,16 @@
    "channel": "잉구EEN9",
    "published": "2026-09-01",
    "seconds": 154,
-   "views": 137243,
-   "likes": 1463,
+   "views": 137238,
+   "likes": 1462,
    "type": "creator",
    "tags": [
     "혜택·세일"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.066,
+   "like_rate": 1.0653,
    "new_this_week": false
   },
   {
@@ -1064,15 +1282,18 @@
    "channel": "톡신TOXIN",
    "published": "2026-09-03",
    "seconds": 149,
-   "views": 137180,
+   "views": 137186,
    "likes": 2033,
    "type": "creator",
    "tags": [
     "혜택·세일"
    ],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.482,
+   "like_rate": 1.4819,
    "new_this_week": false
   },
   {
@@ -1081,15 +1302,18 @@
    "channel": "이프 if",
    "published": "2026-10-23",
    "seconds": 48,
-   "views": 137029,
-   "likes": 1567,
+   "views": 137049,
+   "likes": 1566,
    "type": "creator",
    "tags": [
     "성분·기술"
    ],
+   "words": [
+    "엑소좀"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.1436,
+   "like_rate": 1.1427,
    "new_this_week": false
   },
   {
@@ -1102,9 +1326,28 @@
    "likes": 2159,
    "type": "creator",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.5776,
+   "new_this_week": false
+  },
+  {
+   "id": "mo2petrXLe8",
+   "title": "올리브영 10월 신상 라인업 딱 알려줄게! 올영가서 이것만 봐‼️",
+   "channel": "현징이",
+   "published": "2026-10-02",
+   "seconds": 33,
+   "views": 135952,
+   "likes": 2093,
+   "type": "ad",
+   "tags": [],
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 1.5395,
    "new_this_week": false
   },
   {
@@ -1113,37 +1356,41 @@
    "channel": "지냐 Jinyaa",
    "published": "2026-11-28",
    "seconds": 2121,
-   "views": 134409,
-   "likes": 1711,
+   "views": 135869,
+   "likes": 1739,
    "type": "creator",
    "tags": [
     "성분·기술",
     "제형·무드",
     "혜택·세일"
    ],
+   "words": [
+    "펩타이드",
+    "어성초",
+    "글로우",
+    "진정",
+    "수분",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.273,
+   "like_rate": 1.2799,
    "new_this_week": true
   },
   {
-   "id": "NUGnloqNTF4",
-   "title": "10월 올리브영 할인정보 + 가을신상 모음zip I 레올영픽 ep.06",
-   "channel": "LeoJ Makeup",
-   "published": "2026-10-06",
-   "seconds": 170,
-   "views": 131175,
-   "likes": 1608,
-   "type": "creator",
-   "tags": [
-    "스타 모델",
-    "성분·기술",
-    "제형·무드",
-    "혜택·세일"
-   ],
+   "id": "8W6BU8OCWdY",
+   "title": "연예인들 사이에서 소문난 피부 관리템 #백지영 #선우용여 #정석원 #세럼추천",
+   "channel": "만템",
+   "published": "2026-11-09",
+   "seconds": 15,
+   "views": 133653,
+   "likes": 603,
+   "type": "ad",
+   "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.2258,
+   "like_rate": 0.4512,
    "new_this_week": false
   },
   {
@@ -1158,25 +1405,35 @@
    "tags": [
     "혜택·세일"
    ],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": null,
    "new_this_week": false
   },
   {
-   "id": "tgwQ7NaaDB0",
-   "title": "올영추천템 건성 지성 피부별 올리브영 추천 | 수분크림 클렌징폼",
-   "channel": "피부닥터 전일근",
-   "published": "2026-10-11",
-   "seconds": 8,
-   "views": 125067,
-   "likes": 428,
-   "type": "ad",
-   "tags": [],
+   "id": "ASoCjJpCp48",
+   "title": "(광고X) \"이게 만원대..?\" 가성비 좋은 올리브영 필수템 5가지를 13년차 피부과 전문의가 알려드립니다!",
+   "channel": "박지윤의 피부 설명서",
+   "published": "2026-11-26",
+   "seconds": 820,
+   "views": 118969,
+   "likes": 717,
+   "type": "creator",
+   "tags": [
+    "제약·더마"
+   ],
+   "words": [
+    "주름",
+    "탄력",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.3422,
-   "new_this_week": false
+   "like_rate": 0.6027,
+   "new_this_week": true
   },
   {
    "id": "gRrukf2_SmY",
@@ -1188,27 +1445,17 @@
    "likes": 47,
    "type": "ad",
    "tags": [],
+   "words": [
+    "어성초",
+    "톤업",
+    "진정",
+    "수분",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.0397,
    "new_this_week": false
-  },
-  {
-   "id": "ASoCjJpCp48",
-   "title": "(광고X) \"이게 만원대..?\" 가성비 좋은 올리브영 필수템 5가지를 13년차 피부과 전문의가 알려드립니다!",
-   "channel": "박지윤의 피부 설명서",
-   "published": "2026-11-26",
-   "seconds": 820,
-   "views": 117701,
-   "likes": 712,
-   "type": "creator",
-   "tags": [
-    "제약·더마"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.6049,
-   "new_this_week": true
   },
   {
    "id": "qfWdHorByTw",
@@ -1216,15 +1463,16 @@
    "channel": "추구미",
    "published": "2026-11-28",
    "seconds": 32,
-   "views": 116607,
-   "likes": 2516,
+   "views": 117174,
+   "likes": 2548,
    "type": "ad",
    "tags": [
     "혜택·세일"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.1577,
+   "like_rate": 2.1745,
    "new_this_week": true
   },
   {
@@ -1233,16 +1481,19 @@
    "channel": "안선영의 이중생활",
    "published": "2026-11-26",
    "seconds": 1300,
-   "views": 112947,
-   "likes": 624,
+   "views": 114133,
+   "likes": 632,
    "type": "creator",
    "tags": [
     "스타 모델",
     "혜택·세일"
    ],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.5525,
+   "like_rate": 0.5537,
    "new_this_week": true
   },
   {
@@ -1251,15 +1502,16 @@
    "channel": "조말랭Jomalraeng",
    "published": "2026-11-02",
    "seconds": 50,
-   "views": 112323,
+   "views": 112325,
    "likes": 2600,
    "type": "creator",
    "tags": [
     "혜택·세일"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.3148,
+   "like_rate": 2.3147,
    "new_this_week": false
   },
   {
@@ -1268,13 +1520,14 @@
    "channel": "살다보니 그렇더라",
    "published": "2026-11-11",
    "seconds": 6,
-   "views": 111738,
-   "likes": 1046,
+   "views": 111872,
+   "likes": 1048,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.9361,
+   "like_rate": 0.9368,
    "new_this_week": false
   },
   {
@@ -1287,6 +1540,9 @@
    "likes": null,
    "type": "creator",
    "tags": [],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": null,
@@ -1298,51 +1554,21 @@
    "channel": "스칼렛 언니",
    "published": "2026-11-15",
    "seconds": 773,
-   "views": 100720,
-   "likes": 654,
+   "views": 100847,
+   "likes": 655,
    "type": "creator",
    "tags": [
     "제형·무드",
     "혜택·세일"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.6493,
-   "new_this_week": false
-  },
-  {
-   "id": "CFWvnB6R3SQ",
-   "title": "광고❌ 올영 블프 월급 전 지름신 강림한 코덕의 내돈내산 10만원치 올영깡... #올영추천템 #올영깡",
-   "channel": "겸다미",
-   "published": "2026-11-03",
-   "seconds": 59,
-   "views": 97354,
-   "likes": 1154,
-   "type": "creator",
-   "tags": [
-    "제형·무드",
-    "혜택·세일"
+   "words": [
+    "글로우",
+    "수분",
+    "올리브영"
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.1854,
-   "new_this_week": false
-  },
-  {
-   "id": "GvyCUHHSAPU",
-   "title": "대형 헬로키티 들고 올리브영 본사 갔더니 마케팅팀이 날 찾기 시작함ㅋㅋ | 초대형 키티 프로젝트 4/4",
-   "channel": "신상털이범",
-   "published": "2026-10-01",
-   "seconds": 69,
-   "views": 88082,
-   "likes": 749,
-   "type": "ad",
-   "tags": [
-    "스타 모델"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.8503,
+   "like_rate": 0.6495,
    "new_this_week": false
   },
   {
@@ -1351,11 +1577,14 @@
    "channel": "디에디트 라이프 THE EDIT",
    "published": "2026-10-23",
    "seconds": 42,
-   "views": 87465,
+   "views": 87457,
    "likes": 404,
    "type": "creator",
    "tags": [
     "성분·기술"
+   ],
+   "words": [
+    "나이아신"
    ],
    "views_gain": null,
    "likes_gain": null,
@@ -1368,15 +1597,16 @@
    "channel": "INBORA인보라",
    "published": "2026-11-23",
    "seconds": 646,
-   "views": 86083,
-   "likes": 481,
+   "views": 86116,
+   "likes": 482,
    "type": "creator",
    "tags": [
     "제형·무드"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.5588,
+   "like_rate": 0.5597,
    "new_this_week": true
   },
   {
@@ -1385,15 +1615,19 @@
    "channel": "결씨 kyeol_see",
    "published": "2026-11-03",
    "seconds": 25,
-   "views": 72401,
-   "likes": 514,
+   "views": 72477,
+   "likes": 515,
    "type": "ad",
    "tags": [
     "제형·무드"
    ],
+   "words": [
+    "글로우",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.7099,
+   "like_rate": 0.7106,
    "new_this_week": false
   },
   {
@@ -1402,13 +1636,14 @@
    "channel": "Jiwon 지원",
    "published": "2026-11-27",
    "seconds": 58,
-   "views": 71530,
-   "likes": 3021,
-   "type": "ad",
+   "views": 71744,
+   "likes": 3036,
+   "type": "creator",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 4.2234,
+   "like_rate": 4.2317,
    "new_this_week": true
   },
   {
@@ -1421,26 +1656,10 @@
    "likes": 743,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.0413,
-   "new_this_week": true
-  },
-  {
-   "id": "Zevjdtz2e4o",
-   "title": "광고❌ 12월 올영세일 결제 전 보세요🚨 화장품 개발자가 매일 쓰는 찐템 22개",
-   "channel": "스칼렛 언니",
-   "published": "2026-11-26",
-   "seconds": 1334,
-   "views": 69134,
-   "likes": 661,
-   "type": "creator",
-   "tags": [
-    "혜택·세일"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.9561,
    "new_this_week": true
   },
   {
@@ -1449,15 +1668,38 @@
    "channel": "럽코",
    "published": "2026-11-28",
    "seconds": 26,
-   "views": 68973,
-   "likes": 1695,
+   "views": 69689,
+   "likes": 1749,
    "type": "creator",
    "tags": [
     "혜택·세일"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.4575,
+   "like_rate": 2.5097,
+   "new_this_week": true
+  },
+  {
+   "id": "Zevjdtz2e4o",
+   "title": "광고❌ 12월 올영세일 결제 전 보세요🚨 화장품 개발자가 매일 쓰는 찐템 22개",
+   "channel": "스칼렛 언니",
+   "published": "2026-11-26",
+   "seconds": 1334,
+   "views": 69406,
+   "likes": 666,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "words": [
+    "선세럼",
+    "수분",
+    "올리브영"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 0.9596,
    "new_this_week": true
   },
   {
@@ -1466,16 +1708,19 @@
    "channel": "선스캣 sun's cat",
    "published": "2026-11-27",
    "seconds": 46,
-   "views": 67612,
-   "likes": 1090,
+   "views": 67717,
+   "likes": 1093,
    "type": "ad",
    "tags": [
     "제형·무드",
     "혜택·세일"
    ],
+   "words": [
+    "글로우"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.6121,
+   "like_rate": 1.6141,
    "new_this_week": true
   },
   {
@@ -1491,27 +1736,15 @@
     "제약·더마",
     "제형·무드"
    ],
+   "words": [
+    "선세럼",
+    "글로우",
+    "모공"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.364,
    "new_this_week": false
-  },
-  {
-   "id": "jqtn1eXp8cU",
-   "title": "롬앤 듀얼립 먼저 써볼 100명의 달미 구함⭐️🌙",
-   "channel": "이별미 Byeolmii",
-   "published": "2026-11-22",
-   "seconds": 83,
-   "views": 64998,
-   "likes": 1539,
-   "type": "creator",
-   "tags": [
-    "제형·무드"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.3678,
-   "new_this_week": true
   },
   {
    "id": "9OnRouiGiD4",
@@ -1519,15 +1752,36 @@
    "channel": "은하루",
    "published": "2026-11-28",
    "seconds": 37,
-   "views": 64688,
-   "likes": 896,
+   "views": 65614,
+   "likes": 917,
    "type": "creator",
    "tags": [
     "혜택·세일"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.3851,
+   "like_rate": 1.3976,
+   "new_this_week": true
+  },
+  {
+   "id": "jqtn1eXp8cU",
+   "title": "롬앤 듀얼립 먼저 써볼 100명의 달미 구함⭐️🌙",
+   "channel": "이별미 Byeolmii",
+   "published": "2026-11-22",
+   "seconds": 83,
+   "views": 65031,
+   "likes": 1540,
+   "type": "creator",
+   "tags": [
+    "제형·무드"
+   ],
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 2.3681,
    "new_this_week": true
   },
   {
@@ -1542,6 +1796,10 @@
    "tags": [
     "성분·기술"
    ],
+   "words": [
+    "시카",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.0953,
@@ -1553,10 +1811,11 @@
    "channel": "채울렛",
    "published": "2026-11-12",
    "seconds": 50,
-   "views": 54901,
-   "likes": 1282,
+   "views": 54943,
+   "likes": 1283,
    "type": "creator",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 2.3351,
@@ -1572,6 +1831,9 @@
    "likes": 731,
    "type": "creator",
    "tags": [],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.5207,
@@ -1587,6 +1849,7 @@
    "likes": 960,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 2.1228,
@@ -1598,35 +1861,21 @@
    "channel": "혜니알",
    "published": "2026-11-26",
    "seconds": 807,
-   "views": 44867,
-   "likes": 292,
+   "views": 45058,
+   "likes": 293,
    "type": "creator",
    "tags": [
     "스타 모델",
     "혜택·세일"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.6508,
-   "new_this_week": true
-  },
-  {
-   "id": "zOhyoDlBq8Q",
-   "title": "직접 써보고 효과 본 나이아신아마이드 앰플 세럼 추천 (광고❌)",
-   "channel": "피부에 진짜 도움이 되는 꿀팁 l 글로희",
-   "published": "2026-09-09",
-   "seconds": 331,
-   "views": 44050,
-   "likes": 217,
-   "type": "creator",
-   "tags": [
-    "제약·더마",
-    "성분·기술"
+   "words": [
+    "쿨링",
+    "올리브영"
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.4926,
-   "new_this_week": false
+   "like_rate": 0.6503,
+   "new_this_week": true
   },
   {
    "id": "FPYjtAVQuAQ",
@@ -1634,10 +1883,11 @@
    "channel": "Minsco 민스코",
    "published": "2026-11-04",
    "seconds": 75,
-   "views": 43509,
+   "views": 43508,
    "likes": 444,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.0205,
@@ -1649,16 +1899,20 @@
    "channel": "말랑일기",
    "published": "2026-11-02",
    "seconds": 38,
-   "views": 42990,
+   "views": 42989,
    "likes": 851,
    "type": "ad",
    "tags": [
     "제약·더마",
     "혜택·세일"
    ],
+   "words": [
+    "진정",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.9795,
+   "like_rate": 1.9796,
    "new_this_week": false
   },
   {
@@ -1667,16 +1921,19 @@
    "channel": "암 찾는 의사 이원경",
    "published": "2026-11-27",
    "seconds": 1092,
-   "views": 41238,
-   "likes": 383,
+   "views": 41726,
+   "likes": 391,
    "type": "creator",
    "tags": [
     "스타 모델",
     "제약·더마"
    ],
+   "words": [
+    "주름"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.9288,
+   "like_rate": 0.9371,
    "new_this_week": true
   },
   {
@@ -1685,13 +1942,14 @@
    "channel": "mina in york 미나",
    "published": "2026-11-26",
    "seconds": 76,
-   "views": 36037,
-   "likes": 547,
+   "views": 36149,
+   "likes": 551,
    "type": "creator",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.5179,
+   "like_rate": 1.5242,
    "new_this_week": true
   },
   {
@@ -1700,13 +1958,14 @@
    "channel": "한국뷰티패치",
    "published": "2026-11-23",
    "seconds": 39,
-   "views": 35579,
+   "views": 35667,
    "likes": 544,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.529,
+   "like_rate": 1.5252,
    "new_this_week": true
   },
   {
@@ -1715,16 +1974,20 @@
    "channel": "현징이",
    "published": "2026-11-26",
    "seconds": 37,
-   "views": 33466,
+   "views": 33515,
    "likes": 828,
    "type": "ad",
    "tags": [
     "제형·무드",
     "혜택·세일"
    ],
+   "words": [
+    "수분",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.4742,
+   "like_rate": 2.4705,
    "new_this_week": true
   },
   {
@@ -1733,16 +1996,44 @@
    "channel": "뷰돈나",
    "published": "2026-11-25",
    "seconds": 35,
-   "views": 30616,
+   "views": 30758,
    "likes": 397,
    "type": "ad",
    "tags": [
     "성분·기술",
     "혜택·세일"
    ],
+   "words": [
+    "히알루론",
+    "수분",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.2967,
+   "like_rate": 1.2907,
+   "new_this_week": true
+  },
+  {
+   "id": "bwAz9mPg7bw",
+   "title": "광고❌올영세일에 돈 아깝게 낭비하지 마세요! | 장벽크림 팩폭리뷰",
+   "channel": "비트 BTE",
+   "published": "2026-11-27",
+   "seconds": 747,
+   "views": 30462,
+   "likes": 100,
+   "type": "creator",
+   "tags": [
+    "성분·기술",
+    "혜택·세일"
+   ],
+   "words": [
+    "세라마이드",
+    "시카",
+    "수분"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 0.3283,
    "new_this_week": true
   },
   {
@@ -1755,27 +2046,10 @@
    "likes": 0,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.0,
-   "new_this_week": true
-  },
-  {
-   "id": "bwAz9mPg7bw",
-   "title": "광고❌올영세일에 돈 아깝게 낭비하지 마세요! | 장벽크림 팩폭리뷰",
-   "channel": "비트 BTE",
-   "published": "2026-11-27",
-   "seconds": 747,
-   "views": 30143,
-   "likes": 100,
-   "type": "creator",
-   "tags": [
-    "성분·기술",
-    "혜택·세일"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.3318,
    "new_this_week": true
   },
   {
@@ -1784,15 +2058,16 @@
    "channel": "고니 goeun",
    "published": "2026-11-27",
    "seconds": 1868,
-   "views": 27484,
+   "views": 27638,
    "likes": 374,
    "type": "creator",
    "tags": [
     "혜택·세일"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.3608,
+   "like_rate": 1.3532,
    "new_this_week": true
   },
   {
@@ -1801,33 +2076,19 @@
    "channel": "홀앙희",
    "published": "2026-11-27",
    "seconds": 31,
-   "views": 27391,
-   "likes": 516,
+   "views": 27447,
+   "likes": 518,
    "type": "ad",
    "tags": [
     "혜택·세일"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.8838,
-   "new_this_week": true
-  },
-  {
-   "id": "-XpL1hr7zUQ",
-   "title": "광고❌브랜드 눈치 안보고 추천해주는 올리브영 기초템",
-   "channel": "비트 BTE",
-   "published": "2026-09-18",
-   "seconds": 615,
-   "views": 26587,
-   "likes": 104,
-   "type": "creator",
-   "tags": [
-    "혜택·세일"
+   "words": [
+    "올리브영"
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.3912,
-   "new_this_week": false
+   "like_rate": 1.8873,
+   "new_this_week": true
   },
   {
    "id": "08709Ec5GYc",
@@ -1841,6 +2102,10 @@
    "tags": [
     "성분·기술"
    ],
+   "words": [
+    "PDRN",
+    "시카"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.4637,
@@ -1852,15 +2117,16 @@
    "channel": "에잇 EiGHT",
    "published": "2026-11-26",
    "seconds": 38,
-   "views": 26365,
+   "views": 26433,
    "likes": 394,
    "type": "ad",
    "tags": [
     "혜택·세일"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.4944,
+   "like_rate": 1.4906,
    "new_this_week": true
   },
   {
@@ -1869,35 +2135,36 @@
    "channel": "수리얼 SUREAL",
    "published": "2026-11-26",
    "seconds": 1290,
-   "views": 25835,
-   "likes": 259,
+   "views": 26084,
+   "likes": 262,
    "type": "creator",
    "tags": [
     "성분·기술",
     "제형·무드",
     "혜택·세일"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.0025,
-   "new_this_week": true
-  },
-  {
-   "id": "T7TqmVHM-0s",
-   "title": "광고❌ 어뮤즈 누 세럼 볼륨 글로우업 쿠션 VS 클리오 킬 커버 글래스 쿠션 | 내돈내산 팩폭리뷰",
-   "channel": "채우 Chaewoo",
-   "published": "2026-09-30",
-   "seconds": 986,
-   "views": 25751,
-   "likes": 147,
-   "type": "creator",
-   "tags": [
-    "제형·무드"
+   "words": [
+    "PDRN",
+    "세라마이드",
+    "콜라겐",
+    "펩타이드",
+    "나이아신",
+    "히알루론",
+    "비타민",
+    "병풀",
+    "톤업",
+    "글로우",
+    "미백",
+    "주름",
+    "모공",
+    "수분",
+    "탄력",
+    "올리브영"
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.5709,
-   "new_this_week": false
+   "like_rate": 1.0044,
+   "new_this_week": true
   },
   {
    "id": "C9cByvo-mQ8",
@@ -1909,6 +2176,7 @@
    "likes": 111,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.4813,
@@ -1924,27 +2192,11 @@
    "likes": 30,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.1312,
    "new_this_week": false
-  },
-  {
-   "id": "_mYIDuNVaic",
-   "title": "올해 마지막 올영세일, 딱 하나만 사라한다면?!!",
-   "channel": "예은 yerendipity",
-   "published": "2026-11-28",
-   "seconds": 54,
-   "views": 20630,
-   "likes": 518,
-   "type": "ad",
-   "tags": [
-    "혜택·세일"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.5109,
-   "new_this_week": true
   },
   {
    "id": "cCubwRAj1gI",
@@ -1952,15 +2204,40 @@
    "channel": "하이영Hi, Young",
    "published": "2026-11-28",
    "seconds": 41,
-   "views": 20309,
-   "likes": 248,
+   "views": 20968,
+   "likes": 255,
    "type": "creator",
    "tags": [
     "혜택·세일"
    ],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.2211,
+   "like_rate": 1.2161,
+   "new_this_week": true
+  },
+  {
+   "id": "_mYIDuNVaic",
+   "title": "올해 마지막 올영세일, 딱 하나만 사라한다면?!!",
+   "channel": "예은 yerendipity",
+   "published": "2026-11-28",
+   "seconds": 54,
+   "views": 20836,
+   "likes": 526,
+   "type": "ad",
+   "tags": [
+    "혜택·세일"
+   ],
+   "words": [
+    "수분",
+    "올리브영",
+    "1+1"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 2.5245,
    "new_this_week": true
   },
   {
@@ -1973,27 +2250,10 @@
    "likes": 32,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.1579,
-   "new_this_week": false
-  },
-  {
-   "id": "l0SWGRCJKBs",
-   "title": "(광고❌) 뛰어난 제품력에 그렇지 못한 퍼프..😱 어뮤즈 누 세럼 볼륨 글로우업 쿠션 내돈내산 리뷰 l 환절기쿠션, 신상쿠션, 겨울쿠션, 건성쿠션, 지성쿠션, 쿠션추천",
-   "channel": "유알비 UareB",
-   "published": "2026-09-30",
-   "seconds": 888,
-   "views": 20256,
-   "likes": 136,
-   "type": "creator",
-   "tags": [
-    "제형·무드",
-    "혜택·세일"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.6714,
    "new_this_week": false
   },
   {
@@ -2006,6 +2266,9 @@
    "likes": 113,
    "type": "ad",
    "tags": [],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.5639,
@@ -2017,15 +2280,18 @@
    "channel": "히메",
    "published": "2026-11-25",
    "seconds": 30,
-   "views": 19826,
-   "likes": 473,
+   "views": 19837,
+   "likes": 472,
    "type": "ad",
    "tags": [
     "혜택·세일"
    ],
+   "words": [
+    "수분"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.3858,
+   "like_rate": 2.3794,
    "new_this_week": true
   },
   {
@@ -2038,6 +2304,7 @@
    "likes": 55,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.2904,
@@ -2049,16 +2316,20 @@
    "channel": "조말랭Jomalraeng",
    "published": "2026-11-25",
    "seconds": 1636,
-   "views": 18746,
-   "likes": 247,
+   "views": 18786,
+   "likes": 249,
    "type": "creator",
    "tags": [
     "제약·더마",
     "성분·기술"
    ],
+   "words": [
+    "나이아신",
+    "진정"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.3176,
+   "like_rate": 1.3255,
    "new_this_week": true
   },
   {
@@ -2075,6 +2346,10 @@
     "제형·무드",
     "혜택·세일"
    ],
+   "words": [
+    "모공",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 2.6071,
@@ -2086,17 +2361,22 @@
    "channel": "뷰돈나",
    "published": "2026-11-26",
    "seconds": 39,
-   "views": 15433,
-   "likes": 311,
+   "views": 15466,
+   "likes": 314,
    "type": "ad",
    "tags": [
     "성분·기술",
     "제형·무드",
     "혜택·세일"
    ],
+   "words": [
+    "콜라겐",
+    "펩타이드",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.0152,
+   "like_rate": 2.0303,
    "new_this_week": true
   },
   {
@@ -2105,15 +2385,18 @@
    "channel": "늘리뷰",
    "published": "2026-11-25",
    "seconds": 30,
-   "views": 14896,
-   "likes": 120,
+   "views": 15050,
+   "likes": 126,
    "type": "ad",
    "tags": [
     "혜택·세일"
    ],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.8056,
+   "like_rate": 0.8372,
    "new_this_week": true
   },
   {
@@ -2122,12 +2405,13 @@
    "channel": "효블리 Hyovely",
    "published": "2026-11-28",
    "seconds": 46,
-   "views": 14408,
+   "views": 14624,
    "likes": null,
    "type": "creator",
    "tags": [
     "혜택·세일"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": null,
@@ -2139,13 +2423,14 @@
    "channel": "추구미",
    "published": "2026-11-26",
    "seconds": 22,
-   "views": 13723,
-   "likes": 351,
+   "views": 13764,
+   "likes": 352,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.5577,
+   "like_rate": 2.5574,
    "new_this_week": true
   },
   {
@@ -2154,13 +2439,18 @@
    "channel": "찐콕이",
    "published": "2026-11-22",
    "seconds": 21,
-   "views": 13219,
-   "likes": 94,
+   "views": 13271,
+   "likes": 95,
    "type": "ad",
    "tags": [],
+   "words": [
+    "주름",
+    "수분",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.7111,
+   "like_rate": 0.7158,
    "new_this_week": true
   },
   {
@@ -2169,15 +2459,19 @@
    "channel": "김와짝",
    "published": "2026-11-26",
    "seconds": 17,
-   "views": 12790,
+   "views": 12789,
    "likes": 354,
    "type": "ad",
    "tags": [
     "혜택·세일"
    ],
+   "words": [
+    "주름",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.7678,
+   "like_rate": 2.768,
    "new_this_week": true
   },
   {
@@ -2186,15 +2480,18 @@
    "channel": "현징이",
    "published": "2026-11-27",
    "seconds": 25,
-   "views": 12650,
-   "likes": 387,
+   "views": 12713,
+   "likes": 390,
    "type": "ad",
    "tags": [
     "혜택·세일"
    ],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 3.0593,
+   "like_rate": 3.0677,
    "new_this_week": true
   },
   {
@@ -2207,6 +2504,9 @@
    "likes": 86,
    "type": "creator",
    "tags": [],
+   "words": [
+    "어성초"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.6983,
@@ -2225,6 +2525,7 @@
     "제약·더마",
     "혜택·세일"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 3.2588,
@@ -2236,15 +2537,16 @@
    "channel": "유나러부",
    "published": "2026-11-25",
    "seconds": 56,
-   "views": 12164,
-   "likes": 259,
+   "views": 12193,
+   "likes": 260,
    "type": "ad",
    "tags": [
     "혜택·세일"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.1292,
+   "like_rate": 2.1324,
    "new_this_week": true
   },
   {
@@ -2253,11 +2555,14 @@
    "channel": "데이 DAY",
    "published": "2026-11-28",
    "seconds": 1950,
-   "views": 11879,
+   "views": 12049,
    "likes": null,
    "type": "creator",
    "tags": [
     "혜택·세일"
+   ],
+   "words": [
+    "진정"
    ],
    "views_gain": null,
    "likes_gain": null,
@@ -2277,6 +2582,11 @@
     "제약·더마",
     "성분·기술"
    ],
+   "words": [
+    "세라마이드",
+    "시카",
+    "진정"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.354,
@@ -2288,15 +2598,16 @@
    "channel": "리뷰한다 송미니",
    "published": "2026-11-28",
    "seconds": 52,
-   "views": 11237,
-   "likes": 174,
+   "views": 11432,
+   "likes": 182,
    "type": "creator",
    "tags": [
     "혜택·세일"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.5485,
+   "like_rate": 1.592,
    "new_this_week": true
   },
   {
@@ -2305,15 +2616,18 @@
    "channel": "홀앙희",
    "published": "2026-11-28",
    "seconds": 36,
-   "views": 11082,
-   "likes": 231,
+   "views": 11111,
+   "likes": 232,
    "type": "ad",
    "tags": [
     "혜택·세일"
    ],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.0845,
+   "like_rate": 2.088,
    "new_this_week": true
   },
   {
@@ -2322,15 +2636,18 @@
    "channel": "늘리뷰",
    "published": "2026-11-24",
    "seconds": 34,
-   "views": 10483,
-   "likes": 99,
+   "views": 10547,
+   "likes": 100,
    "type": "ad",
    "tags": [
     "혜택·세일"
    ],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.9444,
+   "like_rate": 0.9481,
    "new_this_week": true
   },
   {
@@ -2339,16 +2656,20 @@
    "channel": "오영주 OH!YOUNGJOO",
    "published": "2026-11-28",
    "seconds": 1599,
-   "views": 9533,
-   "likes": 106,
+   "views": 9887,
+   "likes": 110,
    "type": "creator",
    "tags": [
     "제형·무드",
     "혜택·세일"
    ],
+   "words": [
+    "주름",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.1119,
+   "like_rate": 1.1126,
    "new_this_week": true
   },
   {
@@ -2357,13 +2678,34 @@
    "channel": "핏약사",
    "published": "2026-11-23",
    "seconds": 31,
-   "views": 9281,
+   "views": 9320,
    "likes": 65,
    "type": "creator",
    "tags": [],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.7004,
+   "like_rate": 0.6974,
+   "new_this_week": true
+  },
+  {
+   "id": "8rYBQOZeEHc",
+   "title": "(광고❌) 아직도 여름에 쓰던 쿠션 쓰는 거 아니죠?! ❄️겨울에 맞는 쿠션 피부타입별로 추천드릴게요! (ft.메이크업 아티스트 PICK)",
+   "channel": "희소 heeso makeup",
+   "published": "2026-11-28",
+   "seconds": 1648,
+   "views": 9055,
+   "likes": 97,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "words": [],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 1.0712,
    "new_this_week": true
   },
   {
@@ -2381,26 +2723,17 @@
     "제형·무드",
     "혜택·세일"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": null,
-   "new_this_week": true
-  },
-  {
-   "id": "8rYBQOZeEHc",
-   "title": "(광고❌) 아직도 여름에 쓰던 쿠션 쓰는 거 아니죠?! ❄️겨울에 맞는 쿠션 피부타입별로 추천드릴게요! (ft.메이크업 아티스트 PICK)",
-   "channel": "희소 heeso makeup",
-   "published": "2026-11-28",
-   "seconds": 1648,
-   "views": 8599,
-   "likes": 87,
-   "type": "creator",
-   "tags": [
-    "혜택·세일"
+   "words": [
+    "콜라겐",
+    "펩타이드",
+    "글로우",
+    "주름",
+    "탄력",
+    "올리브영"
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.0117,
+   "like_rate": null,
    "new_this_week": true
   },
   {
@@ -2415,6 +2748,11 @@
    "tags": [
     "성분·기술",
     "제형·무드"
+   ],
+   "words": [
+    "PDRN",
+    "수분",
+    "탄력"
    ],
    "views_gain": null,
    "likes_gain": null,
@@ -2433,6 +2771,10 @@
    "tags": [
     "스타 모델"
    ],
+   "words": [
+    "선세럼",
+    "탄력"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.2946,
@@ -2448,6 +2790,9 @@
    "likes": 90,
    "type": "ad",
    "tags": [],
+   "words": [
+    "톤업"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.2317,
@@ -2459,8 +2804,8 @@
    "channel": "유리 YURI",
    "published": "2026-11-27",
    "seconds": 90,
-   "views": 7021,
-   "likes": 130,
+   "views": 7065,
+   "likes": 132,
    "type": "creator",
    "tags": [
     "스타 모델",
@@ -2468,9 +2813,14 @@
     "제형·무드",
     "혜택·세일"
    ],
+   "words": [
+    "비타민",
+    "탄력",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.8516,
+   "like_rate": 1.8684,
    "new_this_week": true
   },
   {
@@ -2483,6 +2833,9 @@
    "likes": 93,
    "type": "ad",
    "tags": [],
+   "words": [
+    "톤업"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.3291,
@@ -2498,6 +2851,7 @@
    "likes": 141,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 2.0566,
@@ -2517,6 +2871,17 @@
     "제약·더마",
     "성분·기술"
    ],
+   "words": [
+    "PDRN",
+    "엑소좀",
+    "세라마이드",
+    "콜라겐",
+    "펩타이드",
+    "시카",
+    "어성초",
+    "미백",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.6766,
@@ -2528,7 +2893,7 @@
    "channel": "피부하면",
    "published": "2026-11-26",
    "seconds": 492,
-   "views": 6214,
+   "views": 6255,
    "likes": 37,
    "type": "creator",
    "tags": [
@@ -2536,9 +2901,13 @@
     "제형·무드",
     "혜택·세일"
    ],
+   "words": [
+    "수분",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.5954,
+   "like_rate": 0.5915,
    "new_this_week": true
   },
   {
@@ -2547,15 +2916,19 @@
    "channel": "종희비행기",
    "published": "2026-11-26",
    "seconds": 77,
-   "views": 5997,
-   "likes": 26,
+   "views": 6093,
+   "likes": 27,
    "type": "creator",
    "tags": [
     "성분·기술"
    ],
+   "words": [
+    "PDRN",
+    "탄력"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.4336,
+   "like_rate": 0.4431,
    "new_this_week": true
   },
   {
@@ -2568,28 +2941,11 @@
    "likes": 33,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.5866,
    "new_this_week": false
-  },
-  {
-   "id": "rsRFoVWouic",
-   "title": "(광고❌) 요즘 제일 궁금했던 신상 다 써봤어요!👀 (어뮤즈 스프코어 쿠션, 블러쉬, 젤핏 글로스 5종 / 홀리카 리본타이 / 누드 글로스 리뷰) | 윤새 Yoonsae",
-   "channel": "윤새 Yoonsae",
-   "published": "2026-11-26",
-   "seconds": 819,
-   "views": 5385,
-   "likes": 65,
-   "type": "creator",
-   "tags": [
-    "제형·무드",
-    "혜택·세일"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.2071,
-   "new_this_week": true
   },
   {
    "id": "QYp9p5KgRTE",
@@ -2597,7 +2953,7 @@
    "channel": "김히즈 HIIZ",
    "published": "2026-11-27",
    "seconds": 1442,
-   "views": 5312,
+   "views": 5334,
    "likes": null,
    "type": "creator",
    "tags": [
@@ -2605,9 +2961,42 @@
     "제형·무드",
     "혜택·세일"
    ],
+   "words": [
+    "펩타이드",
+    "어성초",
+    "톤업",
+    "글로우",
+    "진정",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": null,
+   "new_this_week": true
+  },
+  {
+   "id": "wBWdvK5klj0",
+   "title": "광고❌ 인생템만 모아온 올영세일 추천템💚 겨울 스킨케어, 올영 쿠션 추천, 봄웜 최애 색조, 헤어 전공 헤어템 | 올리브영 추천템 | 유채 YUCHAE",
+   "channel": "유채 YUCHAE",
+   "published": "2026-11-28",
+   "seconds": 1053,
+   "views": 5325,
+   "likes": 54,
+   "type": "creator",
+   "tags": [
+    "성분·기술",
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "words": [
+    "엑소좀",
+    "비타민",
+    "글로우",
+    "올리브영"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 1.0141,
    "new_this_week": true
   },
   {
@@ -2623,28 +3012,14 @@
     "제약·더마",
     "혜택·세일"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.7654,
-   "new_this_week": true
-  },
-  {
-   "id": "wBWdvK5klj0",
-   "title": "광고❌ 인생템만 모아온 올영세일 추천템💚 겨울 스킨케어, 올영 쿠션 추천, 봄웜 최애 색조, 헤어 전공 헤어템 | 올리브영 추천템 | 유채 YUCHAE",
-   "channel": "유채 YUCHAE",
-   "published": "2026-11-28",
-   "seconds": 1053,
-   "views": 5220,
-   "likes": 54,
-   "type": "creator",
-   "tags": [
-    "성분·기술",
-    "제형·무드",
-    "혜택·세일"
+   "words": [
+    "어성초",
+    "올리브영",
+    "1+1"
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.0345,
+   "like_rate": 0.7654,
    "new_this_week": true
   },
   {
@@ -2653,16 +3028,19 @@
    "channel": "선스캣 sun's cat",
    "published": "2026-11-26",
    "seconds": 52,
-   "views": 4033,
-   "likes": 137,
+   "views": 4046,
+   "likes": 138,
    "type": "ad",
    "tags": [
     "제형·무드",
     "혜택·세일"
    ],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 3.397,
+   "like_rate": 3.4108,
    "new_this_week": true
   },
   {
@@ -2671,16 +3049,22 @@
    "channel": "피부연구원 레모이",
    "published": "2026-11-24",
    "seconds": 371,
-   "views": 4028,
+   "views": 4031,
    "likes": 21,
    "type": "creator",
    "tags": [
     "제약·더마",
     "성분·기술"
    ],
+   "words": [
+    "레티놀",
+    "세라마이드",
+    "진정",
+    "수분"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.5214,
+   "like_rate": 0.521,
    "new_this_week": true
   },
   {
@@ -2695,6 +3079,9 @@
    "tags": [
     "혜택·세일"
    ],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.0518,
@@ -2706,12 +3093,20 @@
    "channel": "털털이 TTE",
    "published": "2026-11-27",
    "seconds": 511,
-   "views": 3796,
+   "views": 3934,
    "likes": null,
    "type": "creator",
    "tags": [
     "성분·기술",
     "혜택·세일"
+   ],
+   "words": [
+    "세라마이드",
+    "시카",
+    "진정",
+    "모공",
+    "수분",
+    "올리브영"
    ],
    "views_gain": null,
    "likes_gain": null,
@@ -2724,13 +3119,14 @@
    "channel": "쏭쏭하우스",
    "published": "2026-11-27",
    "seconds": 18,
-   "views": 3335,
-   "likes": 23,
+   "views": 3441,
+   "likes": 24,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.6897,
+   "like_rate": 0.6975,
    "new_this_week": true
   },
   {
@@ -2739,7 +3135,7 @@
    "channel": "리센느의두번째질문",
    "published": "2026-11-27",
    "seconds": 48,
-   "views": 3307,
+   "views": 3318,
    "likes": 76,
    "type": "ad",
    "tags": [
@@ -2748,9 +3144,13 @@
     "제형·무드",
     "혜택·세일"
    ],
+   "words": [
+    "PDRN",
+    "모공"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.2982,
+   "like_rate": 2.2905,
    "new_this_week": true
   },
   {
@@ -2765,6 +3165,9 @@
    "tags": [
     "제형·무드",
     "혜택·세일"
+   ],
+   "words": [
+    "올리브영"
    ],
    "views_gain": null,
    "likes_gain": null,
@@ -2784,27 +3187,12 @@
     "스타 모델",
     "제형·무드"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.1353,
-   "new_this_week": true
-  },
-  {
-   "id": "Lyse0PXVk3M",
-   "title": "광고❌ 40대 50대 피부 완전 좋아보이는 건성 인생 쿠션 올리브영 추천템",
-   "channel": "블링수 뷰티",
-   "published": "2026-11-28",
-   "seconds": 45,
-   "views": 3176,
-   "likes": 21,
-   "type": "creator",
-   "tags": [
-    "제형·무드",
-    "혜택·세일"
+   "words": [
+    "모공"
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.6612,
+   "like_rate": 1.1353,
    "new_this_week": true
   },
   {
@@ -2813,15 +3201,40 @@
    "channel": "메이뮤 maymew",
    "published": "2026-11-28",
    "seconds": 69,
-   "views": 3160,
-   "likes": 56,
+   "views": 3226,
+   "likes": 58,
    "type": "ad",
    "tags": [
     "혜택·세일"
    ],
+   "words": [
+    "모공"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.7722,
+   "like_rate": 1.7979,
+   "new_this_week": true
+  },
+  {
+   "id": "Lyse0PXVk3M",
+   "title": "광고❌ 40대 50대 피부 완전 좋아보이는 건성 인생 쿠션 올리브영 추천템",
+   "channel": "블링수 뷰티",
+   "published": "2026-11-28",
+   "seconds": 45,
+   "views": 3207,
+   "likes": 23,
+   "type": "creator",
+   "tags": [
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "words": [
+    "글로우",
+    "올리브영"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 0.7172,
    "new_this_week": true
   },
   {
@@ -2836,6 +3249,7 @@
    "tags": [
     "스타 모델"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.8452,
@@ -2848,15 +3262,16 @@
    "published": "2026-11-24",
    "seconds": 495,
    "views": 2589,
-   "likes": 34,
+   "likes": 33,
    "type": "creator",
    "tags": [
     "스타 모델",
     "혜택·세일"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.3132,
+   "like_rate": 1.2746,
    "new_this_week": true
   },
   {
@@ -2872,6 +3287,13 @@
     "제약·더마",
     "성분·기술",
     "혜택·세일"
+   ],
+   "words": [
+    "나이아신",
+    "히알루론",
+    "진정",
+    "수분",
+    "올리브영"
    ],
    "views_gain": null,
    "likes_gain": null,
@@ -2890,6 +3312,9 @@
    "tags": [
     "혜택·세일"
    ],
+   "words": [
+    "모공"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.2206,
@@ -2907,6 +3332,7 @@
    "tags": [
     "제형·무드"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.1429,
@@ -2922,6 +3348,7 @@
    "likes": 22,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.0557,
@@ -2937,6 +3364,7 @@
    "likes": 10,
    "type": "creator",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.4831,
@@ -2952,6 +3380,7 @@
    "likes": 15,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.7882,
@@ -2969,6 +3398,7 @@
    "tags": [
     "제약·더마"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.275,
@@ -2986,6 +3416,7 @@
    "tags": [
     "제형·무드"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.0198,
@@ -3001,6 +3432,9 @@
    "likes": 26,
    "type": "ad",
    "tags": [],
+   "words": [
+    "수분"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.5719,
@@ -3020,6 +3454,13 @@
     "제형·무드",
     "혜택·세일"
    ],
+   "words": [
+    "시카",
+    "히알루론",
+    "진정",
+    "수분",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.3327,
@@ -3031,15 +3472,18 @@
    "channel": "퓨에드🩰",
    "published": "2026-11-24",
    "seconds": 38,
-   "views": 1448,
+   "views": 1452,
    "likes": 18,
    "type": "ad",
    "tags": [
     "혜택·세일"
    ],
+   "words": [
+    "수분"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.2431,
+   "like_rate": 1.2397,
    "new_this_week": true
   },
   {
@@ -3048,15 +3492,18 @@
    "channel": "오브제픽",
    "published": "2026-11-28",
    "seconds": 20,
-   "views": 1439,
+   "views": 1440,
    "likes": 3,
    "type": "ad",
    "tags": [
     "제형·무드"
    ],
+   "words": [
+    "수분"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.2085,
+   "like_rate": 0.2083,
    "new_this_week": true
   },
   {
@@ -3069,6 +3516,7 @@
    "likes": 10,
    "type": "creator",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.7042,
@@ -3087,6 +3535,10 @@
     "성분·기술",
     "제형·무드"
    ],
+   "words": [
+    "레티놀",
+    "글로우"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.7184,
@@ -3104,6 +3556,7 @@
    "tags": [
     "제약·더마"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.3671,
@@ -3119,6 +3572,7 @@
    "likes": 8,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.5913,
@@ -3134,6 +3588,7 @@
    "likes": 7,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.5456,
@@ -3151,6 +3606,9 @@
    "tags": [
     "제형·무드"
    ],
+   "words": [
+    "수분"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.156,
@@ -3167,6 +3625,9 @@
    "type": "creator",
    "tags": [
     "제형·무드"
+   ],
+   "words": [
+    "글로우"
    ],
    "views_gain": null,
    "likes_gain": null,
@@ -3186,6 +3647,11 @@
     "성분·기술",
     "제형·무드"
    ],
+   "words": [
+    "시카",
+    "선세럼",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.0801,
@@ -3201,27 +3667,10 @@
    "likes": 4,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.3281,
-   "new_this_week": true
-  },
-  {
-   "id": "SKcJMlVvOhE",
-   "title": "강수정이 「요새 사랑하는 브랜드」라는 에스트라 비타C 선크림",
-   "channel": "그 셀럽 그 물건",
-   "published": "2026-11-26",
-   "seconds": 22,
-   "views": 1219,
-   "likes": 2,
-   "type": "ad",
-   "tags": [
-    "제약·더마",
-    "제형·무드"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.1641,
    "new_this_week": true
   },
   {
@@ -3234,6 +3683,9 @@
    "likes": 3,
    "type": "creator",
    "tags": [],
+   "words": [
+    "수분"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.2463,
@@ -3249,6 +3701,7 @@
    "likes": 55,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 4.6848,
@@ -3267,6 +3720,7 @@
     "제약·더마",
     "혜택·세일"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.5988,
@@ -3285,6 +3739,9 @@
     "스타 모델",
     "혜택·세일"
    ],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.3445,
@@ -3302,9 +3759,28 @@
    "tags": [
     "제형·무드"
    ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.2639,
+   "new_this_week": true
+  },
+  {
+   "id": "LVJMxi7Bf-s",
+   "title": "버터먹방인척하는 제품광고 #뷰티 #메이크업",
+   "channel": "신크리",
+   "published": "2026-11-27",
+   "seconds": 54,
+   "views": 1131,
+   "likes": 4,
+   "type": "ad",
+   "tags": [
+    "혜택·세일"
+   ],
+   "words": [],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 0.3537,
    "new_this_week": true
   },
   {
@@ -3317,6 +3793,7 @@
    "likes": 13,
    "type": "ad",
    "tags": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 1.1504,
@@ -3334,6 +3811,10 @@
    "tags": [
     "제형·무드"
    ],
+   "words": [
+    "톤업",
+    "물광"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.2747,
@@ -3350,6 +3831,10 @@
    "type": "creator",
    "tags": [
     "혜택·세일"
+   ],
+   "words": [
+    "미백",
+    "올리브영"
    ],
    "views_gain": null,
    "likes_gain": null,
@@ -3369,13 +3854,167 @@
     "제약·더마",
     "제형·무드"
    ],
+   "words": [
+    "물광",
+    "수분"
+   ],
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 3.2028,
    "new_this_week": true
+  },
+  {
+   "id": "HW1MGnrNw50",
+   "title": "올영세일 첫날🫒오특 뭐살까? (광고❌❩ 클리오 쿠션 매트vs촉촉, 섀도우팔레트 계절별 추천, 콜라겐 마스크 끝판? 겨울특집 올영추천",
+   "channel": "쎄씰 Cécile",
+   "published": "2026-11-29",
+   "seconds": 1881,
+   "views": 386,
+   "likes": 24,
+   "type": "creator",
+   "tags": [
+    "성분·기술",
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "words": [
+    "콜라겐"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 6.2176,
+   "new_this_week": true
   }
  ],
  "trends": [],
+ "ad_keywords": [
+  {
+   "keyword": "올리브영",
+   "count": 31,
+   "views": 8414292,
+   "prev": null
+  },
+  {
+   "keyword": "수분",
+   "count": 16,
+   "views": 6157447,
+   "prev": null
+  },
+  {
+   "keyword": "모공",
+   "count": 6,
+   "views": 5933748,
+   "prev": null
+  },
+  {
+   "keyword": "시카",
+   "count": 5,
+   "views": 3873488,
+   "prev": null
+  },
+  {
+   "keyword": "PDRN",
+   "count": 5,
+   "views": 549662,
+   "prev": null
+  },
+  {
+   "keyword": "진정",
+   "count": 4,
+   "views": 442406,
+   "prev": null
+  },
+  {
+   "keyword": "톤업",
+   "count": 4,
+   "views": 270438,
+   "prev": null
+  },
+  {
+   "keyword": "탄력",
+   "count": 3,
+   "views": 3524734,
+   "prev": null
+  },
+  {
+   "keyword": "글로우",
+   "count": 3,
+   "views": 528007,
+   "prev": null
+  },
+  {
+   "keyword": "주름",
+   "count": 3,
+   "views": 163779,
+   "prev": null
+  },
+  {
+   "keyword": "세라마이드",
+   "count": 2,
+   "views": 2371929,
+   "prev": null
+  },
+  {
+   "keyword": "나이아신",
+   "count": 2,
+   "views": 390184,
+   "prev": null
+  },
+  {
+   "keyword": "히알루론",
+   "count": 2,
+   "views": 33129,
+   "prev": null
+  },
+  {
+   "keyword": "선세럼",
+   "count": 2,
+   "views": 9055,
+   "prev": null
+  },
+  {
+   "keyword": "쿨링",
+   "count": 1,
+   "views": 387813,
+   "prev": null
+  },
+  {
+   "keyword": "미백",
+   "count": 1,
+   "views": 137719,
+   "prev": null
+  },
+  {
+   "keyword": "어성초",
+   "count": 1,
+   "views": 118415,
+   "prev": null
+  },
+  {
+   "keyword": "1+1",
+   "count": 1,
+   "views": 20836,
+   "prev": null
+  },
+  {
+   "keyword": "콜라겐",
+   "count": 1,
+   "views": 15466,
+   "prev": null
+  },
+  {
+   "keyword": "펩타이드",
+   "count": 1,
+   "views": 15466,
+   "prev": null
+  },
+  {
+   "keyword": "물광",
+   "count": 1,
+   "views": 843,
+   "prev": null
+  }
+ ],
  "queries": [
   "스킨케어 광고",
   "화장품 광고",
