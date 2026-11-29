@@ -41,6 +41,8 @@ STYLE_RULES = {
 }
 NOT_AD = ["광고❌", "광고 X", "광고X", "광고 x", "내돈내산", "광고아님", "노광고", "NO광고", "No 광고"]
 AD_MAX_SECONDS = 75
+BEAUTY = ["피부", "화장", "메이크업", "세럼", "크림", "쿠션", "립", "선크림", "선세럼", "앰플", "올영",
+          "올리브영", "스킨", "뷰티", "토너", "클렌징", "마스크팩", "블러셔", "파데", "에센스", "로션", "beauty", "skin"]
 HANGUL = re.compile(r"[\uac00-\ud7a3]")
 
 
@@ -86,6 +88,8 @@ def yt_videos(key, ids):
             dur = seconds(v.get("contentDetails", {}).get("duration"))
             # Korean-market only: keep videos whose title or channel has Hangul.
             if not HANGUL.search(sn.get("title", "") + sn.get("channelTitle", "")):
+                continue
+            if not any(w in text.lower() for w in BEAUTY):
                 continue
             is_ad = dur <= AD_MAX_SECONDS and not any(w in text for w in NOT_AD)
             out[v["id"]] = {
