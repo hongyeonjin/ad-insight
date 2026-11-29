@@ -79,13 +79,16 @@ section{padding-block:14vh 6vh}
 .tag[data-k="제형·무드"]{border-color:var(--orange);color:var(--orange)}
 
 /* STYLE BARS */
-.bars{display:flex;flex-direction:column;gap:22px}
-.bar-row{display:grid;grid-template-columns:minmax(7em,14em) 1fr auto;gap:20px;align-items:center}
-.bar-row .name{font-family:var(--display);font-weight:700;font-size:clamp(1.1rem,2vw,1.7rem);word-break:keep-all}
-.bar-track{height:clamp(18px,3vw,34px);background:var(--bg2);border-radius:99px;overflow:hidden}
+.bars{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;counter-reset:r}
+.bar-row{counter-increment:r;display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 18px 20px;position:relative}
+.bar-row::before{content:counter(r,decimal-leading-zero);font-family:var(--mono);font-size:.72rem;color:var(--pink)}
+.bar-row .name{order:1;font-family:var(--display);font-weight:700;font-size:clamp(1.25rem,1.6vw,1.6rem);line-height:1.2;word-break:keep-all;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px}
+.bar-row .val{order:2;font-family:var(--mono);font-size:.82rem;color:var(--muted)}
+.bar-track{order:3;height:6px;background:var(--bg2);border-radius:99px;overflow:hidden;margin-top:auto}
 .bar-fill{height:100%;border-radius:99px;transform-origin:left;width:0}
-.bar-row .val{font-family:var(--mono);font-size:.85rem;color:var(--muted);text-align:right;white-space:nowrap}
-@media (max-width:600px){.bar-row{grid-template-columns:1fr auto}.bar-track{grid-column:1/-1;grid-row:2}}
+.bar-row .delta{margin-left:0}
+@media (max-width:600px){.bars{grid-template-columns:1fr 1fr;gap:10px}.bar-row{padding:14px 14px 16px;border-radius:14px}}
+.bar-row .val b{display:block;font-family:var(--display);font-size:clamp(2rem,3vw,2.6rem);font-weight:700;color:var(--fg);line-height:1.1;letter-spacing:-.02em}
 
 /* GRID */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
@@ -331,14 +334,14 @@ function render(d) {
   ads.slice(0, 30).forEach(v => v.tags.forEach(t => { counts[t] = counts[t] || {n: 0, views: 0}; counts[t].n++; counts[t].views += v.views; }));
   const rows = Object.entries(counts).sort((a, b) => b[1].n - a[1].n), maxN = rows.length ? rows[0][1].n : 1;
   document.getElementById("bars").innerHTML = rows.length ? rows.map(([t, c]) =>
-    `<div class="bar-row"><span class="name">${t}</span><div class="bar-track"><div class="bar-fill" data-w="${c.n / maxN * 100}" style="background:${BAR_COLORS[t] || "var(--fg)"}"></div></div><span class="val">${c.n}개 · ${fmt(c.views)}회</span></div>`).join("")
+    `<div class="bar-row"><span class="name">${t}</span><div class="bar-track"><div class="bar-fill" data-w="${c.n / maxN * 100}" style="background:${BAR_COLORS[t] || "var(--fg)"}"></div></div><span class="val"><b>${c.n}</b>개 광고 · ${fmt(c.views)}회</span></div>`).join("")
     : empty("태그가 붙은 광고가 아직 없어요.");
 
   const akw = (d.ad_keywords || []).slice(0, 12), maxK = akw.length ? akw[0].count : 1;
   document.getElementById("adkw").innerHTML = akw.length ? akw.map(k => {
     const diff = k.prev == null ? null : k.count - k.prev;
     const delta = diff == null ? "" : `<span class="delta" style="color:${diff > 0 ? "var(--lime)" : diff < 0 ? "var(--pink)" : "var(--muted)"}">${diff > 0 ? "▲" + diff : diff < 0 ? "▼" + -diff : "–"}</span>`;
-    return `<div class="bar-row"><span class="name">${esc(k.keyword)}${delta}</span><div class="bar-track"><div class="bar-fill" data-w="${k.count / maxK * 100}" style="background:var(--lime)"></div></div><span class="val">광고 ${k.count}개 · ${fmt(k.views)}회</span></div>`;
+    return `<div class="bar-row"><span class="name">${esc(k.keyword)}${delta}</span><div class="bar-track"><div class="bar-fill" data-w="${k.count / maxK * 100}" style="background:var(--lime)"></div></div><span class="val"><b>${k.count}</b>개 광고 · ${fmt(k.views)}회</span></div>`;
   }).join("") : empty("다음 수집(월요일 아침)부터 광고 속 키워드가 여기에 쌓여요.");
 
   const blog = d.blog || [], maxB = blog.length ? Math.max(blog[0].week, 1) : 1;
@@ -346,7 +349,7 @@ function render(d) {
   document.getElementById("blog").innerHTML = blog.map(k => {
     const diff = k.prev == null ? null : k.week - k.prev;
     const delta = diff == null ? "" : `<span class="delta" style="color:${diff > 0 ? "var(--lime)" : diff < 0 ? "var(--pink)" : "var(--muted)"}">${diff > 0 ? "▲" + fmt(diff) : diff < 0 ? "▼" + fmt(-diff) : "–"}</span>`;
-    return `<div class="bar-row"><span class="name">${esc(k.keyword)}${delta}</span><div class="bar-track"><div class="bar-fill" data-w="${k.week / maxB * 100}" style="background:#03c75a"></div></div><span class="val">글 ${k.estimated ? "약 " : ""}${fmt(k.week)}개</span></div>`;
+    return `<div class="bar-row"><span class="name">${esc(k.keyword)}${delta}</span><div class="bar-track"><div class="bar-fill" data-w="${k.week / maxB * 100}" style="background:#03c75a"></div></div><span class="val"><b>${k.estimated ? "~" : ""}${fmt(k.week)}</b>개 블로그 글</span></div>`;
   }).join("");
   document.getElementById("naver-wrap").hidden = !d.trends.length;
   document.getElementById("keywords").innerHTML = d.trends.length ? d.trends.map(t => {
