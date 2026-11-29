@@ -208,7 +208,7 @@ def naver_blog_mentions(cid, secret, previous):
     prev = {r["keyword"]: r["week"] for r in (previous or {}).get("blog", [])}
     rows = []
     for k in KEYWORDS:
-        week, total, capped = 0, 0, True
+        week, total, capped, oldest = 0, 0, True, None
         for start in range(1, 1000, 100):
             q = urllib.parse.urlencode({"query": k, "display": 100, "start": start, "sort": "date"})
             res = get_json("https://naverapihub.apigw.ntruss.com/search/v1/blog?" + q, headers=headers)
@@ -216,10 +216,17 @@ def naver_blog_mentions(cid, secret, previous):
             items = res.get("items", [])
             fresh = [it for it in items if it.get("postdate", "") >= since]
             week += len(fresh)
+            if fresh:
+                oldest = min(it["postdate"] for it in fresh)
             if len(fresh) < len(items) or len(items) < 100:
                 capped = False
                 break
-        rows.append({"keyword": k, "week": week, "capped": capped, "total": total, "prev": prev.get(k)})
+        if capped and oldest:
+            # Search only returns 1,000 posts. If all are from this week, estimate the
+            # weekly count from how many days those 1,000 posts cover.
+            days = (NOW.date() - datetime.strptime(oldest, "%Y%m%d").date()).days + 1
+            week = round(week / days * 7)
+        rows.append({"keyword": k, "week": week, "estimated": capped, "total": total, "prev": prev.get(k)})
     rows.sort(key=lambda r: -r["week"])
     return rows
 
