@@ -102,6 +102,8 @@ section{padding-block:14vh 6vh}
 .k svg{width:100%;height:44px;display:block;margin-top:8px}
 .sub{margin:56px 0 18px;font-size:1.2rem}.sub small{color:var(--muted);font-weight:400;font-size:.85rem;margin-left:8px}
 .delta{font-family:var(--mono);font-size:.78rem;margin-left:8px}
+.src{display:inline-block;margin-left:12px;padding:3px 10px;border-radius:99px;background:#ff0033;color:#fff;font-size:.72rem;font-weight:700;vertical-align:middle}
+.plat{position:absolute;top:10px;right:10px;padding:3px 8px;border-radius:99px;background:#ff0033;color:#fff;font-size:.68rem;font-weight:700;font-family:var(--mono)}
 .empty{border:1px dashed var(--line);border-radius:18px;padding:28px;color:var(--muted)}
 
 footer{padding-block:10vh 8vh;color:var(--muted);font-size:.85rem;line-height:1.7;border-top:1px solid var(--line)}
@@ -132,33 +134,33 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
 
 <section class="gut" id="sec-rising">
-  <div class="sh"><span class="mono num">01 / Rising</span><h2>Rising this week<small>이번 주 급상승 광고</small></h2><p>지난주보다 조회수가 가장 많이 늘어난 광고예요.</p></div>
+  <div class="sh"><span class="mono num">01 / Rising</span><span class="src">출처 · YouTube</span><h2>Rising this week<small>이번 주 급상승 광고</small></h2><p>지난주보다 조회수가 가장 많이 늘어난 광고예요.</p></div>
 </section>
 <div class="rail-wrap gut" id="rail-rising-wrap"><div class="rail" id="rail-rising"></div></div>
 
 <section class="gut" id="sec-new">
-  <div class="sh"><span class="mono num">02 / New</span><h2>Fresh drops<small>이번 주 새로 나온 광고</small></h2><p>최근 7일 안에 올라온 광고를 조회수 순으로 보여줘요.</p></div>
+  <div class="sh"><span class="mono num">02 / New</span><span class="src">출처 · YouTube</span><h2>Fresh drops<small>이번 주 새로 나온 광고</small></h2><p>최근 7일 안에 올라온 광고를 조회수 순으로 보여줘요.</p></div>
 </section>
 <div class="rail-wrap gut" id="rail-new-wrap"><div class="rail" id="rail-new"></div></div>
 
 <section class="gut">
-  <div class="sh"><span class="mono num">03 / Styles</span><h2>What's working<small>요즘 광고 스타일 분포</small></h2><p>조회수 상위 30개 광고에 붙은 스타일 태그예요. 제목·설명란 키워드로 분류해요.</p></div>
+  <div class="sh"><span class="mono num">03 / Styles</span><span class="src">출처 · YouTube</span><h2>What's working<small>요즘 광고 스타일 분포</small></h2><p>조회수 상위 30개 광고에 붙은 스타일 태그예요. 제목·설명란 키워드로 분류해요.</p></div>
   <div class="bars" id="bars"></div>
 </section>
 
 <section class="gut">
-  <div class="sh"><span class="mono num">04 / Keywords</span><h2>Keyword signals<small>광고에 많이 나온 키워드</small></h2><p>이번 주 광고 제목·설명에 각 단어가 나온 광고 수예요. 지난주와 비교한 증감도 같이 보여요.</p></div>
+  <div class="sh"><span class="mono num">04 / Keywords</span><span class="src">출처 · YouTube</span><h2>Keyword signals<small>광고에 많이 나온 키워드</small></h2><p>이번 주 광고 제목·설명에 각 단어가 나온 광고 수예요. 지난주와 비교한 증감도 같이 보여요.</p></div>
   <div class="bars" id="adkw"></div>
   <div id="naver-wrap" hidden><h3 class="sub">네이버 검색량 <small>지난주 대비 변화율 · 최근 12주 흐름</small></h3><div class="kw" id="keywords"></div></div>
 </section>
 
 <section class="gut">
-  <div class="sh"><span class="mono num">05 / Top 90 days</span><h2>Most watched<small>최근 90일 조회수 TOP 광고</small></h2><p>조회수에는 유료 노출이 포함돼요. 실제 반응은 좋아요 비율로 보세요.</p></div>
+  <div class="sh"><span class="mono num">05 / Top 90 days</span><span class="src">출처 · YouTube</span><h2>Most watched<small>최근 90일 조회수 TOP 광고</small></h2><p>조회수에는 유료 노출이 포함돼요. 실제 반응은 좋아요 비율로 보세요.</p></div>
   <div class="grid" id="top"></div>
 </section>
 
 <section class="gut">
-  <div class="sh"><span class="mono num">06 / Creators</span><h2>Real reviews<small>사람들이 직접 찾아본 리뷰 영상</small></h2><p>"광고❌", "내돈내산" 같은 크리에이터 영상 중 조회수 상위예요.</p></div>
+  <div class="sh"><span class="mono num">06 / Creators</span><span class="src">출처 · YouTube</span><h2>Real reviews<small>사람들이 직접 찾아본 리뷰 영상</small></h2><p>"광고❌", "내돈내산" 같은 크리에이터 영상 중 조회수 상위예요.</p></div>
   <div class="grid" id="creators"></div>
 </section>
 
@@ -183,7 +185,7 @@ function card(v, i, gain) {
   const rate = v.like_rate == null ? "" : `<span>좋아요 <b>${v.like_rate < 0.01 ? v.like_rate.toFixed(4) : v.like_rate.toFixed(2)}%</b></span>`;
   return `<a class="ad" href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">
     <div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt="" onerror="this.style.visibility='hidden'">
-      <span class="rank">${String(i + 1).padStart(2, "0")}</span>${gain ? `<span class="gain">+${fmt(gain)}</span>` : ""}</div>
+      <span class="rank">${String(i + 1).padStart(2, "0")}</span><span class="plat">YouTube</span>${gain ? `<span class="gain">+${fmt(gain)}</span>` : ""}</div>
     <div class="body"><span class="t">${esc(v.title)}</span><span class="c">${esc(v.channel)} · ${v.published}</span>
       <div class="stats"><span>조회 <b>${fmt(v.views)}</b></span>${rate}</div>
       <div class="tags">${v.tags.map(t => `<span class="tag" data-k="${t}">${t}</span>`).join("")}</div></div></a>`;
