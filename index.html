@@ -100,6 +100,8 @@ section{padding-block:14vh 6vh}
 .k .name{font-weight:700;font-size:1.1rem}
 .k .chg{font-family:var(--display);font-size:2rem;font-weight:700}
 .k svg{width:100%;height:44px;display:block;margin-top:8px}
+.sub{margin:56px 0 18px;font-size:1.2rem}.sub small{color:var(--muted);font-weight:400;font-size:.85rem;margin-left:8px}
+.delta{font-family:var(--mono);font-size:.78rem;margin-left:8px}
 .empty{border:1px dashed var(--line);border-radius:18px;padding:28px;color:var(--muted)}
 
 footer{padding-block:10vh 8vh;color:var(--muted);font-size:.85rem;line-height:1.7;border-top:1px solid var(--line)}
@@ -145,8 +147,9 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 </section>
 
 <section class="gut">
-  <div class="sh"><span class="mono num">04 / Keywords</span><h2>Search signals<small>뜨는 키워드 · 네이버 검색량</small></h2><p>지난주 대비 변화율과 최근 12주 흐름이에요.</p></div>
-  <div class="kw" id="keywords"></div>
+  <div class="sh"><span class="mono num">04 / Keywords</span><h2>Keyword signals<small>광고에 많이 나온 키워드</small></h2><p>이번 주 광고 제목·설명에 각 단어가 나온 광고 수예요. 지난주와 비교한 증감도 같이 보여요.</p></div>
+  <div class="bars" id="adkw"></div>
+  <div id="naver-wrap" hidden><h3 class="sub">네이버 검색량 <small>지난주 대비 변화율 · 최근 12주 흐름</small></h3><div class="kw" id="keywords"></div></div>
 </section>
 
 <section class="gut">
@@ -204,7 +207,7 @@ function render(d) {
   document.getElementById("c-new").dataset.count = fresh.length;
 
   // Marquee: style tags + keywords + top channels
-  const words = [...new Set([...d.trends.map(t => t.keyword), "PDRN", "스타 모델", "제약·더마", "성분·기술", "제형·무드", ...ads.slice(0, 6).map(v => v.channel)])];
+  const words = [...new Set([...(d.ad_keywords || []).slice(0, 6).map(k => k.keyword), ...d.trends.map(t => t.keyword), "PDRN", "스타 모델", "제약·더마", "성분·기술", "제형·무드", ...ads.slice(0, 6).map(v => v.channel)])];
   const m = words.map(w => `<span>${esc(w)}</span>`).join("");
   document.getElementById("marquee").innerHTML = m + m;
 
@@ -221,10 +224,18 @@ function render(d) {
     `<div class="bar-row"><span class="name">${t}</span><div class="bar-track"><div class="bar-fill" data-w="${c.n / maxN * 100}" style="background:${BAR_COLORS[t] || "var(--fg)"}"></div></div><span class="val">${c.n}개 · ${fmt(c.views)}회</span></div>`).join("")
     : empty("태그가 붙은 광고가 아직 없어요.");
 
+  const akw = (d.ad_keywords || []).slice(0, 12), maxK = akw.length ? akw[0].count : 1;
+  document.getElementById("adkw").innerHTML = akw.length ? akw.map(k => {
+    const diff = k.prev == null ? null : k.count - k.prev;
+    const delta = diff == null ? "" : `<span class="delta" style="color:${diff > 0 ? "var(--lime)" : diff < 0 ? "var(--pink)" : "var(--muted)"}">${diff > 0 ? "▲" + diff : diff < 0 ? "▼" + -diff : "–"}</span>`;
+    return `<div class="bar-row"><span class="name">${esc(k.keyword)}${delta}</span><div class="bar-track"><div class="bar-fill" data-w="${k.count / maxK * 100}" style="background:var(--lime)"></div></div><span class="val">광고 ${k.count}개 · ${fmt(k.views)}회</span></div>`;
+  }).join("") : empty("다음 수집(월요일 아침)부터 광고 속 키워드가 여기에 쌓여요.");
+
+  document.getElementById("naver-wrap").hidden = !d.trends.length;
   document.getElementById("keywords").innerHTML = d.trends.length ? d.trends.map(t => {
     const c = t.change, txt = c == null ? "–" : (c >= 0 ? "+" : "") + c + "%";
     return `<div class="k"><div class="name">${esc(t.keyword)}</div><div class="chg" style="color:${c == null ? "var(--muted)" : c >= 0 ? "var(--lime)" : "var(--pink)"}">${txt}</div>${spark(t.points)}</div>`;
-  }).join("") : empty("네이버 API 키를 넣으면 여기에 PDRN 같은 키워드 검색량이 나와요.");
+  }).join("") : "";
 
   document.getElementById("top").innerHTML = ads.slice(0, 16).map((v, i) => card(v, i)).join("") || empty("광고가 아직 없어요.");
   document.getElementById("creators").innerHTML = creators.slice(0, 8).map((v, i) => card(v, i)).join("") || empty("리뷰 영상이 아직 없어요.");
@@ -271,13 +282,13 @@ function animate() {
   gsap.utils.toArray(".rail").forEach(r => gsap.from(r.children, {x: 120, opacity: 0, duration: 1, stagger: .07, ease: "power3.out", scrollTrigger: {trigger: r, start: "top 85%"}}));
 
   // Bars grow, grid cards stagger in, sparklines draw
-  gsap.utils.toArray(".bar-fill").forEach((b, i) => gsap.to(b, {width: b.dataset.w + "%", duration: 1.4, ease: "expo.out", delay: i * .08, scrollTrigger: {trigger: "#bars", start: "top 80%"}}));
+  gsap.utils.toArray(".bars").forEach(g => g.querySelectorAll(".bar-fill").forEach((b, i) => gsap.to(b, {width: b.dataset.w + "%", duration: 1.4, ease: "expo.out", delay: i * .06, scrollTrigger: {trigger: g, start: "top 80%"}})));
   gsap.utils.toArray(".grid").forEach(g => gsap.from(g.children, {y: 80, opacity: 0, rotate: 1.5, duration: .9, ease: "power3.out", stagger: {each: .06, grid: "auto"}, scrollTrigger: {trigger: g, start: "top 85%"}}));
   gsap.utils.toArray(".sp").forEach(p => {
     const len = p.getTotalLength();
     gsap.fromTo(p, {strokeDasharray: len, strokeDashoffset: len}, {strokeDashoffset: 0, duration: 1.6, ease: "power2.out", scrollTrigger: {trigger: p, start: "top 90%"}});
   });
-  gsap.from(".k", {y: 40, opacity: 0, stagger: .05, duration: .8, ease: "power3.out", scrollTrigger: {trigger: "#keywords", start: "top 85%"}});
+  if (document.querySelector(".k")) gsap.from(".k", {y: 40, opacity: 0, stagger: .05, duration: .8, ease: "power3.out", scrollTrigger: {trigger: "#keywords", start: "top 85%"}});
 
   window.addEventListener("load", () => ScrollTrigger.refresh());
 }

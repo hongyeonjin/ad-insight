@@ -1,7 +1,7 @@
 """Weekly beauty ad collector.
 
 Collects popular Korean beauty ads from YouTube (Data API v3) and keyword
-search trends from Naver DataLab, then writes data/latest.json for the board.
+search trends from the Naver Cloud API HUB (optional), then writes data/latest.json for the board.
 Uses only the Python standard library. Keys come from environment variables:
 YOUTUBE_API_KEY, NAVER_CLIENT_ID, NAVER_CLIENT_SECRET.
 """
@@ -43,6 +43,10 @@ NOT_AD = ["광고❌", "광고없", "광고 X", "광고X", "광고 x", "내돈�
 AD_MAX_SECONDS = 75
 BEAUTY = ["피부", "화장", "메이크업", "세럼", "크림", "쿠션", "립", "선크림", "선세럼", "앰플", "올영",
           "올리브영", "스킨", "뷰티", "토너", "클렌징", "마스크팩", "블러셔", "파데", "에센스", "로션", "beauty", "skin"]
+# Words counted inside ad titles/descriptions (free keyword signal, no Naver needed).
+AD_WORDS = ["PDRN", "엑소좀", "레티놀", "세라마이드", "콜라겐", "펩타이드", "나이아신", "시카", "히알루론",
+            "비타민", "어성초", "병풀", "선세럼", "톤업", "물광", "글로우", "진정", "미백", "주름", "모공",
+            "수분", "탄력", "쿨링", "올리브영", "1+1"]
 HANGUL = re.compile(r"[\uac00-\ud7a3]")
 
 
@@ -102,6 +106,7 @@ def yt_videos(key, ids):
                 "likes": int(st["likeCount"]) if "likeCount" in st else None,
                 "type": "ad" if is_ad else "creator",
                 "tags": tags_for(text),
+                "words": [w for w in AD_WORDS if w.lower() in text.lower()],
             }
     return out
 
@@ -140,7 +145,31 @@ def collect_youtube(key, previous):
     return videos
 
 
-# ---------------- Naver DataLab ----------------
+def ad_keywords(videos, previous):
+    """How many of this week's ads mention each word, versus the last snapshot."""
+    def count(vs):
+        c = {}
+        for v in vs:
+            if v.get("type") != "ad":
+                continue
+            for w in v.get("words", []):
+                c.setdefault(w, {"count": 0, "views": 0})
+                c[w]["count"] += 1
+                c[w]["views"] += v.get("views", 0)
+        return c
+    now = count(videos.values())
+    prev_videos = (previous or {}).get("videos", {})
+    has_prev = any("words" in v for v in prev_videos.values())
+    before = count(prev_videos.values()) if has_prev else {}
+    rows = [{"keyword": w, "count": c["count"], "views": c["views"],
+             "prev": before.get(w, {}).get("count", 0) if has_prev else None}
+            for w, c in now.items()]
+    rows.sort(key=lambda r: (-r["count"], -r["views"]))
+    return rows
+
+
+# ---------------- Naver search trend (NAVER Cloud API HUB) ----------------
+NAVER_URL = "https://naverapihub.apigw.ntruss.com/search-trend/v1/search"
 def collect_naver(cid, secret):
     end = NOW.date()
     start = end - timedelta(weeks=12)
@@ -152,9 +181,9 @@ def collect_naver(cid, secret):
             "keywordGroups": [{"groupName": k, "keywords": [k]} for k in KEYWORDS[i:i + 5]],
         }
         res = get_json(
-            "https://openapi.naver.com/v1/datalab/search",
+            NAVER_URL,
             data=json.dumps(body).encode("utf-8"),
-            headers={"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": secret,
+            headers={"X-NCP-APIGW-API-KEY-ID": cid, "X-NCP-APIGW-API-KEY": secret,
                      "Content-Type": "application/json"},
         )
         for r in res.get("results", []):
@@ -183,7 +212,7 @@ def main():
         try:
             trends = collect_naver(os.environ["NAVER_CLIENT_ID"], os.environ["NAVER_CLIENT_SECRET"])
         except Exception as e:  # keep the YouTube half even if Naver fails
-            print("Naver DataLab failed:", e)
+            print("Naver search trend failed:", e)
 
     HISTORY.mkdir(parents=True, exist_ok=True)
     snapshot = {"date": TODAY, "videos": videos}
@@ -194,6 +223,7 @@ def main():
         "previous": previous["date"] if previous else None,
         "videos": sorted(videos.values(), key=lambda v: -v["views"]),
         "trends": trends,
+        "ad_keywords": ad_keywords(videos, previous),
         "queries": QUERIES,
     }
     (DATA / "latest.json").write_text(json.dumps(latest, ensure_ascii=False, indent=1), encoding="utf-8")
