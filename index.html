@@ -256,7 +256,11 @@ function explorer(ads) {
 }
 
 function brandWatch(brands) {
-  const list = brands.filter(b => b.count);
+  // Keep real ads only: short ads naming the brand, or videos from the brand's own channel.
+  const list = brands.map(b => {
+    const videos = b.videos.filter(v => (v.type === "ad" && v.title.includes(b.brand)) || v.channel.includes(b.brand));
+    return {...b, videos, count: videos.length, views: videos.reduce((n, v) => n + v.views, 0)};
+  }).filter(b => b.count);
   document.getElementById("brands-sec").hidden = !list.length;
   if (!list.length) return;
   list.sort((a, b) => b.views - a.views);
@@ -298,7 +302,7 @@ function brief(d, ads, fresh, styleRows) {
     out.push(`네이버 검색량은 <b>${esc(hi.keyword)}</b>가 ${hi.change >= 0 ? "+" : ""}${hi.change}%로 가장 많이 올랐고, ${esc(lo.keyword)}는 ${lo.change}%로 가장 많이 빠졌어요.`);
   }
   if ((d.blog || []).length) out.push(`네이버 블로그에서는 <b>${esc(d.blog[0].keyword)}</b> 이야기가 가장 많았어요(최근 7일 ${d.blog[0].estimated ? "약 " : ""}${fmt(d.blog[0].week)}개 글).`);
-  const br = (d.brands || []).filter(b => b.count).sort((a, b) => b.views - a.views)[0];
+  const br = (d.brands || []).map(b => { const vs = b.videos.filter(v => (v.type === "ad" && v.title.includes(b.brand)) || v.channel.includes(b.brand)); return {...b, count: vs.length, views: vs.reduce((n, v) => n + v.views, 0)}; }).filter(b => b.count).sort((a, b) => b.views - a.views)[0];
   if (br) out.push(`지켜보는 브랜드 중 최근 30일 광고 조회수 1위는 <b>${esc(br.brand)}</b>(${br.count}개 광고, ${fmt(br.views)}회)예요.`);
   document.getElementById("brief").innerHTML = out.map(t => `<li><span>${t}</span></li>`).join("") || "<li><span>데이터가 쌓이면 요약이 나와요.</span></li>";
 }

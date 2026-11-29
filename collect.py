@@ -187,8 +187,9 @@ def collect_brands(key):
     for b in BRANDS:
         ids = yt_search(key, f"{b} 광고", month_ago)
         vids = yt_videos(key, ids)
+        # Keep real ads only: short ads that mention the brand, or anything from the brand's own channel.
         mine = [v for v in vids.values()
-                if b in v["title"] or b in v["channel"]]
+                if (v["type"] == "ad" and b in v["title"]) or b in v["channel"]]
         for v in mine:
             v["like_rate"] = round(v["likes"] / v["views"] * 100, 4) if v["likes"] is not None and v["views"] else None
         mine.sort(key=lambda v: -v["views"])
