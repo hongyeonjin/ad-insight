@@ -200,18 +200,18 @@ def collect_instagram(token, ig_user):
     return sorted(posts.values(), key=lambda p: -((p["likes"] or 0) + (p["comments"] or 0) * 3))
 
 
-# ---------------- Naver blog mentions (developers.naver.com search API, free) ----------------
+# ---------------- Naver blog mentions (NAVER Cloud API HUB, same keys as search trend) ----------------
 def naver_blog_mentions(cid, secret, previous):
     """Blog posts written in the last 7 days that mention each keyword."""
     since = (NOW - timedelta(days=7)).strftime("%Y%m%d")
-    headers = {"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": secret}
+    headers = {"X-NCP-APIGW-API-KEY-ID": cid, "X-NCP-APIGW-API-KEY": secret}
     prev = {r["keyword"]: r["week"] for r in (previous or {}).get("blog", [])}
     rows = []
     for k in KEYWORDS:
         week, total, capped = 0, 0, True
         for start in range(1, 1000, 100):
             q = urllib.parse.urlencode({"query": k, "display": 100, "start": start, "sort": "date"})
-            res = get_json("https://openapi.naver.com/v1/search/blog.json?" + q, headers=headers)
+            res = get_json("https://naverapihub.apigw.ntruss.com/search/v1/blog?" + q, headers=headers)
             total = res.get("total", 0)
             items = res.get("items", [])
             fresh = [it for it in items if it.get("postdate", "") >= since]
@@ -271,9 +271,9 @@ def main():
             print("Naver search trend failed:", e)
 
     blog = []
-    if os.environ.get("NAVER_SEARCH_ID") and os.environ.get("NAVER_SEARCH_SECRET"):
+    if os.environ.get("NAVER_CLIENT_ID") and os.environ.get("NAVER_CLIENT_SECRET"):
         try:
-            blog = naver_blog_mentions(os.environ["NAVER_SEARCH_ID"], os.environ["NAVER_SEARCH_SECRET"], previous)
+            blog = naver_blog_mentions(os.environ["NAVER_CLIENT_ID"], os.environ["NAVER_CLIENT_SECRET"], previous)
         except Exception as e:
             print("Naver blog search failed:", e)
 
