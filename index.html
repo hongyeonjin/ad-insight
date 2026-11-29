@@ -2,176 +2,290 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Beauty Ad Insight</title>
 <meta name="description" content="매주 자동으로 모으는 국내 뷰티 광고 트렌드 보드">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
 <style>
+/* Dark stage, oversized display type, acid + blush accents. Motion carries the hierarchy. */
 :root{
-  --bg:#f7f6f4; --surface:#fff; --fg:#1d1b1f; --muted:#6b6670; --line:#e4e0e6;
-  --accent:#b0467a; --accent-soft:#f6e6ee; --chip:#efedf1; --up:#1f8a5b; --down:#c0453a;
-  --sans:"IBM Plex Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --bg:#0d0c0e; --bg2:#161418; --card:#1c1a1f; --fg:#f4f0f2; --muted:#9a929d; --line:#2c2830;
+  --pink:#ff7eb6; --lime:#c6f432; --lilac:#b9a4ff; --orange:#ff9b52;
+  --display:"Space Grotesk","Pretendard Variable",Pretendard,system-ui,sans-serif;
+  --sans:"Pretendard Variable",Pretendard,system-ui,-apple-system,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
 }
-@media (prefers-color-scheme: dark){:root{
-  --bg:#151317; --surface:#1e1b21; --fg:#eeeaf0; --muted:#a39daa; --line:#332e38;
-  --accent:#e78bb5; --accent-soft:#3a2230; --chip:#2a2630; --up:#4cc38a; --down:#f07a6e; color-scheme:dark}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:15px;line-height:1.6}
-.wrap{max-width:1040px;margin:0 auto;padding:40px max(16px,env(safe-area-inset-right)) 64px max(16px,env(safe-area-inset-left));display:flex;flex-direction:column;gap:44px}
-h1{font-size:2rem;line-height:1.2;margin:4px 0 0}
-h2{font-size:1.2rem;margin:0}
-.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
-.muted{color:var(--muted)}
-.sub{color:var(--muted);font-size:.9rem;margin:4px 0 14px;max-width:66ch}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
-.ad{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
-.ad:hover,.ad:focus-visible{border-color:var(--accent);outline:none}
-.ad img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--chip)}
-.ad .body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;min-width:0}
-.ad .t{font-size:.88rem;font-weight:500;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.ad .c{font-size:.78rem;color:var(--muted)}
-.stats{display:flex;gap:10px;flex-wrap:wrap;font-family:var(--mono);font-size:.76rem;color:var(--muted)}
+html,body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden}
+a{color:inherit}
+.gut{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+.mono{font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase}
+
+/* HERO */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:4vh;padding-block:12vh 8vh;position:relative;overflow:hidden;z-index:0;isolation:isolate}
+.hero .mono{color:var(--lime)}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(3rem,11vw,10.5rem);line-height:.88;letter-spacing:-.04em;margin:0;text-transform:uppercase}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .line span{display:inline-block}
+.hero h1 .pink{color:var(--pink)}
+.hero .kr{font-size:clamp(1rem,2vw,1.35rem);color:var(--muted);max-width:36ch;margin:0;line-height:1.5}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none;z-index:-1}
+.b1{width:42vw;height:42vw;background:var(--pink);right:-12vw;top:-10vw}
+.b2{width:30vw;height:30vw;background:var(--lilac);right:18vw;bottom:-14vw;opacity:.35}
+.counters{display:flex;gap:clamp(24px,5vw,72px);flex-wrap:wrap}
+.counter b{display:block;font-family:var(--display);font-size:clamp(2.2rem,5vw,4rem);line-height:1;font-variant-numeric:tabular-nums}
+.counter span{color:var(--muted);font-size:.9rem}
+.scrollhint{position:absolute;bottom:4vh;left:max(20px,env(safe-area-inset-left));color:var(--muted)}
+
+/* MARQUEE */
+.marquee{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding-block:18px;background:var(--bg2)}
+.marquee .track{display:inline-flex;gap:48px;will-change:transform}
+.marquee span{font-family:var(--display);font-size:clamp(1.6rem,4vw,3rem);font-weight:700;text-transform:uppercase;letter-spacing:-.02em}
+.marquee span:nth-child(3n+1){color:var(--lime)}
+.marquee span:nth-child(3n+2){color:var(--fg);-webkit-text-stroke:0}
+.marquee span:nth-child(3n){color:transparent;-webkit-text-stroke:1.5px var(--pink)}
+
+/* SECTION HEADERS */
+section{padding-block:14vh 6vh}
+.sh{display:flex;flex-direction:column;gap:12px;margin-bottom:6vh}
+.sh .num{color:var(--pink)}
+.sh h2{font-family:var(--display);font-weight:700;font-size:clamp(2.2rem,6.5vw,6rem);line-height:.92;letter-spacing:-.035em;margin:0;text-transform:uppercase}
+.sh h2 small{display:block;font-family:var(--sans);font-size:clamp(1rem,1.6vw,1.25rem);letter-spacing:0;text-transform:none;color:var(--fg);font-weight:600;margin-top:14px}
+.sh p{color:var(--muted);margin:0;max-width:56ch;line-height:1.6}
+
+/* HORIZONTAL RAIL */
+.rail-wrap{overflow:hidden}
+.rail{display:flex;gap:20px;width:max-content;padding-right:20vw}
+.rail .ad{width:clamp(260px,28vw,380px)}
+@media (max-width:760px){.rail-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}.rail{padding-right:20px}}
+
+/* CARD */
+.ad{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:border-color .25s,transform .25s}
+.ad:hover,.ad:focus-visible{border-color:var(--lime);transform:translateY(-4px);outline:none}
+.thumb{position:relative;aspect-ratio:16/9;background:var(--bg2);overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.ad:hover .thumb img{transform:scale(1.06)}
+.rank{position:absolute;left:12px;top:10px;font-family:var(--display);font-weight:700;font-size:2.4rem;line-height:1;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.gain{position:absolute;right:10px;bottom:10px;background:var(--lime);color:#111;font-family:var(--mono);font-size:.78rem;padding:3px 8px;border-radius:99px}
+.ad .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.ad .t{font-weight:600;font-size:.95rem;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ad .c{color:var(--muted);font-size:.8rem}
+.stats{display:flex;gap:14px;font-family:var(--mono);font-size:.76rem;color:var(--muted);flex-wrap:wrap}
 .stats b{color:var(--fg);font-weight:500}
-.up{color:var(--up)!important}
-.tag{display:inline-block;font-size:.72rem;background:var(--chip);border-radius:4px;padding:1px 6px;margin:2px 4px 0 0}
-.rank{font-family:var(--mono);font-size:.75rem;color:var(--accent)}
-.kw{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
-.k{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
-.k .name{font-weight:500}
-.k .chg{font-family:var(--mono);font-size:.85rem}
-.k svg{display:block;width:100%;height:36px;margin-top:6px}
-.styles{display:flex;flex-direction:column;gap:8px}
-.srow{display:grid;grid-template-columns:7em 1fr 9em;gap:12px;align-items:center;font-size:.9rem}
-.sbar{height:10px;border-radius:5px;background:var(--accent);opacity:.75}
-.snum{font-family:var(--mono);font-size:.8rem;color:var(--muted);text-align:right}
-.empty{background:var(--surface);border:1px dashed var(--line);border-radius:10px;padding:18px;color:var(--muted);font-size:.9rem}
-.note{font-size:.82rem;color:var(--muted);background:var(--chip);border-radius:8px;padding:12px 14px}
-.note ul{margin:4px 0 0;padding-left:1.2em}
-@media (max-width:520px){.srow{grid-template-columns:6em 1fr}.snum{grid-column:2;text-align:left}}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:.72rem;border:1px solid var(--line);border-radius:99px;padding:2px 9px;color:var(--fg)}
+.tag[data-k="스타 모델"]{border-color:var(--pink);color:var(--pink)}
+.tag[data-k="제약·더마"]{border-color:var(--lilac);color:var(--lilac)}
+.tag[data-k="성분·기술"]{border-color:var(--lime);color:var(--lime)}
+.tag[data-k="제형·무드"]{border-color:var(--orange);color:var(--orange)}
+
+/* STYLE BARS */
+.bars{display:flex;flex-direction:column;gap:22px}
+.bar-row{display:grid;grid-template-columns:minmax(7em,12em) 1fr auto;gap:20px;align-items:center}
+.bar-row .name{font-family:var(--display);font-weight:700;font-size:clamp(1.2rem,2.4vw,2rem)}
+.bar-track{height:clamp(18px,3vw,34px);background:var(--bg2);border-radius:99px;overflow:hidden}
+.bar-fill{height:100%;border-radius:99px;transform-origin:left;width:0}
+.bar-row .val{font-family:var(--mono);font-size:.85rem;color:var(--muted);text-align:right;white-space:nowrap}
+@media (max-width:600px){.bar-row{grid-template-columns:1fr auto}.bar-track{grid-column:1/-1;grid-row:2}}
+
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+
+/* KEYWORDS */
+.kw{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.k{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.k .name{font-weight:700;font-size:1.1rem}
+.k .chg{font-family:var(--display);font-size:2rem;font-weight:700}
+.k svg{width:100%;height:44px;display:block;margin-top:8px}
+.empty{border:1px dashed var(--line);border-radius:18px;padding:28px;color:var(--muted)}
+
+footer{padding-block:10vh 8vh;color:var(--muted);font-size:.85rem;line-height:1.7;border-top:1px solid var(--line)}
+footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
+
+@media (prefers-reduced-motion:reduce){.ad,.thumb img{transition:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div class="eyebrow">K-Beauty Ad Insight · 매주 월요일 자동 업데이트</div>
-    <h1>이번 주 뜨는 뷰티 광고</h1>
-    <p class="sub" id="meta">데이터를 불러오는 중이에요.</p>
-  </header>
 
-  <section>
-    <h2>이번 주 급상승 광고</h2>
-    <p class="sub">지난주보다 조회수가 가장 많이 늘어난 광고예요.</p>
-    <div id="rising" class="grid"></div>
-  </section>
-
-  <section>
-    <h2>이번 주 새로 나온 광고</h2>
-    <p class="sub">최근 7일 안에 올라온 광고를 조회수 순으로 보여줘요.</p>
-    <div id="fresh" class="grid"></div>
-  </section>
-
-  <section>
-    <h2>뜨는 키워드</h2>
-    <p class="sub">네이버 검색량, 지난주 대비 변화율이에요. 그래프는 최근 12주예요.</p>
-    <div id="keywords" class="kw"></div>
-  </section>
-
-  <section>
-    <h2>요즘 광고 스타일 분포</h2>
-    <p class="sub">조회수 상위 30개 광고에 붙은 스타일 태그 개수예요. 한 광고에 태그가 여러 개 붙을 수 있어요.</p>
-    <div id="styles" class="styles"></div>
-  </section>
-
-  <section>
-    <h2>최근 90일 조회수 TOP 광고</h2>
-    <p class="sub">조회수에는 유료 노출이 포함돼요. 사람들이 실제로 반응했는지는 좋아요 비율로 보세요.</p>
-    <div id="top" class="grid"></div>
-  </section>
-
-  <section>
-    <h2>사람들이 직접 찾아본 리뷰 영상</h2>
-    <p class="sub">"광고❌", "내돈내산" 같은 크리에이터 영상 중 조회수 상위예요.</p>
-    <div id="creators" class="grid"></div>
-  </section>
-
-  <div class="note">
-    <b>기준</b>
-    <ul>
-      <li>YouTube Data API로 검색어 <span id="queries"></span>를 조회수 순으로 모아요. 75초 이하 영상 중 "광고❌", "내돈내산" 표시가 없는 것을 광고로 봐요.</li>
-      <li>스타일 태그는 제목과 설명란 키워드(모델 이름 표기, "약국", "PDRN", "글로우", "세일" 등)로 붙여요. 영상 화면을 분석하진 않아요.</li>
-      <li>키워드 검색량은 네이버 데이터랩 수치이고, 5개씩 묶어 비교한 상대값이라 키워드끼리 절대 크기 비교는 어려워요.</li>
-    </ul>
+<header class="hero gut" id="hero">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="mono">K-Beauty Ad Insight · <span id="updated">매주 월요일 업데이트</span></div>
+  <h1>
+    <span class="line"><span>This week</span></span>
+    <span class="line"><span>in <em class="pink" style="font-style:normal">K-beauty</em></span></span>
+    <span class="line"><span>ads</span></span>
+  </h1>
+  <p class="kr">이번 주 YouTube에서 사람들이 가장 많이 본 국내 뷰티 광고와, 요즘 뜨는 스타일을 매주 자동으로 모아요.</p>
+  <div class="counters">
+    <div class="counter"><b data-count="0" id="c-videos">0</b><span>모은 영상</span></div>
+    <div class="counter"><b data-count="0" id="c-ads">0</b><span>숏폼 광고</span></div>
+    <div class="counter"><b data-count="0" id="c-new">0</b><span>이번 주 새 광고</span></div>
   </div>
-</div>
+  <div class="scrollhint mono">Scroll ↓</div>
+</header>
 
+<div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
+
+<section class="gut" id="sec-rising">
+  <div class="sh"><span class="mono num">01 / Rising</span><h2>Rising this week<small>이번 주 급상승 광고</small></h2><p>지난주보다 조회수가 가장 많이 늘어난 광고예요.</p></div>
+</section>
+<div class="rail-wrap gut" id="rail-rising-wrap"><div class="rail" id="rail-rising"></div></div>
+
+<section class="gut" id="sec-new">
+  <div class="sh"><span class="mono num">02 / New</span><h2>Fresh drops<small>이번 주 새로 나온 광고</small></h2><p>최근 7일 안에 올라온 광고를 조회수 순으로 보여줘요.</p></div>
+</section>
+<div class="rail-wrap gut" id="rail-new-wrap"><div class="rail" id="rail-new"></div></div>
+
+<section class="gut">
+  <div class="sh"><span class="mono num">03 / Styles</span><h2>What's working<small>요즘 광고 스타일 분포</small></h2><p>조회수 상위 30개 광고에 붙은 스타일 태그예요. 제목·설명란 키워드로 분류해요.</p></div>
+  <div class="bars" id="bars"></div>
+</section>
+
+<section class="gut">
+  <div class="sh"><span class="mono num">04 / Keywords</span><h2>Search signals<small>뜨는 키워드 · 네이버 검색량</small></h2><p>지난주 대비 변화율과 최근 12주 흐름이에요.</p></div>
+  <div class="kw" id="keywords"></div>
+</section>
+
+<section class="gut">
+  <div class="sh"><span class="mono num">05 / Top 90 days</span><h2>Most watched<small>최근 90일 조회수 TOP 광고</small></h2><p>조회수에는 유료 노출이 포함돼요. 실제 반응은 좋아요 비율로 보세요.</p></div>
+  <div class="grid" id="top"></div>
+</section>
+
+<section class="gut">
+  <div class="sh"><span class="mono num">06 / Creators</span><h2>Real reviews<small>사람들이 직접 찾아본 리뷰 영상</small></h2><p>"광고❌", "내돈내산" 같은 크리에이터 영상 중 조회수 상위예요.</p></div>
+  <div class="grid" id="creators"></div>
+</section>
+
+<footer class="gut">
+  <div class="mono" style="color:var(--fg)">기준</div>
+  <ul>
+    <li>YouTube Data API로 검색어 <span id="queries"></span>를 조회수 순으로 모아요. 한국어 뷰티 영상 중 75초 이하이고 "광고❌" 표시가 없는 것을 숏폼 광고로 봐요.</li>
+    <li>스타일 태그는 제목과 설명란 키워드로 붙여요. 영상 화면을 분석하진 않아요.</li>
+    <li>키워드 검색량은 네이버 데이터랩 상대값이에요.</li>
+  </ul>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
 const fmt = n => n == null ? "–" : n >= 1e8 ? (n/1e8).toFixed(1)+"억" : n >= 1e4 ? Math.round(n/1e4).toLocaleString()+"만" : n.toLocaleString();
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const BAR_COLORS = {"스타 모델":"var(--pink)","제약·더마":"var(--lilac)","성분·기술":"var(--lime)","제형·무드":"var(--orange)","혜택·세일":"#ffd84d"};
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-function card(v, i, extra) {
+function card(v, i, gain) {
   const rate = v.like_rate == null ? "" : `<span>좋아요 <b>${v.like_rate < 0.01 ? v.like_rate.toFixed(4) : v.like_rate.toFixed(2)}%</b></span>`;
   return `<a class="ad" href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">
-    <img loading="lazy" src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt="" onerror="this.style.visibility='hidden'">
-    <div class="body">
-      <span class="rank">${i + 1}위</span>
-      <span class="t">${esc(v.title)}</span>
-      <span class="c">${esc(v.channel)} · ${v.published}</span>
-      <div class="stats">${extra || ""}<span>조회 <b>${fmt(v.views)}</b></span>${rate}</div>
-      <div>${v.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div>
-    </div></a>`;
+    <div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt="" onerror="this.style.visibility='hidden'">
+      <span class="rank">${String(i + 1).padStart(2, "0")}</span>${gain ? `<span class="gain">+${fmt(gain)}</span>` : ""}</div>
+    <div class="body"><span class="t">${esc(v.title)}</span><span class="c">${esc(v.channel)} · ${v.published}</span>
+      <div class="stats"><span>조회 <b>${fmt(v.views)}</b></span>${rate}</div>
+      <div class="tags">${v.tags.map(t => `<span class="tag" data-k="${t}">${t}</span>`).join("")}</div></div></a>`;
 }
-
 function spark(points) {
   if (!points.length) return "";
-  const vals = points.map(p => p.value), max = Math.max(...vals, 1), w = 160, h = 36;
-  const xy = vals.map((v, i) => [i / Math.max(vals.length - 1, 1) * w, h - 3 - v / max * (h - 6)]);
+  const vals = points.map(p => p.value), max = Math.max(...vals, 1), w = 200, h = 44;
+  const xy = vals.map((v, i) => [i / Math.max(vals.length - 1, 1) * w, h - 4 - v / max * (h - 8)]);
   const d = xy.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
-  const last = xy[xy.length - 1];
-  return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true">
-    <path d="${d}" fill="none" stroke="var(--accent)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
-    <circle cx="${last[0]}" cy="${last[1]}" r="2.5" fill="var(--accent)"/></svg>`;
+  return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><path class="sp" d="${d}" fill="none" stroke="var(--lime)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
 }
+const empty = m => `<div class="empty">${m}</div>`;
 
-const empty = msg => `<div class="empty">${msg}</div>`;
-
-fetch("data/latest.json", {cache: "no-store"}).then(r => {
-  if (!r.ok) throw new Error(r.status);
-  return r.json();
-}).then(d => {
-  document.getElementById("meta").textContent =
-    `마지막 수집 ${d.updated}` + (d.previous ? ` · 비교 기준 ${d.previous}` : " · 첫 수집이라 다음 주부터 급상승 순위가 나와요");
+function render(d) {
+  const ads = d.videos.filter(v => v.type === "ad"), creators = d.videos.filter(v => v.type === "creator");
+  const fresh = ads.filter(v => v.new_this_week);
+  document.getElementById("updated").textContent = `Updated ${d.updated}`;
   document.getElementById("queries").textContent = d.queries.map(q => `"${q}"`).join(", ");
+  document.getElementById("c-videos").dataset.count = d.videos.length;
+  document.getElementById("c-ads").dataset.count = ads.length;
+  document.getElementById("c-new").dataset.count = fresh.length;
 
-  const ads = d.videos.filter(v => v.type === "ad");
-  const creators = d.videos.filter(v => v.type === "creator");
+  // Marquee: style tags + keywords + top channels
+  const words = [...new Set([...d.trends.map(t => t.keyword), "PDRN", "스타 모델", "제약·더마", "성분·기술", "제형·무드", ...ads.slice(0, 6).map(v => v.channel)])];
+  const m = words.map(w => `<span>${esc(w)}</span>`).join("");
+  document.getElementById("marquee").innerHTML = m + m;
 
-  const rising = ads.filter(v => v.views_gain > 0).sort((a, b) => b.views_gain - a.views_gain).slice(0, 8);
-  document.getElementById("rising").innerHTML = rising.length
-    ? rising.map((v, i) => card(v, i, `<span class="up">+${fmt(v.views_gain)}</span>`)).join("")
-    : empty("지난주 데이터가 쌓이면 다음 주 월요일부터 보여요.");
+  const rising = ads.filter(v => v.views_gain > 0).sort((a, b) => b.views_gain - a.views_gain).slice(0, 10);
+  document.getElementById("rail-rising").innerHTML = rising.length
+    ? rising.map((v, i) => card(v, i, v.views_gain)).join("")
+    : empty("지난주 데이터가 쌓이면 다음 주 월요일부터 여기에 급상승 광고가 떠요.");
+  document.getElementById("rail-new").innerHTML = fresh.length ? fresh.slice(0, 10).map((v, i) => card(v, i)).join("") : empty("이번 주에 새로 올라온 광고가 아직 없어요.");
 
-  const fresh = ads.filter(v => v.new_this_week).slice(0, 8);
-  document.getElementById("fresh").innerHTML = fresh.length ? fresh.map((v, i) => card(v, i)).join("") : empty("이번 주에 새로 올라온 광고가 아직 없어요.");
+  const counts = {};
+  ads.slice(0, 30).forEach(v => v.tags.forEach(t => { counts[t] = counts[t] || {n: 0, views: 0}; counts[t].n++; counts[t].views += v.views; }));
+  const rows = Object.entries(counts).sort((a, b) => b[1].n - a[1].n), maxN = rows.length ? rows[0][1].n : 1;
+  document.getElementById("bars").innerHTML = rows.length ? rows.map(([t, c]) =>
+    `<div class="bar-row"><span class="name">${t}</span><div class="bar-track"><div class="bar-fill" data-w="${c.n / maxN * 100}" style="background:${BAR_COLORS[t] || "var(--fg)"}"></div></div><span class="val">${c.n}개 · ${fmt(c.views)}회</span></div>`).join("")
+    : empty("태그가 붙은 광고가 아직 없어요.");
 
   document.getElementById("keywords").innerHTML = d.trends.length ? d.trends.map(t => {
-    const c = t.change, cls = c == null ? "muted" : c >= 0 ? "up" : "";
-    const txt = c == null ? "–" : (c >= 0 ? "▲ " : "▼ ") + Math.abs(c) + "%";
-    return `<div class="k"><div class="name">${esc(t.keyword)}</div><div class="chg ${cls}" style="${c < 0 ? "color:var(--down)" : ""}">${txt}</div>${spark(t.points)}</div>`;
-  }).join("") : empty("네이버 API 키를 넣으면 여기에 키워드 검색량이 나와요.");
-
-  const top30 = ads.slice(0, 30), counts = {};
-  top30.forEach(v => v.tags.forEach(t => { counts[t] = counts[t] || {n: 0, views: 0}; counts[t].n++; counts[t].views += v.views; }));
-  const rows = Object.entries(counts).sort((a, b) => b[1].n - a[1].n), maxN = rows.length ? rows[0][1].n : 1;
-  document.getElementById("styles").innerHTML = rows.length ? rows.map(([t, c]) =>
-    `<div class="srow"><span>${t}</span><div class="sbar" style="width:${c.n / maxN * 100}%"></div><span class="snum">${c.n}개 · ${fmt(c.views)}회</span></div>`).join("")
-    : empty("태그가 붙은 광고가 아직 없어요.");
+    const c = t.change, txt = c == null ? "–" : (c >= 0 ? "+" : "") + c + "%";
+    return `<div class="k"><div class="name">${esc(t.keyword)}</div><div class="chg" style="color:${c == null ? "var(--muted)" : c >= 0 ? "var(--lime)" : "var(--pink)"}">${txt}</div>${spark(t.points)}</div>`;
+  }).join("") : empty("네이버 API 키를 넣으면 여기에 PDRN 같은 키워드 검색량이 나와요.");
 
   document.getElementById("top").innerHTML = ads.slice(0, 16).map((v, i) => card(v, i)).join("") || empty("광고가 아직 없어요.");
   document.getElementById("creators").innerHTML = creators.slice(0, 8).map((v, i) => card(v, i)).join("") || empty("리뷰 영상이 아직 없어요.");
-}).catch(() => {
-  document.getElementById("meta").textContent = "아직 첫 수집 전이에요. GitHub Actions에서 Weekly collect를 한 번 실행하면 채워져요.";
-});
+}
+
+function animate() {
+  const counters = document.querySelectorAll("[data-count]");
+  if (reduce || !window.gsap) {
+    counters.forEach(el => el.textContent = (+el.dataset.count).toLocaleString());
+    document.querySelectorAll(".bar-fill").forEach(el => el.style.width = el.dataset.w + "%");
+    return;
+  }
+  gsap.registerPlugin(ScrollTrigger);
+
+  // Hero: lines rise in, blobs drift, counters count up
+  gsap.from(".hero h1 .line span", {yPercent: 110, duration: 1.1, ease: "expo.out", stagger: .12});
+  gsap.from(".hero .kr, .counters, .hero .mono", {y: 24, opacity: 0, duration: .9, delay: .5, stagger: .1, ease: "power3.out"});
+  gsap.to(".b1", {x: -60, y: 40, scale: 1.15, duration: 6, yoyo: true, repeat: -1, ease: "sine.inOut"});
+  gsap.to(".b2", {x: 80, y: -30, duration: 7, yoyo: true, repeat: -1, ease: "sine.inOut"});
+  counters.forEach(el => {
+    const o = {v: 0};
+    gsap.to(o, {v: +el.dataset.count, duration: 1.8, delay: .6, ease: "power2.out", onUpdate: () => el.textContent = Math.round(o.v).toLocaleString()});
+  });
+  gsap.to(".hero h1", {yPercent: -18, opacity: .2, ease: "none", scrollTrigger: {trigger: "#hero", start: "top top", end: "bottom top", scrub: true}});
+
+  // Marquee: endless, speeds up with scroll velocity
+  const track = document.getElementById("marquee");
+  const loop = gsap.to(track, {xPercent: -50, duration: 28, ease: "none", repeat: -1});
+  ScrollTrigger.create({onUpdate: s => gsap.to(loop, {timeScale: 1 + Math.min(Math.abs(s.getVelocity()) / 400, 4), duration: .2, overwrite: true, onComplete: () => gsap.to(loop, {timeScale: 1, duration: .8})})});
+
+  // Section titles slide up
+  gsap.utils.toArray(".sh").forEach(sh => gsap.from(sh.children, {y: 60, opacity: 0, duration: 1, ease: "expo.out", stagger: .08, scrollTrigger: {trigger: sh, start: "top 85%"}}));
+
+  // Horizontal rails pinned on desktop
+  const mm = gsap.matchMedia();
+  mm.add("(min-width: 761px)", () => {
+    ["rising", "new"].forEach(id => {
+      const wrap = document.getElementById(`rail-${id}-wrap`), rail = document.getElementById(`rail-${id}`);
+      const dist = () => Math.max(rail.scrollWidth - wrap.clientWidth, 0);
+      if (dist() < 40) return;
+      gsap.to(rail, {x: () => -dist(), ease: "none", scrollTrigger: {trigger: wrap, start: "center center", end: () => "+=" + dist(), pin: true, scrub: 1, invalidateOnRefresh: true}});
+    });
+  });
+  gsap.utils.toArray(".rail").forEach(r => gsap.from(r.children, {x: 120, opacity: 0, duration: 1, stagger: .07, ease: "power3.out", scrollTrigger: {trigger: r, start: "top 85%"}}));
+
+  // Bars grow, grid cards stagger in, sparklines draw
+  gsap.utils.toArray(".bar-fill").forEach((b, i) => gsap.to(b, {width: b.dataset.w + "%", duration: 1.4, ease: "expo.out", delay: i * .08, scrollTrigger: {trigger: "#bars", start: "top 80%"}}));
+  gsap.utils.toArray(".grid").forEach(g => gsap.from(g.children, {y: 80, opacity: 0, rotate: 1.5, duration: .9, ease: "power3.out", stagger: {each: .06, grid: "auto"}, scrollTrigger: {trigger: g, start: "top 85%"}}));
+  gsap.utils.toArray(".sp").forEach(p => {
+    const len = p.getTotalLength();
+    gsap.fromTo(p, {strokeDasharray: len, strokeDashoffset: len}, {strokeDashoffset: 0, duration: 1.6, ease: "power2.out", scrollTrigger: {trigger: p, start: "top 90%"}});
+  });
+  gsap.from(".k", {y: 40, opacity: 0, stagger: .05, duration: .8, ease: "power3.out", scrollTrigger: {trigger: "#keywords", start: "top 85%"}});
+
+  window.addEventListener("load", () => ScrollTrigger.refresh());
+}
+
+fetch("data/latest.json", {cache: "no-store"})
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(d => { render(d); animate(); })
+  .catch(() => { document.getElementById("updated").textContent = "아직 첫 수집 전이에요"; animate(); });
 </script>
 </body>
 </html>
