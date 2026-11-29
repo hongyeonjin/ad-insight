@@ -168,6 +168,30 @@ def ad_keywords(videos, previous):
     return rows
 
 
+# ---------------- Naver blog mentions (developers.naver.com search API, free) ----------------
+def naver_blog_mentions(cid, secret, previous):
+    """Blog posts written in the last 7 days that mention each keyword."""
+    since = (NOW - timedelta(days=7)).strftime("%Y%m%d")
+    headers = {"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": secret}
+    prev = {r["keyword"]: r["week"] for r in (previous or {}).get("blog", [])}
+    rows = []
+    for k in KEYWORDS:
+        week, total, capped = 0, 0, True
+        for start in range(1, 1000, 100):
+            q = urllib.parse.urlencode({"query": k, "display": 100, "start": start, "sort": "date"})
+            res = get_json("https://openapi.naver.com/v1/search/blog.json?" + q, headers=headers)
+            total = res.get("total", 0)
+            items = res.get("items", [])
+            fresh = [it for it in items if it.get("postdate", "") >= since]
+            week += len(fresh)
+            if len(fresh) < len(items) or len(items) < 100:
+                capped = False
+                break
+        rows.append({"keyword": k, "week": week, "capped": capped, "total": total, "prev": prev.get(k)})
+    rows.sort(key=lambda r: -r["week"])
+    return rows
+
+
 # ---------------- Naver search trend (NAVER Cloud API HUB) ----------------
 NAVER_URL = "https://naverapihub.apigw.ntruss.com/search-trend/v1/search"
 def collect_naver(cid, secret):
@@ -214,8 +238,15 @@ def main():
         except Exception as e:  # keep the YouTube half even if Naver fails
             print("Naver search trend failed:", e)
 
+    blog = []
+    if os.environ.get("NAVER_SEARCH_ID") and os.environ.get("NAVER_SEARCH_SECRET"):
+        try:
+            blog = naver_blog_mentions(os.environ["NAVER_SEARCH_ID"], os.environ["NAVER_SEARCH_SECRET"], previous)
+        except Exception as e:
+            print("Naver blog search failed:", e)
+
     HISTORY.mkdir(parents=True, exist_ok=True)
-    snapshot = {"date": TODAY, "videos": videos}
+    snapshot = {"date": TODAY, "videos": videos, "blog": blog}
     (HISTORY / f"{TODAY}.json").write_text(json.dumps(snapshot, ensure_ascii=False), encoding="utf-8")
 
     latest = {
@@ -224,6 +255,7 @@ def main():
         "videos": sorted(videos.values(), key=lambda v: -v["views"]),
         "trends": trends,
         "ad_keywords": ad_keywords(videos, previous),
+        "blog": blog,
         "queries": QUERIES,
     }
     (DATA / "latest.json").write_text(json.dumps(latest, ensure_ascii=False, indent=1), encoding="utf-8")

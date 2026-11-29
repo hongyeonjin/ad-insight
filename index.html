@@ -84,8 +84,8 @@ section{padding-block:14vh 6vh}
 
 /* STYLE BARS */
 .bars{display:flex;flex-direction:column;gap:22px}
-.bar-row{display:grid;grid-template-columns:minmax(7em,12em) 1fr auto;gap:20px;align-items:center}
-.bar-row .name{font-family:var(--display);font-weight:700;font-size:clamp(1.2rem,2.4vw,2rem)}
+.bar-row{display:grid;grid-template-columns:minmax(7em,14em) 1fr auto;gap:20px;align-items:center}
+.bar-row .name{font-family:var(--display);font-weight:700;font-size:clamp(1.1rem,2vw,1.7rem);word-break:keep-all}
 .bar-track{height:clamp(18px,3vw,34px);background:var(--bg2);border-radius:99px;overflow:hidden}
 .bar-fill{height:100%;border-radius:99px;transform-origin:left;width:0}
 .bar-row .val{font-family:var(--mono);font-size:.85rem;color:var(--muted);text-align:right;white-space:nowrap}
@@ -149,9 +149,10 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 </section>
 
 <section class="gut">
-  <div class="sh"><span class="mono num">04 / Keywords</span><span class="src">출처 · YouTube</span><h2>Keyword signals<small>광고에 많이 나온 키워드</small></h2><p>이번 주 광고 제목·설명에 각 단어가 나온 광고 수예요. 지난주와 비교한 증감도 같이 보여요.</p></div>
+  <div class="sh"><span class="mono num">04 / Keywords</span><span class="src">출처 · YouTube 광고</span><h2>Keyword signals<small>광고에 많이 나온 키워드</small></h2><p>이번 주 광고 제목·설명에 각 단어가 나온 광고 수예요. 지난주와 비교한 증감도 같이 보여요.</p></div>
   <div class="bars" id="adkw"></div>
-  <div id="naver-wrap" hidden><h3 class="sub">네이버 검색량 <small>지난주 대비 변화율 · 최근 12주 흐름</small></h3><div class="kw" id="keywords"></div></div>
+  <div id="blog-wrap" hidden><h3 class="sub">네이버 블로그 언급량 <span class="src" style="background:#03c75a">출처 · 네이버 블로그</span> <small>최근 7일 동안 쓴 블로그 글 수</small></h3><div class="bars" id="blog"></div></div>
+  <div id="naver-wrap" hidden><h3 class="sub">네이버 검색량 <span class="src" style="background:#03c75a">출처 · 네이버 검색</span> <small>지난주 대비 변화율 · 최근 12주 흐름</small></h3><div class="kw" id="keywords"></div></div>
 </section>
 
 <section class="gut">
@@ -233,6 +234,13 @@ function render(d) {
     return `<div class="bar-row"><span class="name">${esc(k.keyword)}${delta}</span><div class="bar-track"><div class="bar-fill" data-w="${k.count / maxK * 100}" style="background:var(--lime)"></div></div><span class="val">광고 ${k.count}개 · ${fmt(k.views)}회</span></div>`;
   }).join("") : empty("다음 수집(월요일 아침)부터 광고 속 키워드가 여기에 쌓여요.");
 
+  const blog = d.blog || [], maxB = blog.length ? Math.max(blog[0].week, 1) : 1;
+  document.getElementById("blog-wrap").hidden = !blog.length;
+  document.getElementById("blog").innerHTML = blog.map(k => {
+    const diff = k.prev == null ? null : k.week - k.prev;
+    const delta = diff == null ? "" : `<span class="delta" style="color:${diff > 0 ? "var(--lime)" : diff < 0 ? "var(--pink)" : "var(--muted)"}">${diff > 0 ? "▲" + fmt(diff) : diff < 0 ? "▼" + fmt(-diff) : "–"}</span>`;
+    return `<div class="bar-row"><span class="name">${esc(k.keyword)}${delta}</span><div class="bar-track"><div class="bar-fill" data-w="${k.week / maxB * 100}" style="background:#03c75a"></div></div><span class="val">글 ${fmt(k.week)}${k.capped ? "+" : ""}개</span></div>`;
+  }).join("");
   document.getElementById("naver-wrap").hidden = !d.trends.length;
   document.getElementById("keywords").innerHTML = d.trends.length ? d.trends.map(t => {
     const c = t.change, txt = c == null ? "–" : (c >= 0 ? "+" : "") + c + "%";
