@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beauty Ad Insight</title>
+<meta name="description" content="매주 자동으로 모으는 국내 뷰티 광고 트렌드 보드">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{
+  --bg:#f7f6f4; --surface:#fff; --fg:#1d1b1f; --muted:#6b6670; --line:#e4e0e6;
+  --accent:#b0467a; --accent-soft:#f6e6ee; --chip:#efedf1; --up:#1f8a5b; --down:#c0453a;
+  --sans:"IBM Plex Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#151317; --surface:#1e1b21; --fg:#eeeaf0; --muted:#a39daa; --line:#332e38;
+  --accent:#e78bb5; --accent-soft:#3a2230; --chip:#2a2630; --up:#4cc38a; --down:#f07a6e; color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:15px;line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding:40px max(16px,env(safe-area-inset-right)) 64px max(16px,env(safe-area-inset-left));display:flex;flex-direction:column;gap:44px}
+h1{font-size:2rem;line-height:1.2;margin:4px 0 0}
+h2{font-size:1.2rem;margin:0}
+.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.muted{color:var(--muted)}
+.sub{color:var(--muted);font-size:.9rem;margin:4px 0 14px;max-width:66ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.ad{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.ad:hover,.ad:focus-visible{border-color:var(--accent);outline:none}
+.ad img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--chip)}
+.ad .body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.ad .t{font-size:.88rem;font-weight:500;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ad .c{font-size:.78rem;color:var(--muted)}
+.stats{display:flex;gap:10px;flex-wrap:wrap;font-family:var(--mono);font-size:.76rem;color:var(--muted)}
+.stats b{color:var(--fg);font-weight:500}
+.up{color:var(--up)!important}
+.tag{display:inline-block;font-size:.72rem;background:var(--chip);border-radius:4px;padding:1px 6px;margin:2px 4px 0 0}
+.rank{font-family:var(--mono);font-size:.75rem;color:var(--accent)}
+.kw{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.k{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.k .name{font-weight:500}
+.k .chg{font-family:var(--mono);font-size:.85rem}
+.k svg{display:block;width:100%;height:36px;margin-top:6px}
+.styles{display:flex;flex-direction:column;gap:8px}
+.srow{display:grid;grid-template-columns:7em 1fr 9em;gap:12px;align-items:center;font-size:.9rem}
+.sbar{height:10px;border-radius:5px;background:var(--accent);opacity:.75}
+.snum{font-family:var(--mono);font-size:.8rem;color:var(--muted);text-align:right}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:10px;padding:18px;color:var(--muted);font-size:.9rem}
+.note{font-size:.82rem;color:var(--muted);background:var(--chip);border-radius:8px;padding:12px 14px}
+.note ul{margin:4px 0 0;padding-left:1.2em}
+@media (max-width:520px){.srow{grid-template-columns:6em 1fr}.snum{grid-column:2;text-align:left}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">K-Beauty Ad Insight · 매주 월요일 자동 업데이트</div>
+    <h1>이번 주 뜨는 뷰티 광고</h1>
+    <p class="sub" id="meta">데이터를 불러오는 중이에요.</p>
+  </header>
+
+  <section>
+    <h2>이번 주 급상승 광고</h2>
+    <p class="sub">지난주보다 조회수가 가장 많이 늘어난 광고예요.</p>
+    <div id="rising" class="grid"></div>
+  </section>
+
+  <section>
+    <h2>이번 주 새로 나온 광고</h2>
+    <p class="sub">최근 7일 안에 올라온 광고를 조회수 순으로 보여줘요.</p>
+    <div id="fresh" class="grid"></div>
+  </section>
+
+  <section>
+    <h2>뜨는 키워드</h2>
+    <p class="sub">네이버 검색량, 지난주 대비 변화율이에요. 그래프는 최근 12주예요.</p>
+    <div id="keywords" class="kw"></div>
+  </section>
+
+  <section>
+    <h2>요즘 광고 스타일 분포</h2>
+    <p class="sub">조회수 상위 30개 광고에 붙은 스타일 태그 개수예요. 한 광고에 태그가 여러 개 붙을 수 있어요.</p>
+    <div id="styles" class="styles"></div>
+  </section>
+
+  <section>
+    <h2>최근 90일 조회수 TOP 광고</h2>
+    <p class="sub">조회수에는 유료 노출이 포함돼요. 사람들이 실제로 반응했는지는 좋아요 비율로 보세요.</p>
+    <div id="top" class="grid"></div>
+  </section>
+
+  <section>
+    <h2>사람들이 직접 찾아본 리뷰 영상</h2>
+    <p class="sub">"광고❌", "내돈내산" 같은 크리에이터 영상 중 조회수 상위예요.</p>
+    <div id="creators" class="grid"></div>
+  </section>
+
+  <div class="note">
+    <b>기준</b>
+    <ul>
+      <li>YouTube Data API로 검색어 <span id="queries"></span>를 조회수 순으로 모아요. 75초 이하 영상 중 "광고❌", "내돈내산" 표시가 없는 것을 광고로 봐요.</li>
+      <li>스타일 태그는 제목과 설명란 키워드(모델 이름 표기, "약국", "PDRN", "글로우", "세일" 등)로 붙여요. 영상 화면을 분석하진 않아요.</li>
+      <li>키워드 검색량은 네이버 데이터랩 수치이고, 5개씩 묶어 비교한 상대값이라 키워드끼리 절대 크기 비교는 어려워요.</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+const fmt = n => n == null ? "–" : n >= 1e8 ? (n/1e8).toFixed(1)+"억" : n >= 1e4 ? Math.round(n/1e4).toLocaleString()+"만" : n.toLocaleString();
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function card(v, i, extra) {
+  const rate = v.like_rate == null ? "" : `<span>좋아요 <b>${v.like_rate < 0.01 ? v.like_rate.toFixed(4) : v.like_rate.toFixed(2)}%</b></span>`;
+  return `<a class="ad" href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">
+    <img loading="lazy" src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt="" onerror="this.style.visibility='hidden'">
+    <div class="body">
+      <span class="rank">${i + 1}위</span>
+      <span class="t">${esc(v.title)}</span>
+      <span class="c">${esc(v.channel)} · ${v.published}</span>
+      <div class="stats">${extra || ""}<span>조회 <b>${fmt(v.views)}</b></span>${rate}</div>
+      <div>${v.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div>
+    </div></a>`;
+}
+
+function spark(points) {
+  if (!points.length) return "";
+  const vals = points.map(p => p.value), max = Math.max(...vals, 1), w = 160, h = 36;
+  const xy = vals.map((v, i) => [i / Math.max(vals.length - 1, 1) * w, h - 3 - v / max * (h - 6)]);
+  const d = xy.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
+  const last = xy[xy.length - 1];
+  return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true">
+    <path d="${d}" fill="none" stroke="var(--accent)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+    <circle cx="${last[0]}" cy="${last[1]}" r="2.5" fill="var(--accent)"/></svg>`;
+}
+
+const empty = msg => `<div class="empty">${msg}</div>`;
+
+fetch("data/latest.json", {cache: "no-store"}).then(r => {
+  if (!r.ok) throw new Error(r.status);
+  return r.json();
+}).then(d => {
+  document.getElementById("meta").textContent =
+    `마지막 수집 ${d.updated}` + (d.previous ? ` · 비교 기준 ${d.previous}` : " · 첫 수집이라 다음 주부터 급상승 순위가 나와요");
+  document.getElementById("queries").textContent = d.queries.map(q => `"${q}"`).join(", ");
+
+  const ads = d.videos.filter(v => v.type === "ad");
+  const creators = d.videos.filter(v => v.type === "creator");
+
+  const rising = ads.filter(v => v.views_gain > 0).sort((a, b) => b.views_gain - a.views_gain).slice(0, 8);
+  document.getElementById("rising").innerHTML = rising.length
+    ? rising.map((v, i) => card(v, i, `<span class="up">+${fmt(v.views_gain)}</span>`)).join("")
+    : empty("지난주 데이터가 쌓이면 다음 주 월요일부터 보여요.");
+
+  const fresh = ads.filter(v => v.new_this_week).slice(0, 8);
+  document.getElementById("fresh").innerHTML = fresh.length ? fresh.map((v, i) => card(v, i)).join("") : empty("이번 주에 새로 올라온 광고가 아직 없어요.");
+
+  document.getElementById("keywords").innerHTML = d.trends.length ? d.trends.map(t => {
+    const c = t.change, cls = c == null ? "muted" : c >= 0 ? "up" : "";
+    const txt = c == null ? "–" : (c >= 0 ? "▲ " : "▼ ") + Math.abs(c) + "%";
+    return `<div class="k"><div class="name">${esc(t.keyword)}</div><div class="chg ${cls}" style="${c < 0 ? "color:var(--down)" : ""}">${txt}</div>${spark(t.points)}</div>`;
+  }).join("") : empty("네이버 API 키를 넣으면 여기에 키워드 검색량이 나와요.");
+
+  const top30 = ads.slice(0, 30), counts = {};
+  top30.forEach(v => v.tags.forEach(t => { counts[t] = counts[t] || {n: 0, views: 0}; counts[t].n++; counts[t].views += v.views; }));
+  const rows = Object.entries(counts).sort((a, b) => b[1].n - a[1].n), maxN = rows.length ? rows[0][1].n : 1;
+  document.getElementById("styles").innerHTML = rows.length ? rows.map(([t, c]) =>
+    `<div class="srow"><span>${t}</span><div class="sbar" style="width:${c.n / maxN * 100}%"></div><span class="snum">${c.n}개 · ${fmt(c.views)}회</span></div>`).join("")
+    : empty("태그가 붙은 광고가 아직 없어요.");
+
+  document.getElementById("top").innerHTML = ads.slice(0, 16).map((v, i) => card(v, i)).join("") || empty("광고가 아직 없어요.");
+  document.getElementById("creators").innerHTML = creators.slice(0, 8).map((v, i) => card(v, i)).join("") || empty("리뷰 영상이 아직 없어요.");
+}).catch(() => {
+  document.getElementById("meta").textContent = "아직 첫 수집 전이에요. GitHub Actions에서 Weekly collect를 한 번 실행하면 채워져요.";
+});
+</script>
+</body>
+</html>

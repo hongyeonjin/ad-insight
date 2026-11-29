@@ -1,0 +1,197 @@
+"""Weekly beauty ad collector.
+
+Collects popular Korean beauty ads from YouTube (Data API v3) and keyword
+search trends from Naver DataLab, then writes data/latest.json for the board.
+Uses only the Python standard library. Keys come from environment variables:
+YOUTUBE_API_KEY, NAVER_CLIENT_ID, NAVER_CLIENT_SECRET.
+"""
+import json
+import os
+import re
+import sys
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+KST = timezone(timedelta(hours=9))
+NOW = datetime.now(KST)
+TODAY = NOW.strftime("%Y-%m-%d")
+DATA = Path(__file__).parent / "data"
+HISTORY = DATA / "history"
+
+QUERIES = [
+    "스킨케어 광고", "화장품 광고", "세럼 광고", "선크림 광고",
+    "쿠션 광고", "립 광고", "올리브영 광고",
+]
+
+KEYWORDS = [
+    "PDRN", "엑소좀", "선세럼", "레티놀", "세라마이드",
+    "글로우 쿠션", "립글로스", "톤업크림", "콜라겐", "올리브영 세일",
+]
+
+# Style rules: a video gets every tag whose words appear in its title or description.
+STYLE_RULES = {
+    "스타 모델": ["×", " x ", " X ", "와 함께", "모델", "앰버서더", "@"],
+    "제약·더마": ["약국", "제약", "더마", "의약품", "피부과", "임상", "derma"],
+    "성분·기술": ["PDRN", "세라마이드", "레티놀", "펩타이드", "콜라겐", "엑소좀",
+               "나이아신", "시카", "히알루론", "비타민", "테크놀로지", "특허"],
+    "제형·무드": ["광채", "물광", "윤광", "꿀광", "엔젤링", "글로우", "제형", "텍스처", "발색", "촉촉", "물광", "윤기"],
+    "혜택·세일": ["세일", "할인", "특가", "증정", "1+1", "기획", "혜택"],
+}
+NOT_AD = ["광고❌", "광고 X", "광고X", "광고 x", "내돈내산", "광고아님", "노광고", "NO광고", "No 광고"]
+AD_MAX_SECONDS = 75
+
+
+def get_json(url, data=None, headers=None):
+    req = urllib.request.Request(url, data=data, headers=headers or {})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def seconds(iso):
+    m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", iso or "")
+    if not m:
+        return 0
+    h, mi, s = (int(x or 0) for x in m.groups())
+    return h * 3600 + mi * 60 + s
+
+
+def tags_for(text):
+    return [name for name, words in STYLE_RULES.items() if any(w in text for w in words)]
+
+
+# ---------------- YouTube ----------------
+def yt_search(key, query, after):
+    params = {
+        "part": "snippet", "type": "video", "q": query, "order": "viewCount",
+        "regionCode": "KR", "relevanceLanguage": "ko", "maxResults": 25,
+        "publishedAfter": after.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "key": key,
+    }
+    res = get_json("https://www.googleapis.com/youtube/v3/search?" + urllib.parse.urlencode(params))
+    return [it["id"]["videoId"] for it in res.get("items", []) if it.get("id", {}).get("videoId")]
+
+
+def yt_videos(key, ids):
+    out = {}
+    ids = list(dict.fromkeys(ids))
+    for i in range(0, len(ids), 50):
+        params = {"part": "snippet,statistics,contentDetails", "id": ",".join(ids[i:i + 50]), "key": key}
+        res = get_json("https://www.googleapis.com/youtube/v3/videos?" + urllib.parse.urlencode(params))
+        for v in res.get("items", []):
+            sn, st = v["snippet"], v.get("statistics", {})
+            text = sn.get("title", "") + "\n" + sn.get("description", "")
+            dur = seconds(v.get("contentDetails", {}).get("duration"))
+            is_ad = dur <= AD_MAX_SECONDS and not any(w in text for w in NOT_AD)
+            out[v["id"]] = {
+                "id": v["id"],
+                "title": sn.get("title", ""),
+                "channel": sn.get("channelTitle", ""),
+                "published": sn.get("publishedAt", "")[:10],
+                "seconds": dur,
+                "views": int(st.get("viewCount", 0)),
+                "likes": int(st["likeCount"]) if "likeCount" in st else None,
+                "type": "ad" if is_ad else "creator",
+                "tags": tags_for(text),
+            }
+    return out
+
+
+def load_previous():
+    if not HISTORY.exists():
+        return None
+    files = sorted(p for p in HISTORY.glob("*.json") if p.stem < TODAY)
+    if not files:
+        return None
+    return json.loads(files[-1].read_text(encoding="utf-8"))
+
+
+def collect_youtube(key, previous):
+    week_ago = NOW - timedelta(days=7)
+    quarter_ago = NOW - timedelta(days=90)
+    ids = []
+    for q in QUERIES:
+        ids += yt_search(key, q, week_ago)
+        ids += yt_search(key, q, quarter_ago)
+    # Keep tracking last week's videos so growth can be measured.
+    if previous:
+        ids += list(previous.get("videos", {}).keys())[:150]
+    videos = yt_videos(key, ids)
+
+    prev_videos = (previous or {}).get("videos", {})
+    for vid, v in videos.items():
+        p = prev_videos.get(vid)
+        v["views_gain"] = v["views"] - p["views"] if p else None
+        if p and v["likes"] is not None and p.get("likes") is not None:
+            v["likes_gain"] = v["likes"] - p["likes"]
+        else:
+            v["likes_gain"] = None
+        v["like_rate"] = round(v["likes"] / v["views"] * 100, 4) if v["likes"] is not None and v["views"] else None
+        v["new_this_week"] = v["published"] >= week_ago.strftime("%Y-%m-%d")
+    return videos
+
+
+# ---------------- Naver DataLab ----------------
+def collect_naver(cid, secret):
+    end = NOW.date()
+    start = end - timedelta(weeks=12)
+    series = {}
+    # DataLab takes up to 5 keyword groups per request; values are relative within a request.
+    for i in range(0, len(KEYWORDS), 5):
+        body = {
+            "startDate": start.isoformat(), "endDate": end.isoformat(), "timeUnit": "week",
+            "keywordGroups": [{"groupName": k, "keywords": [k]} for k in KEYWORDS[i:i + 5]],
+        }
+        res = get_json(
+            "https://openapi.naver.com/v1/datalab/search",
+            data=json.dumps(body).encode("utf-8"),
+            headers={"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": secret,
+                     "Content-Type": "application/json"},
+        )
+        for r in res.get("results", []):
+            series[r["title"]] = [{"week": d["period"], "value": d["ratio"]} for d in r["data"]]
+    trends = []
+    for k, pts in series.items():
+        # The current week is partial, so compare the last two full weeks.
+        full = pts[:-1] if len(pts) > 2 else pts
+        change = None
+        if len(full) >= 2 and full[-2]["value"]:
+            change = round((full[-1]["value"] - full[-2]["value"]) / full[-2]["value"] * 100, 1)
+        trends.append({"keyword": k, "points": full, "change": change})
+    trends.sort(key=lambda t: (t["change"] is None, -(t["change"] or 0)))
+    return trends
+
+
+def main():
+    yt_key = os.environ.get("YOUTUBE_API_KEY")
+    if not yt_key:
+        sys.exit("YOUTUBE_API_KEY is not set")
+    previous = load_previous()
+    videos = collect_youtube(yt_key, previous)
+
+    trends = []
+    if os.environ.get("NAVER_CLIENT_ID") and os.environ.get("NAVER_CLIENT_SECRET"):
+        try:
+            trends = collect_naver(os.environ["NAVER_CLIENT_ID"], os.environ["NAVER_CLIENT_SECRET"])
+        except Exception as e:  # keep the YouTube half even if Naver fails
+            print("Naver DataLab failed:", e)
+
+    HISTORY.mkdir(parents=True, exist_ok=True)
+    snapshot = {"date": TODAY, "videos": videos}
+    (HISTORY / f"{TODAY}.json").write_text(json.dumps(snapshot, ensure_ascii=False), encoding="utf-8")
+
+    latest = {
+        "updated": NOW.strftime("%Y-%m-%d %H:%M KST"),
+        "previous": previous["date"] if previous else None,
+        "videos": sorted(videos.values(), key=lambda v: -v["views"]),
+        "trends": trends,
+        "queries": QUERIES,
+    }
+    (DATA / "latest.json").write_text(json.dumps(latest, ensure_ascii=False, indent=1), encoding="utf-8")
+    ads = sum(1 for v in videos.values() if v["type"] == "ad")
+    print(f"Saved {len(videos)} videos ({ads} ads), {len(trends)} keywords")
+
+
+if __name__ == "__main__":
+    main()
