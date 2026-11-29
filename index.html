@@ -57,10 +57,6 @@ section{padding-block:14vh 6vh}
 .sh p{color:var(--muted);margin:0;max-width:56ch;line-height:1.6}
 
 /* HORIZONTAL RAIL */
-.rail-wrap{overflow:hidden}
-.rail{display:flex;gap:20px;width:max-content;padding-right:20vw}
-.rail .ad{width:clamp(260px,28vw,380px)}
-@media (max-width:760px){.rail-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}.rail{padding-right:20px}}
 
 /* CARD */
 .ad{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:border-color .25s,translate .25s}
@@ -137,13 +133,13 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 
 <section class="gut" id="sec-rising">
   <div class="sh"><span class="mono num">01 / Rising</span><span class="src">출처 · YouTube</span><h2>Rising this week<small>이번 주 급상승 광고</small></h2><p>지난주보다 조회수가 가장 많이 늘어난 광고예요.</p></div>
+  <div class="grid" id="rail-rising"></div>
 </section>
-<div class="rail-wrap gut" id="rail-rising-wrap"><div class="rail" id="rail-rising"></div></div>
 
 <section class="gut" id="sec-new">
   <div class="sh"><span class="mono num">02 / New</span><span class="src">출처 · YouTube</span><h2>Fresh drops<small>이번 주 새로 나온 광고</small></h2><p>최근 7일 안에 올라온 광고를 조회수 순으로 보여줘요.</p></div>
+  <div class="grid" id="rail-new"></div>
 </section>
-<div class="rail-wrap gut" id="rail-new-wrap"><div class="rail" id="rail-new"></div></div>
 
 <section class="gut">
   <div class="sh"><span class="mono num">03 / Styles</span><span class="src">출처 · YouTube</span><h2>What's working<small>요즘 광고 스타일 분포</small></h2><p>조회수 상위 30개 광고에 붙은 스타일 태그예요. 제목·설명란 키워드로 분류해요.</p></div>
@@ -221,11 +217,11 @@ function render(d) {
   const m = words.map(w => `<span>${esc(w)}</span>`).join("");
   document.getElementById("marquee").innerHTML = m + m;
 
-  const rising = ads.filter(v => v.views_gain > 0).sort((a, b) => b.views_gain - a.views_gain).slice(0, 10);
+  const rising = ads.filter(v => v.views_gain > 0).sort((a, b) => b.views_gain - a.views_gain).slice(0, 12);
   document.getElementById("rail-rising").innerHTML = rising.length
     ? rising.map((v, i) => card(v, i, v.views_gain)).join("")
     : empty("지난주 데이터가 쌓이면 다음 주 월요일부터 여기에 급상승 광고가 떠요.");
-  document.getElementById("rail-new").innerHTML = fresh.length ? fresh.slice(0, 10).map((v, i) => card(v, i)).join("") : empty("이번 주에 새로 올라온 광고가 아직 없어요.");
+  document.getElementById("rail-new").innerHTML = fresh.length ? fresh.slice(0, 12).map((v, i) => card(v, i)).join("") : empty("이번 주에 새로 올라온 광고가 아직 없어요.");
 
   const counts = {};
   ads.slice(0, 30).forEach(v => v.tags.forEach(t => { counts[t] = counts[t] || {n: 0, views: 0}; counts[t].n++; counts[t].views += v.views; }));
@@ -294,17 +290,6 @@ function animate() {
   // Section titles slide up
   gsap.utils.toArray(".sh").forEach(sh => gsap.from(sh.children, {y: 60, opacity: 0, duration: 1, ease: "expo.out", stagger: .08, scrollTrigger: {trigger: sh, start: "top 85%"}}));
 
-  // Horizontal rails pinned on desktop
-  const mm = gsap.matchMedia();
-  mm.add("(min-width: 761px)", () => {
-    ["rising", "new"].forEach(id => {
-      const wrap = document.getElementById(`rail-${id}-wrap`), rail = document.getElementById(`rail-${id}`);
-      const dist = () => Math.max(rail.scrollWidth - wrap.clientWidth, 0);
-      if (dist() < 40) return;
-      gsap.to(rail, {x: () => -dist(), ease: "none", scrollTrigger: {trigger: wrap, start: "center center", end: () => "+=" + dist(), pin: true, scrub: 1, invalidateOnRefresh: true}});
-    });
-  });
-  gsap.utils.toArray(".rail").forEach(r => gsap.from(r.children, {x: 120, opacity: 0, duration: 1, stagger: .07, ease: "power3.out", scrollTrigger: {trigger: r, start: "top 85%"}}));
 
   // Bars grow, grid cards stagger in, sparklines draw
   gsap.utils.toArray(".bars").forEach(g => g.querySelectorAll(".bar-fill").forEach((b, i) => gsap.to(b, {width: b.dataset.w + "%", duration: 1.4, ease: "expo.out", delay: i * .06, scrollTrigger: {trigger: g, start: "top 80%"}})));
