@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 17:54 KST",
+ "updated": "2026-11-29 17:58 KST",
  "previous": null,
  "videos": [
   {
@@ -9,8 +9,8 @@
    "channel_id": "UCFkAwpvztBaAEzwyDimpDiA",
    "published": "2026-10-31",
    "seconds": 55,
-   "views": 3593575,
-   "likes": 5416,
+   "views": 3594581,
+   "likes": 5417,
    "type": "ad",
    "tags": [
     "성분·기술",
@@ -28,6 +28,30 @@
    "views_gain": null,
    "likes_gain": null,
    "like_rate": 0.1507,
+   "new_this_week": false
+  },
+  {
+   "id": "EONi6kj8wtA",
+   "title": "White Cushion, Air!",
+   "channel": "바닐라코 BANILA CO",
+   "channel_id": "UCOHx-fs3kdDLSP6_TMtP0xA",
+   "published": "2026-09-23",
+   "seconds": 21,
+   "views": 3259832,
+   "likes": 1291,
+   "type": "ad",
+   "tags": [
+    "스타 모델"
+   ],
+   "product": [
+    "베이스"
+   ],
+   "words": [
+    "모공"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 0.0396,
    "new_this_week": false
   },
   {
@@ -59,7 +83,7 @@
    "channel_id": "UCEZVKV0mCLuR83k7A9NyINg",
    "published": "2026-09-10",
    "seconds": 64,
-   "views": 2509540,
+   "views": 2509643,
    "likes": 1417,
    "type": "ad",
    "tags": [
@@ -106,7 +130,7 @@
    "channel_id": "UCornbojb16_UVf74QxgMVTg",
    "published": "2026-10-01",
    "seconds": 30,
-   "views": 1985891,
+   "views": 1985689,
    "likes": 8092,
    "type": "ad",
    "tags": [
@@ -153,7 +177,7 @@
    "channel_id": "UC8vfZm3pm-8nyua8CGkzMzg",
    "published": "2026-09-08",
    "seconds": 1097,
-   "views": 1478413,
+   "views": 1478420,
    "likes": 6255,
    "type": "creator",
    "tags": [
@@ -180,13 +204,33 @@
    "new_this_week": false
   },
   {
+   "id": "xmjChsK5a4U",
+   "title": "풀메보다 쿠션 하나 바른 게 더 예쁜 진짜!이유 영상 속 제품은 영상시작 3초 후 왼쪽 아래 제품보기나 제품 이미지를 누르시면 바로 구매사이트로 이동됩니다",
+   "channel": "Easy Bites",
+   "channel_id": "UCm6pfuQaqTKokC6Mmx8sf8A",
+   "published": "2026-09-12",
+   "seconds": 31,
+   "views": 1471766,
+   "likes": 4033,
+   "type": "ad",
+   "tags": [],
+   "product": [
+    "베이스"
+   ],
+   "words": [],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 0.274,
+   "new_this_week": false
+  },
+  {
    "id": "4oYOWq4GU-4",
    "title": "[올리브영X산리오] CITY LOG🎧_15s",
    "channel": "올리브영 AD",
    "channel_id": "UCjMQS8jRLdVfSU9oJhVr1EA",
    "published": "2026-09-04",
    "seconds": 15,
-   "views": 1426572,
+   "views": 1426571,
    "likes": 69,
    "type": "ad",
    "tags": [
@@ -208,7 +252,7 @@
    "channel_id": "UCSTWvkyl1Dr46jYR2IkxBRw",
    "published": "2026-10-18",
    "seconds": 35,
-   "views": 737541,
+   "views": 735843,
    "likes": 124,
    "type": "ad",
    "tags": [
@@ -220,7 +264,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.0168,
+   "like_rate": 0.0169,
    "new_this_week": false
   },
   {
@@ -251,7 +295,7 @@
    "channel_id": "UCPkgjWwYOiMKqNJpwdA8lPA",
    "published": "2026-09-01",
    "seconds": 1114,
-   "views": 635929,
+   "views": 635943,
    "likes": 2636,
    "type": "creator",
    "tags": [
@@ -276,7 +320,7 @@
    "channel_id": "UCeuDXPTV54EIM1G8ZOzZBrQ",
    "published": "2026-09-14",
    "seconds": 874,
-   "views": 611814,
+   "views": 611818,
    "likes": 3428,
    "type": "creator",
    "tags": [
@@ -344,7 +388,7 @@
    "channel_id": "UCnLeqvS4Rdbl8Mv-AjEWH_w",
    "published": "2026-11-05",
    "seconds": 788,
-   "views": 530742,
+   "views": 530751,
    "likes": 2309,
    "type": "creator",
    "tags": [
@@ -356,7 +400,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.4351,
+   "like_rate": 0.435,
    "new_this_week": false
   },
   {
@@ -391,7 +435,7 @@
    "channel_id": "UCrYNYrJ9hysbd2DiqqYqU9g",
    "published": "2026-09-02",
    "seconds": 44,
-   "views": 486826,
+   "views": 487034,
    "likes": 1579,
    "type": "ad",
    "tags": [
@@ -405,7 +449,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.3243,
+   "like_rate": 0.3242,
    "new_this_week": false
   },
   {
@@ -415,8 +459,8 @@
    "channel_id": "UCGbRYhxhgxau3h92-SiEuxA",
    "published": "2026-09-27",
    "seconds": 92,
-   "views": 450861,
-   "likes": 5075,
+   "views": 450911,
+   "likes": 5076,
    "type": "creator",
    "tags": [
     "혜택·세일"
@@ -430,7 +474,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.1256,
+   "like_rate": 1.1257,
    "new_this_week": false
   },
   {
@@ -440,7 +484,7 @@
    "channel_id": "UCpSa5CzQedAxXFGfmeeFdIw",
    "published": "2026-10-05",
    "seconds": 134,
-   "views": 443841,
+   "views": 443840,
    "likes": 8823,
    "type": "creator",
    "tags": [
@@ -486,7 +530,7 @@
    "channel_id": "UC7tJ_OL3Qtw1GVjeHHN4mjA",
    "published": "2026-09-07",
    "seconds": 54,
-   "views": 387819,
+   "views": 387818,
    "likes": 6008,
    "type": "ad",
    "tags": [
@@ -514,7 +558,7 @@
    "channel_id": "UCR8th9vv4cSnfoY-Gx5hnbA",
    "published": "2026-10-05",
    "seconds": 797,
-   "views": 386380,
+   "views": 386386,
    "likes": 3095,
    "type": "creator",
    "tags": [
@@ -542,7 +586,7 @@
    "channel_id": "UCJP3RQ7l7AF72W4fpFVCSXA",
    "published": "2026-11-05",
    "seconds": 22,
-   "views": 372659,
+   "views": 372491,
    "likes": 614,
    "type": "ad",
    "tags": [
@@ -588,7 +632,7 @@
    "channel_id": "UCKAwUq0rYJ7JVkwK-XWADnQ",
    "published": "2026-10-15",
    "seconds": 629,
-   "views": 367133,
+   "views": 367140,
    "likes": 2162,
    "type": "creator",
    "tags": [
@@ -612,7 +656,7 @@
    "published": "2026-11-27",
    "seconds": 1262,
    "views": 350774,
-   "likes": 2847,
+   "likes": 2849,
    "type": "creator",
    "tags": [
     "성분·기술",
@@ -629,7 +673,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.8116,
+   "like_rate": 0.8122,
    "new_this_week": true
   },
   {
@@ -639,7 +683,7 @@
    "channel_id": "UCYdYEVp2t0zD5xJu0hKWAgw",
    "published": "2026-10-02",
    "seconds": 653,
-   "views": 346788,
+   "views": 346793,
    "likes": 3816,
    "type": "creator",
    "tags": [
@@ -687,8 +731,8 @@
    "channel_id": "UCZWZQb5mUhRI9TptVwMLxng",
    "published": "2026-09-22",
    "seconds": 27,
-   "views": 342802,
-   "likes": 4939,
+   "views": 342953,
+   "likes": 4941,
    "type": "ad",
    "tags": [
     "성분·기술",
@@ -702,7 +746,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.4408,
+   "like_rate": 1.4407,
    "new_this_week": false
   },
   {
@@ -712,7 +756,7 @@
    "channel_id": "UCURnLWTrLZVv_KiVaeZakog",
    "published": "2026-09-02",
    "seconds": 48,
-   "views": 317965,
+   "views": 317968,
    "likes": 9014,
    "type": "creator",
    "tags": [
@@ -732,7 +776,7 @@
    "channel_id": "UCYUUPZ6nD_OHpVfViJwRFDA",
    "published": "2026-09-18",
    "seconds": 35,
-   "views": 296476,
+   "views": 296441,
    "likes": 4944,
    "type": "ad",
    "tags": [],
@@ -743,7 +787,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.6676,
+   "like_rate": 1.6678,
    "new_this_week": false
   },
   {
@@ -800,7 +844,7 @@
    "channel_id": "UC0-yyrDjTJ1YFzmV12vEp0Q",
    "published": "2026-09-29",
    "seconds": 62,
-   "views": 277365,
+   "views": 277366,
    "likes": 2565,
    "type": "ad",
    "tags": [],
@@ -820,7 +864,7 @@
    "channel_id": "UCtCjKDmBCT7Docc9ajaxl-g",
    "published": "2026-09-22",
    "seconds": 36,
-   "views": 272897,
+   "views": 272879,
    "likes": 2858,
    "type": "creator",
    "tags": [
@@ -836,7 +880,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.0473,
+   "like_rate": 1.0474,
    "new_this_week": false
   },
   {
@@ -846,7 +890,7 @@
    "channel_id": "UCn_b_mrrhtMGhiLZLCzF7rQ",
    "published": "2026-10-14",
    "seconds": 136,
-   "views": 265430,
+   "views": 265451,
    "likes": 4385,
    "type": "creator",
    "tags": [],
@@ -858,27 +902,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.652,
-   "new_this_week": false
-  },
-  {
-   "id": "vGvlj0GPo6w",
-   "title": "광고없는 찐 추천템",
-   "channel": "하나둘세민 SEMIN",
-   "channel_id": "UCr3rS9bIcUVSwnoCjV7yLPQ",
-   "published": "2026-09-01",
-   "seconds": 174,
-   "views": 261250,
-   "likes": 7753,
-   "type": "creator",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.9677,
+   "like_rate": 1.6519,
    "new_this_week": false
   },
   {
@@ -888,8 +912,8 @@
    "channel_id": "UClrOEuBPOU5Gg60dJ_49M-g",
    "published": "2026-11-28",
    "seconds": 60,
-   "views": 261076,
-   "likes": 3971,
+   "views": 261967,
+   "likes": 3976,
    "type": "ad",
    "tags": [
     "성분·기술",
@@ -903,8 +927,28 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.521,
+   "like_rate": 1.5177,
    "new_this_week": true
+  },
+  {
+   "id": "vGvlj0GPo6w",
+   "title": "광고없는 찐 추천템",
+   "channel": "하나둘세민 SEMIN",
+   "channel_id": "UCr3rS9bIcUVSwnoCjV7yLPQ",
+   "published": "2026-09-01",
+   "seconds": 174,
+   "views": 261245,
+   "likes": 7753,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [],
+   "words": [],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 2.9677,
+   "new_this_week": false
   },
   {
    "id": "ocn2DcsZTc4",
@@ -913,7 +957,7 @@
    "channel_id": "UCR8th9vv4cSnfoY-Gx5hnbA",
    "published": "2026-10-17",
    "seconds": 103,
-   "views": 255985,
+   "views": 256058,
    "likes": 4133,
    "type": "creator",
    "tags": [],
@@ -923,7 +967,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.6145,
+   "like_rate": 1.6141,
    "new_this_week": false
   },
   {
@@ -933,8 +977,8 @@
    "channel_id": "UCH4HTeEMlL_QuuLYeMEi8vA",
    "published": "2026-11-07",
    "seconds": 54,
-   "views": 255180,
-   "likes": 1201,
+   "views": 255230,
+   "likes": 1202,
    "type": "ad",
    "tags": [],
    "product": [
@@ -943,7 +987,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.4706,
+   "like_rate": 0.4709,
    "new_this_week": false
   },
   {
@@ -953,7 +997,7 @@
    "channel_id": "UCVuxljGhpSkXztzk8X6vlMQ",
    "published": "2026-10-15",
    "seconds": 66,
-   "views": 250812,
+   "views": 250810,
    "likes": 3038,
    "type": "creator",
    "tags": [],
@@ -996,8 +1040,8 @@
    "channel_id": "UC_1ETgrcrLjHOP0YJmkWLVQ",
    "published": "2026-10-30",
    "seconds": 1338,
-   "views": 246748,
-   "likes": 2220,
+   "views": 246751,
+   "likes": 2221,
    "type": "creator",
    "tags": [
     "성분·기술"
@@ -1015,28 +1059,29 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.8997,
+   "like_rate": 0.9001,
    "new_this_week": false
   },
   {
-   "id": "Nq2Pzv8_zLU",
-   "title": "광고 아님🚫150만 원어치 백화점 뷰티 리뷰 오마카세💄눈치 안 보고 솔직 리뷰⎮내돈내산⎮명품뷰티",
-   "channel": "유리하다",
-   "channel_id": "UCgDgtCXMcNZ51QZ16K3M5cQ",
-   "published": "2026-09-07",
-   "seconds": 1254,
-   "views": 246221,
-   "likes": 1450,
-   "type": "creator",
-   "tags": [],
+   "id": "3ai4E0zOyQA",
+   "title": "시네 X 클리오 쿠션깡 ❗️13호 후기❗️",
+   "channel": "코덕요정🧚‍♀️",
+   "channel_id": "UCmf_Xgbqr0WnQsUOJXWXLLA",
+   "published": "2026-09-23",
+   "seconds": 25,
+   "views": 244345,
+   "likes": 2860,
+   "type": "ad",
+   "tags": [
+    "스타 모델"
+   ],
    "product": [
-    "베이스",
-    "립·색조"
+    "베이스"
    ],
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.5889,
+   "like_rate": 1.1705,
    "new_this_week": false
   },
   {
@@ -1075,8 +1120,8 @@
    "channel_id": "UCYxuoueMuR3f80RU_ua4TXA",
    "published": "2026-10-03",
    "seconds": 24,
-   "views": 204544,
-   "likes": 2707,
+   "views": 204638,
+   "likes": 2709,
    "type": "ad",
    "tags": [],
    "product": [],
@@ -1085,7 +1130,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.3234,
+   "like_rate": 1.3238,
    "new_this_week": false
   },
   {
@@ -1095,7 +1140,7 @@
    "channel_id": "UCeLPm9yH_a_QH8n6445G-Ow",
    "published": "2026-10-26",
    "seconds": 36,
-   "views": 203323,
+   "views": 203342,
    "likes": 1353,
    "type": "ad",
    "tags": [],
@@ -1113,7 +1158,7 @@
    "channel_id": "UCmzs-rXnRKVPY69kcKMeMDw",
    "published": "2026-11-10",
    "seconds": 28,
-   "views": 199704,
+   "views": 199724,
    "likes": 5033,
    "type": "ad",
    "tags": [],
@@ -1123,7 +1168,31 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.5202,
+   "like_rate": 2.52,
+   "new_this_week": false
+  },
+  {
+   "id": "aDuBFTcHHMA",
+   "title": "THE 𝙉𝙀𝙒  TINTED SKIN GLOW CUSHION, ON-AIR ─ GLOW TALKS",
+   "channel": "티르티르",
+   "channel_id": "UCq9rEfDstNknA22wc8PrykQ",
+   "published": "2026-09-14",
+   "seconds": 77,
+   "views": 198468,
+   "likes": 11820,
+   "type": "creator",
+   "tags": [
+    "제형·무드"
+   ],
+   "product": [
+    "베이스"
+   ],
+   "words": [
+    "글로우"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 5.9556,
    "new_this_week": false
   },
   {
@@ -1133,7 +1202,7 @@
    "channel_id": "UCK3L6x0ZGU-2cfTDMLnmUyw",
    "published": "2026-10-06",
    "seconds": 33,
-   "views": 191944,
+   "views": 191953,
    "likes": 3602,
    "type": "creator",
    "tags": [],
@@ -1145,7 +1214,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.8766,
+   "like_rate": 1.8765,
    "new_this_week": false
   },
   {
@@ -1179,7 +1248,7 @@
    "channel_id": "UCOrOHFBWXwInC1-nycKzX-g",
    "published": "2026-10-26",
    "seconds": 1552,
-   "views": 184997,
+   "views": 185004,
    "likes": 1992,
    "type": "creator",
    "tags": [
@@ -1203,7 +1272,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.0768,
+   "like_rate": 1.0767,
    "new_this_week": false
   },
   {
@@ -1213,7 +1282,7 @@
    "channel_id": "UCwhsx-qcJhrk-uP9WU2iEzg",
    "published": "2026-10-03",
    "seconds": 45,
-   "views": 172952,
+   "views": 172965,
    "likes": 3464,
    "type": "creator",
    "tags": [],
@@ -1221,7 +1290,36 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.0029,
+   "like_rate": 2.0027,
+   "new_this_week": false
+  },
+  {
+   "id": "2RT7i11qX3s",
+   "title": "청순 VS 어른여자",
+   "channel": "김밍 KIMMING",
+   "channel_id": "UCTjwlF8Y8hxR85JPUoZv-6A",
+   "published": "2026-09-28",
+   "seconds": 37,
+   "views": 171118,
+   "likes": 2375,
+   "type": "ad",
+   "tags": [
+    "성분·기술",
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "베이스",
+    "립·색조"
+   ],
+   "words": [
+    "PDRN",
+    "글로우",
+    "올리브영"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 1.3879,
    "new_this_week": false
   },
   {
@@ -1231,8 +1329,8 @@
    "channel_id": "UCRiIf6rt91BVfZVtURRXlOw",
    "published": "2026-11-28",
    "seconds": 2121,
-   "views": 170252,
-   "likes": 2034,
+   "views": 170522,
+   "likes": 2037,
    "type": "creator",
    "tags": [
     "성분·기술",
@@ -1253,37 +1351,8 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.1947,
+   "like_rate": 1.1946,
    "new_this_week": true
-  },
-  {
-   "id": "Phcx81A6yDk",
-   "title": "광고❌여드름으로 개고생해서 알게됨😭화농성,좁쌀여드름 진짜 없애고 싶다면 보세요‼️피부과 찐효과본 시술, 관리, 스킨케어 추천 등 ㅣ 인보라INBORA",
-   "channel": "INBORA인보라",
-   "channel_id": "UCUrCIBJ3ScRAOLgPElscZqA",
-   "published": "2026-09-16",
-   "seconds": 921,
-   "views": 163506,
-   "likes": 1424,
-   "type": "creator",
-   "tags": [
-    "제약·더마",
-    "성분·기술"
-   ],
-   "product": [
-    "선케어",
-    "스킨케어"
-   ],
-   "words": [
-    "시카",
-    "어성초",
-    "진정",
-    "수분"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.8709,
-   "new_this_week": false
   },
   {
    "id": "4_YNWq5Kr7w",
@@ -1292,7 +1361,7 @@
    "channel_id": "UC2FGz8diNzNAg_j8n_9eGgw",
    "published": "2026-08-31",
    "seconds": 73,
-   "views": 151271,
+   "views": 151307,
    "likes": 2018,
    "type": "ad",
    "tags": [
@@ -1304,7 +1373,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.334,
+   "like_rate": 1.3337,
    "new_this_week": false
   },
   {
@@ -1342,8 +1411,8 @@
    "channel_id": "UCTvDA4HjUraby5HIHxRJD4A",
    "published": "2026-11-27",
    "seconds": 48,
-   "views": 145431,
-   "likes": 6258,
+   "views": 145446,
+   "likes": 6260,
    "type": "ad",
    "tags": [
     "스타 모델",
@@ -1355,7 +1424,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 4.3031,
+   "like_rate": 4.304,
    "new_this_week": true
   },
   {
@@ -1385,7 +1454,7 @@
    "channel_id": "UCK3L6x0ZGU-2cfTDMLnmUyw",
    "published": "2026-09-05",
    "seconds": 36,
-   "views": 143344,
+   "views": 143346,
    "likes": 1830,
    "type": "creator",
    "tags": [],
@@ -1407,7 +1476,7 @@
    "channel_id": "UCYdYEVp2t0zD5xJu0hKWAgw",
    "published": "2026-10-25",
    "seconds": 1860,
-   "views": 143159,
+   "views": 143164,
    "likes": 1061,
    "type": "creator",
    "tags": [
@@ -1433,8 +1502,8 @@
    "channel_id": "UCn_b_mrrhtMGhiLZLCzF7rQ",
    "published": "2026-08-31",
    "seconds": 50,
-   "views": 138847,
-   "likes": 1898,
+   "views": 138859,
+   "likes": 1899,
    "type": "creator",
    "tags": [
     "제형·무드",
@@ -1450,7 +1519,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.367,
+   "like_rate": 1.3676,
    "new_this_week": false
   },
   {
@@ -1460,7 +1529,7 @@
    "channel_id": "UCT0hOMxD29g2B6BrK6QTIag",
    "published": "2026-11-20",
    "seconds": 42,
-   "views": 138436,
+   "views": 138438,
    "likes": 1999,
    "type": "ad",
    "tags": [
@@ -1487,8 +1556,8 @@
    "channel_id": "UCwhsx-qcJhrk-uP9WU2iEzg",
    "published": "2026-10-23",
    "seconds": 48,
-   "views": 137604,
-   "likes": 1574,
+   "views": 137607,
+   "likes": 1575,
    "type": "creator",
    "tags": [
     "성분·기술"
@@ -1501,7 +1570,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.1439,
+   "like_rate": 1.1446,
    "new_this_week": false
   },
   {
@@ -1511,7 +1580,7 @@
    "channel_id": "UCE6LxhwnpYUGEeqnngRCAuQ",
    "published": "2026-09-01",
    "seconds": 154,
-   "views": 137326,
+   "views": 137330,
    "likes": 1464,
    "type": "creator",
    "tags": [
@@ -1523,7 +1592,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.0661,
+   "like_rate": 1.066,
    "new_this_week": false
   },
   {
@@ -1533,7 +1602,7 @@
    "channel_id": "UCHa6h8DGLYkAljbskQbIXHw",
    "published": "2026-09-03",
    "seconds": 149,
-   "views": 137306,
+   "views": 137303,
    "likes": 2033,
    "type": "creator",
    "tags": [
@@ -1545,7 +1614,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.4806,
+   "like_rate": 1.4807,
    "new_this_week": false
   },
   {
@@ -1555,7 +1624,7 @@
    "channel_id": "UCGbRYhxhgxau3h92-SiEuxA",
    "published": "2026-10-03",
    "seconds": 93,
-   "views": 136891,
+   "views": 136899,
    "likes": 2159,
    "type": "creator",
    "tags": [],
@@ -1565,7 +1634,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.5772,
+   "like_rate": 1.5771,
    "new_this_week": false
   },
   {
@@ -1596,7 +1665,7 @@
    "published": "2026-11-28",
    "seconds": 32,
    "views": 129582,
-   "likes": 2836,
+   "likes": 2840,
    "type": "ad",
    "tags": [
     "혜택·세일"
@@ -1605,7 +1674,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.1886,
+   "like_rate": 2.1917,
    "new_this_week": true
   },
   {
@@ -1615,7 +1684,7 @@
    "channel_id": "UCa6EsGl8QGAtNLe773lNbHA",
    "published": "2026-09-04",
    "seconds": 1542,
-   "views": 128782,
+   "views": 128737,
    "likes": null,
    "type": "creator",
    "tags": [
@@ -1639,8 +1708,8 @@
    "channel_id": "UCKAwUq0rYJ7JVkwK-XWADnQ",
    "published": "2026-11-26",
    "seconds": 820,
-   "views": 127635,
-   "likes": 760,
+   "views": 127716,
+   "likes": 759,
    "type": "creator",
    "tags": [
     "제약·더마"
@@ -1655,7 +1724,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.5954,
+   "like_rate": 0.5943,
    "new_this_week": true
   },
   {
@@ -1665,7 +1734,7 @@
    "channel_id": "UC0NBLY62DmxBAat-C6au-IA",
    "published": "2026-11-26",
    "seconds": 1300,
-   "views": 125529,
+   "views": 125691,
    "likes": 675,
    "type": "creator",
    "tags": [
@@ -1680,8 +1749,33 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.5377,
+   "like_rate": 0.537,
    "new_this_week": true
+  },
+  {
+   "id": "A4KQSaorLuA",
+   "title": "2억만개? 무조건이야 여배우 광채 피부템#수영쿠션#민킴쿠션#쿠션추천#연예인추천템#쇼핑쇼츠",
+   "channel": "인셀럽",
+   "channel_id": "UCvKoukz94v7HHEhVJ6tTOjA",
+   "published": "2026-11-02",
+   "seconds": 23,
+   "views": 124263,
+   "likes": 221,
+   "type": "ad",
+   "tags": [
+    "제형·무드"
+   ],
+   "product": [
+    "베이스",
+    "스킨케어"
+   ],
+   "words": [
+    "수분"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 0.1778,
+   "new_this_week": false
   },
   {
    "id": "gRrukf2_SmY",
@@ -1711,14 +1805,34 @@
    "new_this_week": false
   },
   {
+   "id": "B6yKlwpFIKU",
+   "title": "디올 블루 쿠션🩵",
+   "channel": "☁️나연☁️",
+   "channel_id": "UCYck4enEhUcc2Rj0efiIzjw",
+   "published": "2026-10-23",
+   "seconds": 39,
+   "views": 114783,
+   "likes": 3150,
+   "type": "ad",
+   "tags": [],
+   "product": [
+    "베이스"
+   ],
+   "words": [],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 2.7443,
+   "new_this_week": false
+  },
+  {
    "id": "d9Uosfr9Jos",
    "title": "광고❌올영 블프 지성/여드름 피부 추천템🫒",
    "channel": "조말랭Jomalraeng",
    "channel_id": "UCYdYEVp2t0zD5xJu0hKWAgw",
    "published": "2026-11-02",
    "seconds": 50,
-   "views": 112762,
-   "likes": 2606,
+   "views": 112775,
+   "likes": 2605,
    "type": "creator",
    "tags": [
     "혜택·세일"
@@ -1729,7 +1843,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.3111,
+   "like_rate": 2.3099,
    "new_this_week": false
   },
   {
@@ -1739,7 +1853,7 @@
    "channel_id": "UCEo8-CYHrpLwuiiCkJIyLBg",
    "published": "2026-11-11",
    "seconds": 6,
-   "views": 112492,
+   "views": 112404,
    "likes": 1051,
    "type": "ad",
    "tags": [],
@@ -1749,34 +1863,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.9343,
-   "new_this_week": false
-  },
-  {
-   "id": "rdju1wIIXsk",
-   "title": "#광고 여쿨 찐코덕 파우치 털기 🍓(올영 찐찐템만 !)",
-   "channel": "현징이",
-   "channel_id": "UCT0hOMxD29g2B6BrK6QTIag",
-   "published": "2026-11-05",
-   "seconds": 37,
-   "views": 109409,
-   "likes": 2324,
-   "type": "ad",
-   "tags": [
-    "제형·무드",
-    "혜택·세일"
-   ],
-   "product": [
-    "베이스",
-    "립·색조"
-   ],
-   "words": [
-    "글로우",
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.1241,
+   "like_rate": 0.935,
    "new_this_week": false
   },
   {
@@ -1786,7 +1873,7 @@
    "channel_id": "UCff7sQ_kjCEPZvr8h8US8ww",
    "published": "2026-08-31",
    "seconds": 43,
-   "views": 108720,
+   "views": 108716,
    "likes": 565,
    "type": "ad",
    "tags": [
@@ -1838,7 +1925,7 @@
    "published": "2026-11-28",
    "seconds": 26,
    "views": 94697,
-   "likes": 2162,
+   "likes": 2164,
    "type": "creator",
    "tags": [
     "혜택·세일"
@@ -1847,7 +1934,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.2831,
+   "like_rate": 2.2852,
    "new_this_week": true
   },
   {
@@ -1857,7 +1944,7 @@
    "channel_id": "UCB31aGWC8ToRsIwfwxREgdg",
    "published": "2026-10-23",
    "seconds": 42,
-   "views": 88091,
+   "views": 88096,
    "likes": 405,
    "type": "creator",
    "tags": [
@@ -1871,7 +1958,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.4598,
+   "like_rate": 0.4597,
    "new_this_week": false
   },
   {
@@ -1904,7 +1991,7 @@
    "published": "2026-11-28",
    "seconds": 37,
    "views": 81872,
-   "likes": 1140,
+   "likes": 1142,
    "type": "creator",
    "tags": [
     "혜택·세일"
@@ -1913,7 +2000,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.3924,
+   "like_rate": 1.3949,
    "new_this_week": true
   },
   {
@@ -1923,7 +2010,7 @@
    "channel_id": "UCmf_Xgbqr0WnQsUOJXWXLLA",
    "published": "2026-11-25",
    "seconds": 26,
-   "views": 78938,
+   "views": 78953,
    "likes": 1047,
    "type": "ad",
    "tags": [
@@ -1933,7 +2020,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.3264,
+   "like_rate": 1.3261,
    "new_this_week": true
   },
   {
@@ -1943,7 +2030,7 @@
    "channel_id": "UCURnLWTrLZVv_KiVaeZakog",
    "published": "2026-11-27",
    "seconds": 58,
-   "views": 76292,
+   "views": 76348,
    "likes": 3233,
    "type": "creator",
    "tags": [],
@@ -1951,7 +2038,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 4.2377,
+   "like_rate": 4.2346,
    "new_this_week": true
   },
   {
@@ -1961,7 +2048,7 @@
    "channel_id": "UCR8th9vv4cSnfoY-Gx5hnbA",
    "published": "2026-11-26",
    "seconds": 1334,
-   "views": 74690,
+   "views": 74738,
    "likes": 700,
    "type": "creator",
    "tags": [
@@ -1978,7 +2065,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.9372,
+   "like_rate": 0.9366,
    "new_this_week": true
   },
   {
@@ -1988,7 +2075,7 @@
    "channel_id": "UC-XLPtYxEpl7ZFJou0nJHwQ",
    "published": "2026-11-03",
    "seconds": 25,
-   "views": 74633,
+   "views": 74657,
    "likes": 527,
    "type": "ad",
    "tags": [
@@ -2004,7 +2091,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.7061,
+   "like_rate": 0.7059,
    "new_this_week": false
   },
   {
@@ -2032,7 +2119,7 @@
    "channel_id": "UCHCL-VtQlNJTmPA7oy6HQXg",
    "published": "2026-11-27",
    "seconds": 46,
-   "views": 69604,
+   "views": 69619,
    "likes": 1118,
    "type": "ad",
    "tags": [
@@ -2048,7 +2135,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.6062,
+   "like_rate": 1.6059,
    "new_this_week": true
   },
   {
@@ -2058,7 +2145,7 @@
    "channel_id": "UCE9OR-C2vA7Iny7bDQrWrug",
    "published": "2026-09-23",
    "seconds": 1116,
-   "views": 66876,
+   "views": 66915,
    "likes": 912,
    "type": "creator",
    "tags": [
@@ -2076,7 +2163,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.3637,
+   "like_rate": 1.3629,
    "new_this_week": false
   },
   {
@@ -2086,7 +2173,7 @@
    "channel_id": "UCzpQOktfPxvYeq8OfRtAMYA",
    "published": "2026-11-22",
    "seconds": 83,
-   "views": 65639,
+   "views": 65645,
    "likes": 1551,
    "type": "creator",
    "tags": [
@@ -2100,50 +2187,8 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.3629,
+   "like_rate": 2.3627,
    "new_this_week": true
-  },
-  {
-   "id": "kW8-iFTy-ac",
-   "title": "광고❌ 9월 올영세일 대체 불가 미친 찐템!! 올리브영 추천템!! #올영추천템 #메이크업",
-   "channel": "루비룬RUBYRUNE",
-   "channel_id": "UCVdgp16BZ4BrXfFW3uC_Yaw",
-   "published": "2026-09-02",
-   "seconds": 43,
-   "views": 61303,
-   "likes": 728,
-   "type": "creator",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [],
-   "words": [
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.1875,
-   "new_this_week": false
-  },
-  {
-   "id": "WQUVBNl44E0",
-   "title": "광고❌정말 안 뜨는 올영 겨울 쿠션 Top3(팩폭리뷰🔥)",
-   "channel": "채울렛",
-   "channel_id": "UCDhEQ2-xLDnWaog9w0CXiLQ",
-   "published": "2026-11-12",
-   "seconds": 50,
-   "views": 55907,
-   "likes": 1298,
-   "type": "creator",
-   "tags": [],
-   "product": [
-    "베이스"
-   ],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.3217,
-   "new_this_week": false
   },
   {
    "id": "klJ0v7RQsJA",
@@ -2152,7 +2197,7 @@
    "channel_id": "UCYxuoueMuR3f80RU_ua4TXA",
    "published": "2026-11-22",
    "seconds": 30,
-   "views": 48828,
+   "views": 48843,
    "likes": 738,
    "type": "creator",
    "tags": [],
@@ -2165,7 +2210,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.5114,
+   "like_rate": 1.511,
    "new_this_week": true
   },
   {
@@ -2175,7 +2220,7 @@
    "channel_id": "UCsMKo0kS-Q-duhbE8nyaKbQ",
    "published": "2026-11-26",
    "seconds": 807,
-   "views": 48286,
+   "views": 48321,
    "likes": 314,
    "type": "creator",
    "tags": [
@@ -2192,7 +2237,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.6503,
+   "like_rate": 0.6498,
    "new_this_week": true
   },
   {
@@ -2202,8 +2247,8 @@
    "channel_id": "UC5UwSbZuTkyaf_Givu_2bxQ",
    "published": "2026-11-27",
    "seconds": 1092,
-   "views": 46086,
-   "likes": 413,
+   "views": 46137,
+   "likes": 414,
    "type": "creator",
    "tags": [
     "스타 모델",
@@ -2215,7 +2260,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.8962,
+   "like_rate": 0.8973,
    "new_this_week": true
   },
   {
@@ -2246,7 +2291,7 @@
    "channel_id": "UCv9IDxYYPZOHxK1w5gxsGUQ",
    "published": "2026-09-09",
    "seconds": 331,
-   "views": 44099,
+   "views": 44098,
    "likes": 217,
    "type": "creator",
    "tags": [
@@ -2296,34 +2341,13 @@
    "new_this_week": false
   },
   {
-   "id": "FPYjtAVQuAQ",
-   "title": "#어뮤즈 #누세럼쿠션 잘 쓰는 법‼️",
-   "channel": "Minsco 민스코",
-   "channel_id": "UCTQGAYPtbnCEfW9IGx65kiw",
-   "published": "2026-11-04",
-   "seconds": 75,
-   "views": 43591,
-   "likes": 446,
-   "type": "ad",
-   "tags": [],
-   "product": [
-    "베이스",
-    "스킨케어"
-   ],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.0231,
-   "new_this_week": false
-  },
-  {
    "id": "8a-n_pUfwO0",
    "title": "한국화장품 광고했다가 조롱당한 켄달제너 #k뷰티 #메이크업 #이슈 #해외반응 #스킨케어",
    "channel": "한국뷰티패치",
    "channel_id": "UC5HL79X5noCwI9NMu87O7PA",
    "published": "2026-11-23",
    "seconds": 39,
-   "views": 37420,
+   "views": 37432,
    "likes": 550,
    "type": "ad",
    "tags": [],
@@ -2333,7 +2357,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.4698,
+   "like_rate": 1.4693,
    "new_this_week": true
   },
   {
@@ -2343,7 +2367,7 @@
    "channel_id": "UCFmWS6ExbVnYPYA05JX_LnQ",
    "published": "2026-11-26",
    "seconds": 57,
-   "views": 36147,
+   "views": 36155,
    "likes": 302,
    "type": "ad",
    "tags": [
@@ -2359,7 +2383,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.8355,
+   "like_rate": 0.8353,
    "new_this_week": true
   },
   {
@@ -2369,7 +2393,7 @@
    "channel_id": "UCT0hOMxD29g2B6BrK6QTIag",
    "published": "2026-11-26",
    "seconds": 37,
-   "views": 35525,
+   "views": 35542,
    "likes": 847,
    "type": "ad",
    "tags": [
@@ -2386,7 +2410,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.3842,
+   "like_rate": 2.3831,
    "new_this_week": true
   },
   {
@@ -2396,7 +2420,7 @@
    "channel_id": "UCvGvf3Lk0Z5reU544g_SzPg",
    "published": "2026-11-27",
    "seconds": 747,
-   "views": 35060,
+   "views": 35109,
    "likes": 121,
    "type": "creator",
    "tags": [
@@ -2413,7 +2437,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.3451,
+   "like_rate": 0.3446,
    "new_this_week": true
   },
   {
@@ -2423,7 +2447,7 @@
    "channel_id": "UC7tJ_OL3Qtw1GVjeHHN4mjA",
    "published": "2026-11-25",
    "seconds": 35,
-   "views": 34344,
+   "views": 34360,
    "likes": 424,
    "type": "ad",
    "tags": [
@@ -2440,7 +2464,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.2346,
+   "like_rate": 1.234,
    "new_this_week": true
   },
   {
@@ -2450,7 +2474,7 @@
    "channel_id": "UC8D8Zn4iOnfng75AffMRuPg",
    "published": "2026-11-28",
    "seconds": 41,
-   "views": 31438,
+   "views": 31556,
    "likes": 360,
    "type": "creator",
    "tags": [
@@ -2465,7 +2489,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.1451,
+   "like_rate": 1.1408,
    "new_this_week": true
   },
   {
@@ -2475,7 +2499,7 @@
    "channel_id": "UC6KODul7GRM5hm6jR-lsnMg",
    "published": "2026-11-27",
    "seconds": 1868,
-   "views": 30428,
+   "views": 30447,
    "likes": 396,
    "type": "creator",
    "tags": [
@@ -2485,7 +2509,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.3014,
+   "like_rate": 1.3006,
    "new_this_week": true
   },
   {
@@ -2496,7 +2520,7 @@
    "published": "2026-11-28",
    "seconds": 47,
    "views": 30295,
-   "likes": 669,
+   "likes": 671,
    "type": "ad",
    "tags": [
     "제형·무드",
@@ -2511,7 +2535,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.2083,
+   "like_rate": 2.2149,
    "new_this_week": true
   },
   {
@@ -2563,7 +2587,7 @@
    "channel_id": "UCH5Eg4KvlMGPNIHZJSAUH8A",
    "published": "2026-11-27",
    "seconds": 31,
-   "views": 28515,
+   "views": 28529,
    "likes": 534,
    "type": "ad",
    "tags": [
@@ -2575,7 +2599,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.8727,
+   "like_rate": 1.8718,
    "new_this_week": true
   },
   {
@@ -2585,7 +2609,7 @@
    "channel_id": "UCh1pBw4VvwGskJsRPrFSaVw",
    "published": "2026-11-26",
    "seconds": 38,
-   "views": 27663,
+   "views": 27675,
    "likes": 406,
    "type": "ad",
    "tags": [
@@ -2595,7 +2619,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.4677,
+   "like_rate": 1.467,
    "new_this_week": true
   },
   {
@@ -2605,7 +2629,7 @@
    "channel_id": "UC294X8EcA7CyoirMttWUlJQ",
    "published": "2026-11-26",
    "seconds": 31,
-   "views": 27232,
+   "views": 27249,
    "likes": 205,
    "type": "ad",
    "tags": [
@@ -2622,7 +2646,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.7528,
+   "like_rate": 0.7523,
    "new_this_week": true
   },
   {
@@ -2632,7 +2656,7 @@
    "channel_id": "UCGF1LiJXehlPuy8GQTntqtQ",
    "published": "2026-10-08",
    "seconds": 35,
-   "views": 26668,
+   "views": 26684,
    "likes": 125,
    "type": "ad",
    "tags": [
@@ -2648,7 +2672,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.4687,
+   "like_rate": 0.4684,
    "new_this_week": false
   },
   {
@@ -2658,7 +2682,7 @@
    "channel_id": "UCOqZjAYcLXiHPrxhbakcslQ",
    "published": "2026-09-30",
    "seconds": 986,
-   "views": 25788,
+   "views": 25789,
    "likes": 147,
    "type": "creator",
    "tags": [
@@ -2683,8 +2707,8 @@
    "channel_id": "UC_3zuiuxex4cbO76QAUgDuQ",
    "published": "2026-11-28",
    "seconds": 54,
-   "views": 24177,
-   "likes": 595,
+   "views": 24192,
+   "likes": 596,
    "type": "ad",
    "tags": [
     "혜택·세일"
@@ -2699,7 +2723,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.461,
+   "like_rate": 2.4636,
    "new_this_week": true
   },
   {
@@ -2772,7 +2796,7 @@
    "channel_id": "UCrYNYrJ9hysbd2DiqqYqU9g",
    "published": "2026-09-19",
    "seconds": 44,
-   "views": 20169,
+   "views": 20209,
    "likes": 113,
    "type": "ad",
    "tags": [],
@@ -2785,8 +2809,28 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.5603,
+   "like_rate": 0.5592,
    "new_this_week": false
+  },
+  {
+   "id": "It37CZ3965g",
+   "title": "바르는 척만 한 켄달 전 세계 놀림감ㅋㅋ",
+   "channel": "머니렌즈",
+   "channel_id": "UCtOeeY8qD0FWLXobkzgtqhQ",
+   "published": "2026-11-23",
+   "seconds": 40,
+   "views": 19359,
+   "likes": 55,
+   "type": "ad",
+   "tags": [],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 0.2841,
+   "new_this_week": true
   },
   {
    "id": "9bGodNjgLek",
@@ -2795,7 +2839,7 @@
    "channel_id": "UCYdYEVp2t0zD5xJu0hKWAgw",
    "published": "2026-11-25",
    "seconds": 1636,
-   "views": 19356,
+   "views": 19324,
    "likes": 250,
    "type": "creator",
    "tags": [
@@ -2812,27 +2856,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.2916,
-   "new_this_week": true
-  },
-  {
-   "id": "It37CZ3965g",
-   "title": "바르는 척만 한 켄달 전 세계 놀림감ㅋㅋ",
-   "channel": "머니렌즈",
-   "channel_id": "UCtOeeY8qD0FWLXobkzgtqhQ",
-   "published": "2026-11-23",
-   "seconds": 40,
-   "views": 19353,
-   "likes": 55,
-   "type": "ad",
-   "tags": [],
-   "product": [
-    "스킨케어"
-   ],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.2842,
+   "like_rate": 1.2937,
    "new_this_week": true
   },
   {
@@ -2842,7 +2866,7 @@
    "channel_id": "UC1oCX3IIsMKawaUOaF3IsZg",
    "published": "2026-11-25",
    "seconds": 30,
-   "views": 19153,
+   "views": 19179,
    "likes": 151,
    "type": "creator",
    "tags": [
@@ -2854,7 +2878,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.7884,
+   "like_rate": 0.7873,
    "new_this_week": true
   },
   {
@@ -2864,7 +2888,7 @@
    "channel_id": "UCrKdzO--uk_NnYhFQ0j1BHg",
    "published": "2026-11-28",
    "seconds": 1648,
-   "views": 17759,
+   "views": 17829,
    "likes": 138,
    "type": "creator",
    "tags": [
@@ -2876,7 +2900,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.7771,
+   "like_rate": 0.774,
    "new_this_week": true
   },
   {
@@ -2886,7 +2910,7 @@
    "channel_id": "UCB44fSGXvnBP6CVp10CenPg",
    "published": "2026-11-28",
    "seconds": 46,
-   "views": 17469,
+   "views": 17489,
    "likes": null,
    "type": "creator",
    "tags": [
@@ -2908,7 +2932,7 @@
    "channel_id": "UCBk8oleC_xGffYOg9AyWLog",
    "published": "2026-11-24",
    "seconds": 56,
-   "views": 16696,
+   "views": 16703,
    "likes": 427,
    "type": "ad",
    "tags": [
@@ -2923,7 +2947,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.5575,
+   "like_rate": 2.5564,
    "new_this_week": true
   },
   {
@@ -2933,7 +2957,7 @@
    "channel_id": "UC7tJ_OL3Qtw1GVjeHHN4mjA",
    "published": "2026-11-26",
    "seconds": 39,
-   "views": 16361,
+   "views": 16363,
    "likes": 329,
    "type": "ad",
    "tags": [
@@ -2951,7 +2975,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.0109,
+   "like_rate": 2.0106,
    "new_this_week": true
   },
   {
@@ -2961,7 +2985,7 @@
    "channel_id": "UCXabf0I5bq2SJMOKhzDK7Gg",
    "published": "2026-11-28",
    "seconds": 1950,
-   "views": 15597,
+   "views": 15635,
    "likes": null,
    "type": "creator",
    "tags": [
@@ -2986,7 +3010,7 @@
    "channel_id": "UCEqknXLI8591lskApM0pE1A",
    "published": "2026-11-26",
    "seconds": 22,
-   "views": 14643,
+   "views": 14657,
    "likes": 359,
    "type": "ad",
    "tags": [],
@@ -2996,7 +3020,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.4517,
+   "like_rate": 2.4493,
    "new_this_week": true
   },
   {
@@ -3006,7 +3030,7 @@
    "channel_id": "UCk-Y9lv2UGfTfkfNw0j3WPQ",
    "published": "2026-11-28",
    "seconds": 52,
-   "views": 14500,
+   "views": 14548,
    "likes": 233,
    "type": "creator",
    "tags": [
@@ -3016,7 +3040,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.6069,
+   "like_rate": 1.6016,
    "new_this_week": true
   },
   {
@@ -3026,7 +3050,7 @@
    "channel_id": "UCFsSyiKOtZD7YNt8uXHRlzg",
    "published": "2026-11-28",
    "seconds": 1599,
-   "views": 14080,
+   "views": 14108,
    "likes": 133,
    "type": "creator",
    "tags": [
@@ -3043,7 +3067,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.9446,
+   "like_rate": 0.9427,
    "new_this_week": true
   },
   {
@@ -3053,8 +3077,8 @@
    "channel_id": "UCT0hOMxD29g2B6BrK6QTIag",
    "published": "2026-11-27",
    "seconds": 25,
-   "views": 13566,
-   "likes": 400,
+   "views": 13568,
+   "likes": 401,
    "type": "ad",
    "tags": [
     "혜택·세일"
@@ -3067,7 +3091,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.9485,
+   "like_rate": 2.9555,
    "new_this_week": true
   },
   {
@@ -3097,7 +3121,7 @@
    "channel_id": "UCw5wXTGBqrjOKgo2pPeNArw",
    "published": "2026-11-26",
    "seconds": 17,
-   "views": 12959,
+   "views": 12895,
    "likes": 355,
    "type": "ad",
    "tags": [
@@ -3112,7 +3136,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.7394,
+   "like_rate": 2.753,
    "new_this_week": true
   },
   {
@@ -3145,7 +3169,7 @@
    "channel_id": "UCT0hOMxD29g2B6BrK6QTIag",
    "published": "2026-11-24",
    "seconds": 25,
-   "views": 12456,
+   "views": 12459,
    "likes": 402,
    "type": "ad",
    "tags": [
@@ -3159,7 +3183,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 3.2274,
+   "like_rate": 3.2266,
    "new_this_week": true
   },
   {
@@ -3169,7 +3193,7 @@
    "channel_id": "UCH5Eg4KvlMGPNIHZJSAUH8A",
    "published": "2026-11-28",
    "seconds": 36,
-   "views": 12054,
+   "views": 12060,
    "likes": 253,
    "type": "ad",
    "tags": [
@@ -3181,7 +3205,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.0989,
+   "like_rate": 2.0978,
    "new_this_week": true
   },
   {
@@ -3191,7 +3215,7 @@
    "channel_id": "UCWNAVcHqYqPzO6RDvLrGahA",
    "published": "2026-11-26",
    "seconds": 678,
-   "views": 11972,
+   "views": 11973,
    "likes": 42,
    "type": "creator",
    "tags": [
@@ -3218,7 +3242,7 @@
    "channel_id": "UC1oCX3IIsMKawaUOaF3IsZg",
    "published": "2026-11-24",
    "seconds": 34,
-   "views": 11779,
+   "views": 11789,
    "likes": 107,
    "type": "ad",
    "tags": [
@@ -3233,7 +3257,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.9084,
+   "like_rate": 0.9076,
    "new_this_week": true
   },
   {
@@ -3243,8 +3267,8 @@
    "channel_id": "UCem0s_50gLmV91r_xMs3b6Q",
    "published": "2026-11-29",
    "seconds": 1881,
-   "views": 9204,
-   "likes": 80,
+   "views": 9239,
+   "likes": 82,
    "type": "creator",
    "tags": [
     "성분·기술",
@@ -3260,7 +3284,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.8692,
+   "like_rate": 0.8875,
    "new_this_week": true
   },
   {
@@ -3303,7 +3327,7 @@
    "channel_id": "UCoMNFh_1SZ5-qrkktzdSPGA",
    "published": "2026-11-23",
    "seconds": 579,
-   "views": 8612,
+   "views": 8614,
    "likes": 74,
    "type": "creator",
    "tags": [],
@@ -3317,7 +3341,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.8593,
+   "like_rate": 0.8591,
    "new_this_week": true
   },
   {
@@ -3383,7 +3407,7 @@
    "channel_id": "UCceUWPM7SkvOmJ3bs9ZYJCw",
    "published": "2026-11-27",
    "seconds": 90,
-   "views": 7654,
+   "views": 7665,
    "likes": 151,
    "type": "creator",
    "tags": [
@@ -3402,7 +3426,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.9728,
+   "like_rate": 1.97,
    "new_this_week": true
   },
   {
@@ -3412,7 +3436,7 @@
    "channel_id": "UCPBXXHL9lapYss3PwwLe0fQ",
    "published": "2026-11-19",
    "seconds": 24,
-   "views": 7416,
+   "views": 7389,
    "likes": 92,
    "type": "ad",
    "tags": [],
@@ -3425,7 +3449,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.2406,
+   "like_rate": 1.2451,
    "new_this_week": false
   },
   {
@@ -3435,7 +3459,7 @@
    "channel_id": "UCv7nkXsi4U5PdwuSKiJKPCg",
    "published": "2026-11-26",
    "seconds": 492,
-   "views": 7180,
+   "views": 7195,
    "likes": 43,
    "type": "creator",
    "tags": [
@@ -3453,7 +3477,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.5989,
+   "like_rate": 0.5976,
    "new_this_week": true
   },
   {
@@ -3463,7 +3487,7 @@
    "channel_id": "UC1oF9ZrjT3Z1nwaRG1c-4bw",
    "published": "2026-10-08",
    "seconds": 33,
-   "views": 7006,
+   "views": 7005,
    "likes": 93,
    "type": "ad",
    "tags": [],
@@ -3476,7 +3500,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.3274,
+   "like_rate": 1.3276,
    "new_this_week": false
   },
   {
@@ -3486,7 +3510,7 @@
    "channel_id": "UC294X8EcA7CyoirMttWUlJQ",
    "published": "2026-11-24",
    "seconds": 31,
-   "views": 6867,
+   "views": 6869,
    "likes": 141,
    "type": "ad",
    "tags": [],
@@ -3496,7 +3520,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.0533,
+   "like_rate": 2.0527,
    "new_this_week": true
   },
   {
@@ -3541,7 +3565,7 @@
    "channel_id": "UC91hDMARTS2NMQKaOj-zThw",
    "published": "2026-11-26",
    "seconds": 77,
-   "views": 6524,
+   "views": 6526,
    "likes": 28,
    "type": "creator",
    "tags": [
@@ -3556,7 +3580,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.4292,
+   "like_rate": 0.4291,
    "new_this_week": true
   },
   {
@@ -3566,7 +3590,7 @@
    "channel_id": "UCY-sTVmXRY2JXnVjm9QjYBw",
    "published": "2026-11-27",
    "seconds": 1442,
-   "views": 5823,
+   "views": 5783,
    "likes": null,
    "type": "creator",
    "tags": [
@@ -3598,7 +3622,7 @@
    "channel_id": "UCW93TxguFksJh7K4gZL6UqA",
    "published": "2026-09-27",
    "seconds": 39,
-   "views": 5630,
+   "views": 5629,
    "likes": 33,
    "type": "ad",
    "tags": [],
@@ -3609,7 +3633,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.5861,
+   "like_rate": 0.5862,
    "new_this_week": false
   },
   {
@@ -3619,7 +3643,7 @@
    "channel_id": "UCOqZjAYcLXiHPrxhbakcslQ",
    "published": "2026-11-27",
    "seconds": 1076,
-   "views": 5486,
+   "views": 5469,
    "likes": 41,
    "type": "creator",
    "tags": [
@@ -3637,7 +3661,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.7474,
+   "like_rate": 0.7497,
    "new_this_week": true
   },
   {
@@ -3748,7 +3772,7 @@
    "channel_id": "UCdR4zulaEv3D5H3qS2htzoQ",
    "published": "2026-10-17",
    "seconds": 52,
-   "views": 4262,
+   "views": 4268,
    "likes": 40,
    "type": "ad",
    "tags": [],
@@ -3761,7 +3785,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.9385,
+   "like_rate": 0.9372,
    "new_this_week": false
   },
   {
@@ -3771,7 +3795,7 @@
    "channel_id": "UCxsYCApltUjVsu2fg9iacVw",
    "published": "2026-11-28",
    "seconds": 69,
-   "views": 4048,
+   "views": 4057,
    "likes": 83,
    "type": "ad",
    "tags": [
@@ -3786,7 +3810,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.0504,
+   "like_rate": 2.0458,
    "new_this_week": true
   },
   {
@@ -3796,7 +3820,7 @@
    "channel_id": "UCQ88ZVXCOdKvzhAyDhIZ_BA",
    "published": "2026-11-24",
    "seconds": 371,
-   "views": 4038,
+   "views": 4045,
    "likes": 22,
    "type": "creator",
    "tags": [
@@ -3815,7 +3839,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.5448,
+   "like_rate": 0.5439,
    "new_this_week": true
   },
   {
@@ -3825,7 +3849,7 @@
    "channel_id": "UCrsAwsy2NfLOfXBw3qhaRYQ",
    "published": "2026-11-28",
    "seconds": 45,
-   "views": 4004,
+   "views": 4012,
    "likes": 28,
    "type": "creator",
    "tags": [
@@ -3841,7 +3865,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.6993,
+   "like_rate": 0.6979,
    "new_this_week": true
   },
   {
@@ -3851,7 +3875,7 @@
    "channel_id": "UC4_kUCHqwM8wRJFNzcTEuPg",
    "published": "2026-11-27",
    "seconds": 48,
-   "views": 3539,
+   "views": 3540,
    "likes": 80,
    "type": "ad",
    "tags": [
@@ -3869,7 +3893,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.2605,
+   "like_rate": 2.2599,
    "new_this_week": true
   },
   {
@@ -3879,7 +3903,7 @@
    "channel_id": "UCxsYCApltUjVsu2fg9iacVw",
    "published": "2026-11-26",
    "seconds": 88,
-   "views": 3368,
+   "views": 3375,
    "likes": 39,
    "type": "creator",
    "tags": [
@@ -3892,7 +3916,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.158,
+   "like_rate": 1.1556,
    "new_this_week": true
   },
   {
@@ -3902,7 +3926,7 @@
    "channel_id": "UCznvBVFZZ9fZO8tb3xAyxKA",
    "published": "2026-11-24",
    "seconds": 30,
-   "views": 3353,
+   "views": 3365,
    "likes": 61,
    "type": "ad",
    "tags": [
@@ -3917,7 +3941,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.8193,
+   "like_rate": 1.8128,
    "new_this_week": true
   },
   {
@@ -3927,7 +3951,7 @@
    "channel_id": "UC1EF4_0XfxjY6yFDwGi6BVA",
    "published": "2026-11-28",
    "seconds": 1122,
-   "views": 3327,
+   "views": 3332,
    "likes": 40,
    "type": "creator",
    "tags": [
@@ -3945,7 +3969,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.2023,
+   "like_rate": 1.2005,
    "new_this_week": true
   },
   {
@@ -3955,7 +3979,7 @@
    "channel_id": "UC9-uFfcriWi-sw1fj7emSyg",
    "published": "2026-11-22",
    "seconds": 640,
-   "views": 3101,
+   "views": 3100,
    "likes": 31,
    "type": "creator",
    "tags": [
@@ -3972,7 +3996,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.9997,
+   "like_rate": 1.0,
    "new_this_week": true
   },
   {
@@ -3982,8 +4006,8 @@
    "channel_id": "UCOy2EZczoaL8iOWOIvWXQrg",
    "published": "2026-11-27",
    "seconds": 23,
-   "views": 2878,
-   "likes": 24,
+   "views": 2845,
+   "likes": 23,
    "type": "ad",
    "tags": [
     "스타 모델"
@@ -3994,7 +4018,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.8339,
+   "like_rate": 0.8084,
    "new_this_week": true
   },
   {
@@ -4004,7 +4028,7 @@
    "channel_id": "UCX9F_fi6Dzfa5-NUTARfaPg",
    "published": "2026-11-24",
    "seconds": 495,
-   "views": 2594,
+   "views": 2605,
    "likes": 34,
    "type": "creator",
    "tags": [
@@ -4018,7 +4042,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.3107,
+   "like_rate": 1.3052,
    "new_this_week": true
   },
   {
@@ -4145,7 +4169,7 @@
    "channel_id": "UCyYRK1qwlPXr6yFoz7lOFYQ",
    "published": "2026-11-29",
    "seconds": 41,
-   "views": 2031,
+   "views": 2040,
    "likes": 38,
    "type": "ad",
    "tags": [
@@ -4160,7 +4184,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.871,
+   "like_rate": 1.8627,
    "new_this_week": true
   },
   {
@@ -4258,7 +4282,7 @@
    "channel_id": "UCvPq1SxKu6UWcLHcP4hUMBA",
    "published": "2026-11-28",
    "seconds": 16,
-   "views": 1665,
+   "views": 1663,
    "likes": 5,
    "type": "creator",
    "tags": [
@@ -4278,7 +4302,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.3003,
+   "like_rate": 0.3007,
    "new_this_week": true
   },
   {
@@ -4288,7 +4312,7 @@
    "channel_id": "UCEmxbvU8gyD64F19tkBc7vg",
    "published": "2026-11-28",
    "seconds": 20,
-   "views": 1501,
+   "views": 1511,
    "likes": 3,
    "type": "ad",
    "tags": [
@@ -4303,7 +4327,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.1999,
+   "like_rate": 0.1985,
    "new_this_week": true
   },
   {
@@ -4313,7 +4337,7 @@
    "channel_id": "UCfPFiBWidNSh85ccwjj2WFg",
    "published": "2026-11-24",
    "seconds": 38,
-   "views": 1492,
+   "views": 1494,
    "likes": 18,
    "type": "ad",
    "tags": [
@@ -4327,7 +4351,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.2064,
+   "like_rate": 1.2048,
    "new_this_week": true
   },
   {
@@ -4337,7 +4361,7 @@
    "channel_id": "UCKKSk9QtcCzTqsiRzYd8g_Q",
    "published": "2026-11-27",
    "seconds": 70,
-   "views": 1410,
+   "views": 1409,
    "likes": 11,
    "type": "creator",
    "tags": [
@@ -4354,7 +4378,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.7801,
+   "like_rate": 0.7807,
    "new_this_week": true
   },
   {
@@ -4364,7 +4388,7 @@
    "channel_id": "UCjlI0vOAIADrh7MyKHWd3Jw",
    "published": "2026-11-26",
    "seconds": 28,
-   "views": 1363,
+   "views": 1366,
    "likes": 8,
    "type": "ad",
    "tags": [],
@@ -4374,7 +4398,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.5869,
+   "like_rate": 0.5857,
    "new_this_week": true
   },
   {
@@ -4428,7 +4452,7 @@
    "channel_id": "UCD32e4DGYtoselIHhCUiT3w",
    "published": "2026-11-25",
    "seconds": 28,
-   "views": 1258,
+   "views": 1256,
    "likes": 1,
    "type": "ad",
    "tags": [
@@ -4446,7 +4470,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.0795,
+   "like_rate": 0.0796,
    "new_this_week": true
   },
   {
@@ -4598,7 +4622,7 @@
    "channel_id": "UCjMOCWqdQY4k-hcM6D4nqkQ",
    "published": "2026-11-25",
    "seconds": 20,
-   "views": 1140,
+   "views": 1138,
    "likes": 3,
    "type": "creator",
    "tags": [
@@ -4611,7 +4635,7 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.2632,
+   "like_rate": 0.2636,
    "new_this_week": true
   },
   {
@@ -5285,97 +5309,97 @@
   {
    "keyword": "올리브영",
    "count": 34,
-   "views": 10113031,
+   "views": 10176174,
    "prev": null
   },
   {
    "keyword": "수분",
-   "count": 15,
-   "views": 4216684,
+   "count": 16,
+   "views": 4342013,
    "prev": null
   },
   {
    "keyword": "모공",
-   "count": 6,
-   "views": 2793743,
+   "count": 7,
+   "views": 6053691,
    "prev": null
   },
   {
    "keyword": "시카",
    "count": 5,
-   "views": 4010087,
+   "views": 4011103,
+   "prev": null
+  },
+  {
+   "keyword": "PDRN",
+   "count": 5,
+   "views": 806262,
    "prev": null
   },
   {
    "keyword": "진정",
    "count": 5,
-   "views": 553247,
+   "views": 553243,
    "prev": null
   },
   {
    "keyword": "글로우",
    "count": 4,
-   "views": 641465,
-   "prev": null
-  },
-  {
-   "keyword": "PDRN",
-   "count": 4,
-   "views": 634085,
+   "views": 703212,
    "prev": null
   },
   {
    "keyword": "톤업",
    "count": 4,
-   "views": 271273,
+   "views": 271247,
    "prev": null
   },
   {
    "keyword": "탄력",
    "count": 3,
-   "views": 3637529,
+   "views": 3638543,
    "prev": null
   },
   {
    "keyword": "주름",
    "count": 3,
-   "views": 187542,
+   "views": 187488,
    "prev": null
   },
   {
    "keyword": "세라마이드",
    "count": 2,
-   "views": 2373710,
+   "views": 2373507,
    "prev": null
   },
   {
    "keyword": "나이아신",
    "count": 2,
-   "views": 390200,
+   "views": 390199,
    "prev": null
   },
   {
    "keyword": "미백",
    "count": 2,
-   "views": 247156,
+   "views": 247154,
    "prev": null
   },
   {
    "keyword": "콜라겐",
    "count": 2,
-   "views": 43593,
+   "views": 43612,
    "prev": null
   },
   {
    "keyword": "히알루론",
    "count": 2,
-   "views": 36725,
+   "views": 36741,
    "prev": null
   },
   {
    "keyword": "선세럼",
    "count": 2,
-   "views": 9065,
+   "views": 9063,
    "prev": null
   },
   {
@@ -5387,7 +5411,7 @@
   {
    "keyword": "쿨링",
    "count": 1,
-   "views": 387819,
+   "views": 387818,
    "prev": null
   },
   {
@@ -5399,19 +5423,19 @@
   {
    "keyword": "레티놀",
    "count": 1,
-   "views": 108720,
+   "views": 108716,
    "prev": null
   },
   {
    "keyword": "1+1",
    "count": 1,
-   "views": 24177,
+   "views": 24192,
    "prev": null
   },
   {
    "keyword": "펩타이드",
    "count": 1,
-   "views": 16361,
+   "views": 16363,
    "prev": null
   }
  ],
@@ -5493,7 +5517,7 @@
    "brand": "메디큐브",
    "count": 3,
    "views": 3019,
-   "channel_id": null,
+   "channel_id": "UCa8pMUKdiOLQqAKtD6oWrQg",
    "videos": [
     {
      "id": "_F0SnZSVuAQ",
@@ -5502,7 +5526,7 @@
      "channel_id": "UCmCieHylCR6QZfAfhgmR1ww",
      "published": "2026-11-07",
      "seconds": 33,
-     "views": 1293,
+     "views": 1294,
      "likes": 10,
      "type": "ad",
      "tags": [],
@@ -5512,7 +5536,7 @@
      "words": [
       "모공"
      ],
-     "like_rate": 0.7734
+     "like_rate": 0.7728
     },
     {
      "id": "1r9GdFaPJnI",
@@ -5521,7 +5545,7 @@
      "channel_id": "UCg5i_Z6R3YWovkZ4MrnjoDg",
      "published": "2026-11-28",
      "seconds": 33,
-     "views": 896,
+     "views": 895,
      "likes": 4,
      "type": "ad",
      "tags": [
@@ -5534,7 +5558,7 @@
       "모공",
       "올리브영"
      ],
-     "like_rate": 0.4464
+     "like_rate": 0.4469
     },
     {
      "id": "JV1wJ8HZjZI",
@@ -5552,13 +5576,13 @@
      "like_rate": 2.8916
     }
    ],
-   "logo": null
+   "logo": "https://yt3.ggpht.com/KSSX6KmfEXBlQgfh8UdQa4lSNwnoirq_iD591sy-M-1GLhe4B9oOVCMFCeEFIreHOpfkXBK4aQ=s240-c-k-c0x00ffffff-no-rj"
   },
   {
    "brand": "달바",
    "count": 14,
-   "views": 49892,
-   "channel_id": null,
+   "views": 50073,
+   "channel_id": "UC5aDl92qZxBDGphaeAVLfCw",
    "videos": [
     {
      "id": "7UaQq1QeaOI",
@@ -5567,7 +5591,7 @@
      "channel_id": "UC7YZs-gjYRCuDRPPym9Pm9g",
      "published": "2026-11-07",
      "seconds": 41,
-     "views": 23770,
+     "views": 23956,
      "likes": 52,
      "type": "ad",
      "tags": [
@@ -5583,7 +5607,7 @@
       "수분",
       "탄력"
      ],
-     "like_rate": 0.2188
+     "like_rate": 0.2171
     },
     {
      "id": "XGWdowTQ7lk",
@@ -5592,7 +5616,7 @@
      "channel_id": "UCqrNqg3UgVoD3Sa-F_TxuSA",
      "published": "2026-11-12",
      "seconds": 33,
-     "views": 15637,
+     "views": 15632,
      "likes": 82,
      "type": "ad",
      "tags": [],
@@ -5600,7 +5624,7 @@
       "베이스"
      ],
      "words": [],
-     "like_rate": 0.5244
+     "like_rate": 0.5246
     },
     {
      "id": "fvq3EWZP_P4",
@@ -5741,12 +5765,12 @@
      "like_rate": 0.4421
     }
    ],
-   "logo": null
+   "logo": "https://yt3.ggpht.com/WpxnMJNmcHQj1igQ8ngD-f1BketV99VXA7QTVEact3mVqfIwRuUMrJG16wL1sz4DJZe0ynylpw=s240-c-k-c0x00ffffff-no-rj"
   },
   {
    "brand": "토리든",
    "count": 6,
-   "views": 129328,
+   "views": 129445,
    "channel_id": "UC3wmXZAsLYGINtBuZZOonLQ",
    "videos": [
     {
@@ -5756,7 +5780,7 @@
      "channel_id": "UC3wmXZAsLYGINtBuZZOonLQ",
      "published": "2026-11-29",
      "seconds": 19,
-     "views": 67611,
+     "views": 67729,
      "likes": 3,
      "type": "ad",
      "tags": [
@@ -5867,7 +5891,7 @@
      "channel_id": "UC-2UlljyLbeNfjk3vMBEzmw",
      "published": "2026-11-10",
      "seconds": 31,
-     "views": 105,
+     "views": 104,
      "likes": 0,
      "type": "ad",
      "tags": [
@@ -5890,8 +5914,8 @@
   {
    "brand": "아누아",
    "count": 15,
-   "views": 4362,
-   "channel_id": null,
+   "views": 4359,
+   "channel_id": "UCRxwmI8qwn9nWMzHGsOjNEg",
    "videos": [
     {
      "id": "3oGCMvnJNgI",
@@ -6010,7 +6034,7 @@
      "channel_id": "UC1AP6-00I5bcBz1O5cxNdUA",
      "published": "2026-11-28",
      "seconds": 13,
-     "views": 165,
+     "views": 162,
      "likes": 1,
      "type": "ad",
      "tags": [
@@ -6025,7 +6049,7 @@
       "히알루론",
       "주름"
      ],
-     "like_rate": 0.6061
+     "like_rate": 0.6173
     },
     {
      "id": "EXJqa5aJGEA",
@@ -6077,13 +6101,13 @@
      "like_rate": 0.0
     }
    ],
-   "logo": null
+   "logo": "https://yt3.ggpht.com/ytc/AIdro_mnooZnjYQRf_kXxG0OXNFt_vHD6-jFOR-nQnDRKvzR8Q=s240-c-k-c0x00ffffff-no-rj"
   },
   {
    "brand": "라운드랩",
    "count": 7,
-   "views": 20152,
-   "channel_id": null,
+   "views": 20154,
+   "channel_id": "UCH-GEdKDs-xWJnySXxXqFRA",
    "videos": [
     {
      "id": "um4R6SvRiCU",
@@ -6136,7 +6160,7 @@
      "channel_id": "UCfPFiBWidNSh85ccwjj2WFg",
      "published": "2026-11-24",
      "seconds": 38,
-     "views": 1492,
+     "views": 1494,
      "likes": 18,
      "type": "ad",
      "tags": [
@@ -6148,7 +6172,7 @@
      "words": [
       "수분"
      ],
-     "like_rate": 1.2064
+     "like_rate": 1.2048
     },
     {
      "id": "CRM8GUPzcZQ",
@@ -6235,43 +6259,14 @@
      "like_rate": 0.0
     }
    ],
-   "logo": null
+   "logo": "https://yt3.ggpht.com/ytc/AIdro_lLlKeDBBNPBO1FW7jkxvXpJyyM6CU2AR7NMx2GIjFFxQ=s240-c-k-c0x00ffffff-no-rj"
   },
   {
    "brand": "닥터지",
-   "count": 11,
-   "views": 405166,
-   "channel_id": "UCbPtAVglzh8FXx6utL-I2-g",
+   "count": 10,
+   "views": 2065,
+   "channel_id": "UCOmjR-JVOshlZbUoQYOCxWg",
    "videos": [
-    {
-     "id": "vR68usKYo_4",
-     "title": "변우석 PICK! 더 강력해진 𝙉𝙀𝙒 블랙 스네일 글로우 퍼밍 크림​",
-     "channel": "닥터지 Dr.G Korea",
-     "channel_id": "UCbPtAVglzh8FXx6utL-I2-g",
-     "published": "2026-11-14",
-     "seconds": 31,
-     "views": 403101,
-     "likes": 1172,
-     "type": "ad",
-     "tags": [
-      "스타 모델",
-      "성분·기술",
-      "제형·무드",
-      "혜택·세일"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "콜라겐",
-      "펩타이드",
-      "글로우",
-      "주름",
-      "탄력",
-      "올리브영"
-     ],
-     "like_rate": 0.2907
-    },
     {
      "id": "rRXBEYoPRwo",
      "title": "아니 어떻게 더 좋아져? 그의 용안에서 빛이나네요✨️ 변우석배우님 닥터지 블랙 스네일 크림 쓰셨나봐요👍🫶나오늘 여기 누울자리 🫠💙🫡 #byeonwooseok #변우석 #광고",
@@ -6414,15 +6409,34 @@
       "글로우"
      ],
      "like_rate": 0.0
+    },
+    {
+     "id": "f27uawsB7hw",
+     "title": "[광고] 닥터지 약산성 클렌징 젤 폼 200ml 5개 리뷰 , 58% 할인",
+     "channel": "딜사냥꾼",
+     "channel_id": "UCte8rJ8vJxlc6B54W-2Fhvg",
+     "published": "2026-11-19",
+     "seconds": 49,
+     "views": 45,
+     "likes": 0,
+     "type": "ad",
+     "tags": [
+      "혜택·세일"
+     ],
+     "product": [
+      "스킨케어"
+     ],
+     "words": [],
+     "like_rate": 0.0
     }
    ],
-   "logo": "https://yt3.ggpht.com/fdkah2D64rOPYGW-QXep-DDsVePTs5kVgJ2ornvWEdok-I9dIyjKswOD21P7LHue-a0mNzPs2w=s240-c-k-c0x00ffffff-no-rj"
+   "logo": "https://yt3.ggpht.com/df4bgJHFlGYmbGpFENllu8SDBGZw8DyfmR8cGVeNSwzKd22AzEnM3ZyOIurUr3xbbeXfFpgnEQ=s240-c-k-c0x00ffffff-no-rj"
   },
   {
    "brand": "에스트라",
    "count": 18,
-   "views": 36090,
-   "channel_id": null,
+   "views": 36091,
+   "channel_id": "UCVj6JWY6c9IYvI0MWZPp2Gg",
    "videos": [
     {
      "id": "kPOLyq4a-LE",
@@ -6454,7 +6468,7 @@
      "channel_id": "UCT0hOMxD29g2B6BrK6QTIag",
      "published": "2026-11-24",
      "seconds": 25,
-     "views": 12456,
+     "views": 12459,
      "likes": 402,
      "type": "ad",
      "tags": [
@@ -6466,7 +6480,7 @@
       "스킨케어"
      ],
      "words": [],
-     "like_rate": 3.2274
+     "like_rate": 3.2266
     },
     {
      "id": "pqje6A08JKI",
@@ -6492,23 +6506,6 @@
      "like_rate": 0.3836
     },
     {
-     "id": "YWmnuDh6GU8",
-     "title": "에스트라 토너가 찐인데...이거 왜안써",
-     "channel": "얼렁뚠딴 DDUNDDAN",
-     "channel_id": "UCEcme920XpCPYzwMsldhD7g",
-     "published": "2026-11-06",
-     "seconds": 74,
-     "views": 1221,
-     "likes": 8,
-     "type": "ad",
-     "tags": [],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [],
-     "like_rate": 0.6552
-    },
-    {
      "id": "SKcJMlVvOhE",
      "title": "강수정이 「요새 사랑하는 브랜드」라는 에스트라 비타C 선크림",
      "channel": "그 셀럽 그 물건",
@@ -6530,6 +6527,23 @@
       "수분"
      ],
      "like_rate": 0.1639
+    },
+    {
+     "id": "YWmnuDh6GU8",
+     "title": "에스트라 토너가 찐인데...이거 왜안써",
+     "channel": "얼렁뚠딴 DDUNDDAN",
+     "channel_id": "UCEcme920XpCPYzwMsldhD7g",
+     "published": "2026-11-06",
+     "seconds": 74,
+     "views": 1219,
+     "likes": 8,
+     "type": "ad",
+     "tags": [],
+     "product": [
+      "스킨케어"
+     ],
+     "words": [],
+     "like_rate": 0.6563
     },
     {
      "id": "r-x6yoMVoWk",
@@ -6604,13 +6618,13 @@
      "like_rate": 0.3053
     }
    ],
-   "logo": null
+   "logo": "https://yt3.ggpht.com/AfZUu-Hy3KISeOfc_r4uaNjCJ1OBUmU4AYz7u-SJR1XAlBTXzzKK_OXK9Xyrxmbw4qhnXZ8HQw=s240-c-k-c0x00ffffff-no-rj"
   },
   {
    "brand": "클리오",
    "count": 13,
-   "views": 40025,
-   "channel_id": null,
+   "views": 40064,
+   "channel_id": "UCrGTSXWMiAWoPlowSuMVZ4Q",
    "videos": [
     {
      "id": "w3-cAS6FyZg",
@@ -6664,13 +6678,13 @@
      "channel_id": "UCNCLcMGvY5SYH3GPO82dfFQ",
      "published": "2026-11-10",
      "seconds": 11,
-     "views": 6869,
-     "likes": 71,
+     "views": 6898,
+     "likes": 72,
      "type": "ad",
      "tags": [],
      "product": [],
      "words": [],
-     "like_rate": 1.0336
+     "like_rate": 1.0438
     },
     {
      "id": "LHCAUb1UUck",
@@ -6699,7 +6713,7 @@
      "channel_id": "UCh-NZ-SoNfWH0_dC_MmSBlg",
      "published": "2026-11-27",
      "seconds": 57,
-     "views": 2194,
+     "views": 2203,
      "likes": 40,
      "type": "ad",
      "tags": [
@@ -6709,7 +6723,7 @@
      "words": [
       "올리브영"
      ],
-     "like_rate": 1.8232
+     "like_rate": 1.8157
     },
     {
      "id": "72O_QOMWt18",
@@ -6718,7 +6732,7 @@
      "channel_id": "UCU8fctGh4wlWESYMwlOYWxg",
      "published": "2026-10-31",
      "seconds": 53,
-     "views": 1646,
+     "views": 1648,
      "likes": 15,
      "type": "ad",
      "tags": [],
@@ -6726,7 +6740,7 @@
       "립·색조"
      ],
      "words": [],
-     "like_rate": 0.9113
+     "like_rate": 0.9102
     },
     {
      "id": "Ma7jj0O8Vn8",
@@ -6761,13 +6775,13 @@
      "like_rate": 0.2274
     }
    ],
-   "logo": null
+   "logo": "https://yt3.ggpht.com/njaKhBr7kyxtmndwq4nGF-Uh2k7WvNoVKuuQQfRQW1vyXuHlaY9w1Qw0RydSdzfEdIbxH7rWbBA=s240-c-k-c0x00ffffff-no-rj"
   },
   {
    "brand": "롬앤",
    "count": 9,
-   "views": 28457,
-   "channel_id": null,
+   "views": 28461,
+   "channel_id": "UC2uKY1XseEBI5Gorsy2DRZg",
    "videos": [
     {
      "id": "UDG-UZTARMM",
@@ -6776,7 +6790,7 @@
      "channel_id": "UCaxyM3FMUgdIcP0iPZl0FGg",
      "published": "2026-10-31",
      "seconds": 30,
-     "views": 6943,
+     "views": 6944,
      "likes": 81,
      "type": "ad",
      "tags": [
@@ -6786,7 +6800,7 @@
       "립·색조"
      ],
      "words": [],
-     "like_rate": 1.1666
+     "like_rate": 1.1665
     },
     {
      "id": "pZ44U-8JVrM",
@@ -6816,7 +6830,7 @@
      "channel_id": "UCceiBsuQNRmfc-oxftkHt1w",
      "published": "2026-10-31",
      "seconds": 37,
-     "views": 4721,
+     "views": 4724,
      "likes": 35,
      "type": "ad",
      "tags": [],
@@ -6826,7 +6840,7 @@
      "words": [
       "올리브영"
      ],
-     "like_rate": 0.7414
+     "like_rate": 0.7409
     },
     {
      "id": "TO4rVaU6zlA",
@@ -6924,13 +6938,13 @@
      "like_rate": 1.0062
     }
    ],
-   "logo": null
+   "logo": "https://yt3.ggpht.com/pNAHQyGIFMUGmOp9j9bQZgNkVOgA4oeUedYPaDPdsX9tkRIw7sZYKTwfU8FT_tfrq48KH5eX=s240-c-k-c0x00ffffff-no-rj"
   },
   {
    "brand": "마녀공장",
    "count": 1,
    "views": 1022,
-   "channel_id": null,
+   "channel_id": "UCnmJi6WvxeG7n0zx-d96tYw",
    "videos": [
     {
      "id": "g3c2dxPvHs8",
@@ -6952,7 +6966,7 @@
      "like_rate": 0.8806
     }
    ],
-   "logo": null
+   "logo": "https://yt3.ggpht.com/plwwxwqnsqT8v_lCjMAtYRnSH-FSvraYXsllYYxnNFeYAj92XvJHTJ2yMJAckJ6V_ekbhnpHyg=s240-c-k-c0x00ffffff-no-rj"
   }
  ],
  "queries": [
