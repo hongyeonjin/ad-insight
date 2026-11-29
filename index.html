@@ -264,7 +264,7 @@ function explorer(ads) {
 function brandWatch(brands) {
   // Keep real ads only: short ads naming the brand, or videos from the brand's own channel.
   const list = brands.map(b => {
-    const videos = b.videos.filter(v => (v.type === "ad" && v.title.includes(b.brand)) || v.channel.includes(b.brand));
+    const videos = b.videos.filter(v => (v.type === "ad" && v.title.includes(b.brand)) || v.channel.toLowerCase().replace(/ /g, "").includes((BRAND_EN[b.brand] || b.brand).toLowerCase().replace(/ /g, "")) || v.channel.includes(b.brand));
     return {...b, videos, count: videos.length, views: videos.reduce((n, v) => n + v.views, 0)};
   }).filter(b => b.count);
   document.getElementById("brands-sec").hidden = !list.length;

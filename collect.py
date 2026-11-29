@@ -180,6 +180,13 @@ def ad_keywords(videos, previous):
 
 # ---------------- Brand watch (competitor creative library) ----------------
 BRANDS = ["메디큐브", "달바", "토리든", "아누아", "라운드랩", "닥터지", "에스트라", "클리오", "롬앤", "마녀공장"]
+BRAND_EN = {"메디큐브": "medicube", "달바": "d'Alba", "토리든": "Torriden", "아누아": "ANUA", "라운드랩": "ROUND LAB",
+            "닥터지": "Dr.G", "에스트라": "AESTURA", "클리오": "CLIO", "롬앤": "rom&nd", "마녀공장": "ma:nyo"}
+
+
+def is_brand_channel(b, channel):
+    c = channel.lower().replace(" ", "")
+    return b in channel or BRAND_EN.get(b, b).lower().replace(" ", "") in c
 
 
 def collect_brands(key):
@@ -190,12 +197,18 @@ def collect_brands(key):
         vids = yt_videos(key, ids)
         # Keep real ads only: short ads that mention the brand, or anything from the brand's own channel.
         mine = [v for v in vids.values()
-                if (v["type"] == "ad" and b in v["title"]) or b in v["channel"]]
+                if (v["type"] == "ad" and b in v["title"]) or is_brand_channel(b, v["channel"])]
         for v in mine:
             v["like_rate"] = round(v["likes"] / v["views"] * 100, 4) if v["likes"] is not None and v["views"] else None
         mine.sort(key=lambda v: -v["views"])
         # Official channel = the channel named after the brand (used for its logo).
-        official = next((v["channel_id"] for v in vids.values() if b in v["channel"] and v.get("channel_id")), None)
+        official = next((v["channel_id"] for v in vids.values() if is_brand_channel(b, v["channel"]) and v.get("channel_id")), None)
+        if not official:
+            q = urllib.parse.urlencode({"part": "snippet", "type": "channel", "q": BRAND_EN.get(b, b), "maxResults": 5, "key": key})
+            for it in get_json("https://www.googleapis.com/youtube/v3/search?" + q).get("items", []):
+                if is_brand_channel(b, it["snippet"].get("channelTitle", "")):
+                    official = it["id"]["channelId"]
+                    break
         out.append({"brand": b, "count": len(mine), "views": sum(v["views"] for v in mine),
                     "channel_id": official, "videos": mine[:8]})
     ids = [b["channel_id"] for b in out if b["channel_id"]]
