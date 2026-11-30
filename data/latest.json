@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29 17:58 KST",
- "previous": null,
+ "updated": "2026-11-30 12:01 KST",
+ "previous": "2026-11-29",
  "videos": [
   {
    "id": "QZNb5L0n1mY",
@@ -9,8 +9,8 @@
    "channel_id": "UCFkAwpvztBaAEzwyDimpDiA",
    "published": "2026-10-31",
    "seconds": 55,
-   "views": 3594581,
-   "likes": 5417,
+   "views": 3723775,
+   "likes": 5468,
    "type": "ad",
    "tags": [
     "성분·기술",
@@ -25,9 +25,9 @@
     "탄력",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.1507,
+   "views_gain": 129194,
+   "likes_gain": 51,
+   "like_rate": 0.1468,
    "new_this_week": false
   },
   {
@@ -37,7 +37,7 @@
    "channel_id": "UCOHx-fs3kdDLSP6_TMtP0xA",
    "published": "2026-09-23",
    "seconds": 21,
-   "views": 3259832,
+   "views": 3259836,
    "likes": 1291,
    "type": "ad",
    "tags": [
@@ -49,8 +49,8 @@
    "words": [
     "모공"
    ],
-   "views_gain": null,
-   "likes_gain": null,
+   "views_gain": 4,
+   "likes_gain": 0,
    "like_rate": 0.0396,
    "new_this_week": false
   },
@@ -61,8 +61,8 @@
    "channel_id": "UCZu1tJREedE5qR66BSBj5WQ",
    "published": "2026-10-06",
    "seconds": 57,
-   "views": 2568788,
-   "likes": 1017,
+   "views": 2629165,
+   "likes": 1027,
    "type": "ad",
    "tags": [
     "스타 모델"
@@ -71,9 +71,9 @@
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.0396,
+   "views_gain": 60377,
+   "likes_gain": 10,
+   "like_rate": 0.0391,
    "new_this_week": false
   },
   {
@@ -83,8 +83,8 @@
    "channel_id": "UCEZVKV0mCLuR83k7A9NyINg",
    "published": "2026-09-10",
    "seconds": 64,
-   "views": 2509643,
-   "likes": 1417,
+   "views": 2549699,
+   "likes": 1427,
    "type": "ad",
    "tags": [
     "제형·무드"
@@ -96,9 +96,9 @@
    "words": [
     "모공"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.0565,
+   "views_gain": 40056,
+   "likes_gain": 10,
+   "like_rate": 0.056,
    "new_this_week": false
   },
   {
@@ -108,8 +108,8 @@
    "channel_id": "UCNYE6N9YZmsUyReBLzE9x9Q",
    "published": "2026-09-04",
    "seconds": 72,
-   "views": 2062648,
-   "likes": 26573,
+   "views": 2063341,
+   "likes": 26575,
    "type": "ad",
    "tags": [
     "혜택·세일"
@@ -118,9 +118,9 @@
    "words": [
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.2883,
+   "views_gain": 693,
+   "likes_gain": 2,
+   "like_rate": 1.288,
    "new_this_week": false
   },
   {
@@ -130,8 +130,8 @@
    "channel_id": "UCornbojb16_UVf74QxgMVTg",
    "published": "2026-10-01",
    "seconds": 30,
-   "views": 1985689,
-   "likes": 8092,
+   "views": 1990351,
+   "likes": 8094,
    "type": "ad",
    "tags": [
     "제약·더마",
@@ -144,9 +144,9 @@
    "words": [
     "세라마이드"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.4075,
+   "views_gain": 4662,
+   "likes_gain": 2,
+   "like_rate": 0.4067,
    "new_this_week": false
   },
   {
@@ -156,8 +156,8 @@
    "channel_id": "UCuQe2i7pxPequLYKXBrPlMA",
    "published": "2026-10-01",
    "seconds": 799,
-   "views": 1983283,
-   "likes": 7245,
+   "views": 1983758,
+   "likes": 7246,
    "type": "creator",
    "tags": [],
    "product": [
@@ -165,8 +165,8 @@
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
+   "views_gain": 475,
+   "likes_gain": 1,
    "like_rate": 0.3653,
    "new_this_week": false
   },
@@ -177,8 +177,8 @@
    "channel_id": "UC8vfZm3pm-8nyua8CGkzMzg",
    "published": "2026-09-08",
    "seconds": 1097,
-   "views": 1478420,
-   "likes": 6255,
+   "views": 1479844,
+   "likes": 6263,
    "type": "creator",
    "tags": [
     "성분·기술"
@@ -198,9 +198,9 @@
     "쿨링",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.4231,
+   "views_gain": 1424,
+   "likes_gain": 8,
+   "like_rate": 0.4232,
    "new_this_week": false
   },
   {
@@ -210,7 +210,7 @@
    "channel_id": "UCm6pfuQaqTKokC6Mmx8sf8A",
    "published": "2026-09-12",
    "seconds": 31,
-   "views": 1471766,
+   "views": 1471861,
    "likes": 4033,
    "type": "ad",
    "tags": [],
@@ -218,8 +218,8 @@
     "베이스"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
+   "views_gain": 95,
+   "likes_gain": 0,
    "like_rate": 0.274,
    "new_this_week": false
   },
@@ -230,7 +230,7 @@
    "channel_id": "UCjMQS8jRLdVfSU9oJhVr1EA",
    "published": "2026-09-04",
    "seconds": 15,
-   "views": 1426571,
+   "views": 1426575,
    "likes": 69,
    "type": "ad",
    "tags": [
@@ -240,8 +240,8 @@
    "words": [
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
+   "views_gain": 4,
+   "likes_gain": 0,
    "like_rate": 0.0048,
    "new_this_week": false
   },
@@ -252,8 +252,8 @@
    "channel_id": "UCSTWvkyl1Dr46jYR2IkxBRw",
    "published": "2026-10-18",
    "seconds": 35,
-   "views": 735843,
-   "likes": 124,
+   "views": 757611,
+   "likes": 125,
    "type": "ad",
    "tags": [
     "혜택·세일"
@@ -262,30 +262,9 @@
     "립·색조"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.0169,
-   "new_this_week": false
-  },
-  {
-   "id": "fI334a3ObcQ",
-   "title": "어뮤즈 누세럼 쿠션을 샀더니..🪽",
-   "channel": "서채아",
-   "channel_id": "UCyU7FQ78KvOKm0IE31sZmgw",
-   "published": "2026-10-05",
-   "seconds": 49,
-   "views": 698505,
-   "likes": 7457,
-   "type": "ad",
-   "tags": [],
-   "product": [
-    "베이스",
-    "스킨케어"
-   ],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.0676,
+   "views_gain": 21768,
+   "likes_gain": 1,
+   "like_rate": 0.0165,
    "new_this_week": false
   },
   {
@@ -295,8 +274,8 @@
    "channel_id": "UCPkgjWwYOiMKqNJpwdA8lPA",
    "published": "2026-09-01",
    "seconds": 1114,
-   "views": 635943,
-   "likes": 2636,
+   "views": 639631,
+   "likes": 2645,
    "type": "creator",
    "tags": [
     "제형·무드",
@@ -308,9 +287,9 @@
    "words": [
     "물광"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.4145,
+   "views_gain": 3688,
+   "likes_gain": 9,
+   "like_rate": 0.4135,
    "new_this_week": false
   },
   {
@@ -320,8 +299,8 @@
    "channel_id": "UCeuDXPTV54EIM1G8ZOzZBrQ",
    "published": "2026-09-14",
    "seconds": 874,
-   "views": 611818,
-   "likes": 3428,
+   "views": 612849,
+   "likes": 3430,
    "type": "creator",
    "tags": [
     "제약·더마"
@@ -331,9 +310,9 @@
     "베이스"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.5603,
+   "views_gain": 1031,
+   "likes_gain": 2,
+   "like_rate": 0.5597,
    "new_this_week": false
   },
   {
@@ -343,7 +322,7 @@
    "channel_id": "UCHA8L4tTkZon7VHF6vnS9fQ",
    "published": "2026-09-02",
    "seconds": 53,
-   "views": 554025,
+   "views": 554027,
    "likes": 175,
    "type": "ad",
    "tags": [
@@ -354,9 +333,56 @@
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
+   "views_gain": 2,
+   "likes_gain": 0,
    "like_rate": 0.0316,
+   "new_this_week": false
+  },
+  {
+   "id": "9_Yo8bP__TQ",
+   "title": "인스타 광고템 내돈내산 솔직후기‼️ 추천템 vs 후회템 3탄 #메이크업",
+   "channel": "겸다미",
+   "channel_id": "UCn_b_mrrhtMGhiLZLCzF7rQ",
+   "published": "2026-11-05",
+   "seconds": 107,
+   "views": 536571,
+   "likes": 9009,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [
+    "립·색조",
+    "스킨케어"
+   ],
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": 8372,
+   "likes_gain": 83,
+   "like_rate": 1.679,
+   "new_this_week": false
+  },
+  {
+   "id": "GVJAlYW2Lr8",
+   "title": "(광고❌) 올리브영 초콜릿 블프 때 다 털어서 먹어봤습니다 | TOP5",
+   "channel": "아누누",
+   "channel_id": "UCnLeqvS4Rdbl8Mv-AjEWH_w",
+   "published": "2026-11-05",
+   "seconds": 788,
+   "views": 534351,
+   "likes": 2319,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [],
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": 3600,
+   "likes_gain": 10,
+   "like_rate": 0.434,
    "new_this_week": false
   },
   {
@@ -376,56 +402,9 @@
    "words": [
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
+   "views_gain": 0,
+   "likes_gain": 0,
    "like_rate": 0.4253,
-   "new_this_week": false
-  },
-  {
-   "id": "GVJAlYW2Lr8",
-   "title": "(광고❌) 올리브영 초콜릿 블프 때 다 털어서 먹어봤습니다 | TOP5",
-   "channel": "아누누",
-   "channel_id": "UCnLeqvS4Rdbl8Mv-AjEWH_w",
-   "published": "2026-11-05",
-   "seconds": 788,
-   "views": 530751,
-   "likes": 2309,
-   "type": "creator",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [],
-   "words": [
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.435,
-   "new_this_week": false
-  },
-  {
-   "id": "9_Yo8bP__TQ",
-   "title": "인스타 광고템 내돈내산 솔직후기‼️ 추천템 vs 후회템 3탄 #메이크업",
-   "channel": "겸다미",
-   "channel_id": "UCn_b_mrrhtMGhiLZLCzF7rQ",
-   "published": "2026-11-05",
-   "seconds": 107,
-   "views": 528199,
-   "likes": 8926,
-   "type": "creator",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [
-    "립·색조",
-    "스킨케어"
-   ],
-   "words": [
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.6899,
    "new_this_week": false
   },
   {
@@ -435,8 +414,8 @@
    "channel_id": "UCrYNYrJ9hysbd2DiqqYqU9g",
    "published": "2026-09-02",
    "seconds": 44,
-   "views": 487034,
-   "likes": 1579,
+   "views": 505916,
+   "likes": 1658,
    "type": "ad",
    "tags": [
     "제약·더마"
@@ -447,9 +426,9 @@
    "words": [
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.3242,
+   "views_gain": 18882,
+   "likes_gain": 79,
+   "like_rate": 0.3277,
    "new_this_week": false
   },
   {
@@ -459,8 +438,8 @@
    "channel_id": "UCGbRYhxhgxau3h92-SiEuxA",
    "published": "2026-09-27",
    "seconds": 92,
-   "views": 450911,
-   "likes": 5076,
+   "views": 451679,
+   "likes": 5085,
    "type": "creator",
    "tags": [
     "혜택·세일"
@@ -472,9 +451,9 @@
    "words": [
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.1257,
+   "views_gain": 768,
+   "likes_gain": 9,
+   "like_rate": 1.1258,
    "new_this_week": false
   },
   {
@@ -484,8 +463,8 @@
    "channel_id": "UCpSa5CzQedAxXFGfmeeFdIw",
    "published": "2026-10-05",
    "seconds": 134,
-   "views": 443840,
-   "likes": 8823,
+   "views": 444722,
+   "likes": 8829,
    "type": "creator",
    "tags": [
     "혜택·세일"
@@ -496,156 +475,9 @@
    "words": [
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.9879,
-   "new_this_week": false
-  },
-  {
-   "id": "5iGC0WzgixM",
-   "title": "(광고) 아이엠 그라운드 외출준비 시작⭐️•Daily소현 #16년생 #학생브이로그 #minivlog #fyp",
-   "channel": "Daily소현",
-   "channel_id": "UCqhdXqj-fa3W8yYwXGg6-zA",
-   "published": "2026-09-02",
-   "seconds": 44,
-   "views": 422768,
-   "likes": 6133,
-   "type": "ad",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [],
-   "words": [
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.4507,
-   "new_this_week": false
-  },
-  {
-   "id": "3FJwv-Jm6ic",
-   "title": "다이소 야르렁한 신상깡‼️ [광고]",
-   "channel": "뷰돈나",
-   "channel_id": "UC7tJ_OL3Qtw1GVjeHHN4mjA",
-   "published": "2026-09-07",
-   "seconds": 54,
-   "views": 387818,
-   "likes": 6008,
-   "type": "ad",
-   "tags": [
-    "성분·기술",
-    "제형·무드"
-   ],
-   "product": [
-    "립·색조"
-   ],
-   "words": [
-    "세라마이드",
-    "나이아신",
-    "글로우",
-    "쿨링"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.5492,
-   "new_this_week": false
-  },
-  {
-   "id": "LbCZkus665M",
-   "title": "광고❌ 화장품 개발자가 작정하고 깐 장벽크림 8종 팩폭 (좁쌀, 유분감, 장벽개선 효과, 성분, 화장 궁합)",
-   "channel": "스칼렛 언니",
-   "channel_id": "UCR8th9vv4cSnfoY-Gx5hnbA",
-   "published": "2026-10-05",
-   "seconds": 797,
-   "views": 386386,
-   "likes": 3095,
-   "type": "creator",
-   "tags": [
-    "성분·기술",
-    "제형·무드"
-   ],
-   "product": [
-    "스킨케어"
-   ],
-   "words": [
-    "세라마이드",
-    "시카",
-    "수분",
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.801,
-   "new_this_week": false
-  },
-  {
-   "id": "TKaorS_N3Io",
-   "title": "화장 잘 먹는 하지원 스킨케어 루틴 궁금하지 않나요?",
-   "channel": "만세템",
-   "channel_id": "UCJP3RQ7l7AF72W4fpFVCSXA",
-   "published": "2026-11-05",
-   "seconds": 22,
-   "views": 372491,
-   "likes": 614,
-   "type": "ad",
-   "tags": [
-    "제형·무드"
-   ],
-   "product": [
-    "스킨케어"
-   ],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.1648,
-   "new_this_week": false
-  },
-  {
-   "id": "P3ho0atBiUY",
-   "title": "비싼 화장품 끊고 찾은 인생앰플",
-   "channel": "트렌드바구니",
-   "channel_id": "UCSEjzQoMvHMp-6cXiXGpyWw",
-   "published": "2026-10-09",
-   "seconds": 30,
-   "views": 369389,
-   "likes": 1810,
-   "type": "ad",
-   "tags": [],
-   "product": [
-    "베이스",
-    "스킨케어"
-   ],
-   "words": [
-    "수분",
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.49,
-   "new_this_week": false
-  },
-  {
-   "id": "ol_J4uw3P6A",
-   "title": "(광고❌) 이거 알면 피부과 망해요...😭ㅣ피부과 전문의가 매일 쓰고 효과 본 재생크림 추천",
-   "channel": "박지윤의 피부 설명서",
-   "channel_id": "UCKAwUq0rYJ7JVkwK-XWADnQ",
-   "published": "2026-10-15",
-   "seconds": 629,
-   "views": 367140,
-   "likes": 2162,
-   "type": "creator",
-   "tags": [
-    "제약·더마"
-   ],
-   "product": [
-    "립·색조",
-    "스킨케어"
-   ],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.5889,
+   "views_gain": 882,
+   "likes_gain": 6,
+   "like_rate": 1.9853,
    "new_this_week": false
   },
   {
@@ -655,8 +487,8 @@
    "channel_id": "UCnFFOjljp1_sacTz7PfIIyg",
    "published": "2026-11-27",
    "seconds": 1262,
-   "views": 350774,
-   "likes": 2849,
+   "views": 442279,
+   "likes": 3248,
    "type": "creator",
    "tags": [
     "성분·기술",
@@ -671,10 +503,182 @@
     "수분",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.8122,
+   "views_gain": 91505,
+   "likes_gain": 399,
+   "like_rate": 0.7344,
    "new_this_week": true
+  },
+  {
+   "id": "5iGC0WzgixM",
+   "title": "(광고) 아이엠 그라운드 외출준비 시작⭐️•Daily소현 #16년생 #학생브이로그 #minivlog #fyp",
+   "channel": "Daily소현",
+   "channel_id": "UCqhdXqj-fa3W8yYwXGg6-zA",
+   "published": "2026-09-02",
+   "seconds": 44,
+   "views": 422949,
+   "likes": 6135,
+   "type": "ad",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [],
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": 181,
+   "likes_gain": 2,
+   "like_rate": 1.4505,
+   "new_this_week": false
+  },
+  {
+   "id": "c7jhTjEvLj4",
+   "title": "극락조합 초간단 맥주안주",
+   "channel": "푸디젠 Foodie Jen",
+   "channel_id": "UClrOEuBPOU5Gg60dJ_49M-g",
+   "published": "2026-11-28",
+   "seconds": 60,
+   "views": 416356,
+   "likes": 5169,
+   "type": "ad",
+   "tags": [
+    "성분·기술",
+    "혜택·세일"
+   ],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [
+    "PDRN"
+   ],
+   "views_gain": 154389,
+   "likes_gain": 1193,
+   "like_rate": 1.2415,
+   "new_this_week": true
+  },
+  {
+   "id": "3FJwv-Jm6ic",
+   "title": "다이소 야르렁한 신상깡‼️ [광고]",
+   "channel": "뷰돈나",
+   "channel_id": "UC7tJ_OL3Qtw1GVjeHHN4mjA",
+   "published": "2026-09-07",
+   "seconds": 54,
+   "views": 387829,
+   "likes": 6006,
+   "type": "ad",
+   "tags": [
+    "성분·기술",
+    "제형·무드"
+   ],
+   "product": [
+    "립·색조"
+   ],
+   "words": [
+    "세라마이드",
+    "나이아신",
+    "글로우",
+    "쿨링"
+   ],
+   "views_gain": 11,
+   "likes_gain": -2,
+   "like_rate": 1.5486,
+   "new_this_week": false
+  },
+  {
+   "id": "LbCZkus665M",
+   "title": "광고❌ 화장품 개발자가 작정하고 깐 장벽크림 8종 팩폭 (좁쌀, 유분감, 장벽개선 효과, 성분, 화장 궁합)",
+   "channel": "스칼렛 언니",
+   "channel_id": "UCR8th9vv4cSnfoY-Gx5hnbA",
+   "published": "2026-10-05",
+   "seconds": 797,
+   "views": 387252,
+   "likes": 3100,
+   "type": "creator",
+   "tags": [
+    "성분·기술",
+    "제형·무드"
+   ],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [
+    "세라마이드",
+    "시카",
+    "수분",
+    "올리브영"
+   ],
+   "views_gain": 866,
+   "likes_gain": 5,
+   "like_rate": 0.8005,
+   "new_this_week": false
+  },
+  {
+   "id": "TKaorS_N3Io",
+   "title": "화장 잘 먹는 하지원 스킨케어 루틴 궁금하지 않나요?",
+   "channel": "만세템",
+   "channel_id": "UCJP3RQ7l7AF72W4fpFVCSXA",
+   "published": "2026-11-05",
+   "seconds": 22,
+   "views": 379132,
+   "likes": 619,
+   "type": "ad",
+   "tags": [
+    "제형·무드"
+   ],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [],
+   "views_gain": 6641,
+   "likes_gain": 5,
+   "like_rate": 0.1633,
+   "new_this_week": false
+  },
+  {
+   "id": "P3ho0atBiUY",
+   "title": "비싼 화장품 끊고 찾은 인생앰플",
+   "channel": "트렌드바구니",
+   "channel_id": "UCSEjzQoMvHMp-6cXiXGpyWw",
+   "published": "2026-10-09",
+   "seconds": 30,
+   "views": 371174,
+   "likes": 1815,
+   "type": "ad",
+   "tags": [],
+   "product": [
+    "베이스",
+    "스킨케어"
+   ],
+   "words": [
+    "수분",
+    "올리브영"
+   ],
+   "views_gain": 1785,
+   "likes_gain": 5,
+   "like_rate": 0.489,
+   "new_this_week": false
+  },
+  {
+   "id": "ol_J4uw3P6A",
+   "title": "(광고❌) 이거 알면 피부과 망해요...😭ㅣ피부과 전문의가 매일 쓰고 효과 본 재생크림 추천",
+   "channel": "박지윤의 피부 설명서",
+   "channel_id": "UCKAwUq0rYJ7JVkwK-XWADnQ",
+   "published": "2026-10-15",
+   "seconds": 629,
+   "views": 368798,
+   "likes": 2170,
+   "type": "creator",
+   "tags": [
+    "제약·더마"
+   ],
+   "product": [
+    "립·색조",
+    "스킨케어"
+   ],
+   "words": [],
+   "views_gain": 1658,
+   "likes_gain": 8,
+   "like_rate": 0.5884,
+   "new_this_week": false
   },
   {
    "id": "9iaqCyeAndk",
@@ -683,8 +687,8 @@
    "channel_id": "UCYdYEVp2t0zD5xJu0hKWAgw",
    "published": "2026-10-02",
    "seconds": 653,
-   "views": 346793,
-   "likes": 3816,
+   "views": 347547,
+   "likes": 3823,
    "type": "creator",
    "tags": [
     "제약·더마",
@@ -697,9 +701,9 @@
     "시카",
     "모공"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.1004,
+   "views_gain": 754,
+   "likes_gain": 7,
+   "like_rate": 1.1,
    "new_this_week": false
   },
   {
@@ -709,7 +713,7 @@
    "channel_id": "UCimq5GQ-7Cg9VmV0q0KOY3A",
    "published": "2026-09-03",
    "seconds": 627,
-   "views": 346324,
+   "views": 346342,
    "likes": 1011,
    "type": "creator",
    "tags": [
@@ -719,8 +723,8 @@
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
+   "views_gain": 18,
+   "likes_gain": 0,
    "like_rate": 0.2919,
    "new_this_week": false
   },
@@ -731,8 +735,8 @@
    "channel_id": "UCZWZQb5mUhRI9TptVwMLxng",
    "published": "2026-09-22",
    "seconds": 27,
-   "views": 342953,
-   "likes": 4941,
+   "views": 344106,
+   "likes": 4953,
    "type": "ad",
    "tags": [
     "성분·기술",
@@ -744,9 +748,9 @@
    "words": [
     "PDRN"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.4407,
+   "views_gain": 1153,
+   "likes_gain": 12,
+   "like_rate": 1.4394,
    "new_this_week": false
   },
   {
@@ -756,17 +760,17 @@
    "channel_id": "UCURnLWTrLZVv_KiVaeZakog",
    "published": "2026-09-02",
    "seconds": 48,
-   "views": 317968,
-   "likes": 9014,
+   "views": 318564,
+   "likes": 9022,
    "type": "creator",
    "tags": [
     "혜택·세일"
    ],
    "product": [],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.8349,
+   "views_gain": 596,
+   "likes_gain": 8,
+   "like_rate": 2.8321,
    "new_this_week": false
   },
   {
@@ -776,7 +780,7 @@
    "channel_id": "UCYUUPZ6nD_OHpVfViJwRFDA",
    "published": "2026-09-18",
    "seconds": 35,
-   "views": 296441,
+   "views": 296853,
    "likes": 4944,
    "type": "ad",
    "tags": [],
@@ -785,9 +789,9 @@
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.6678,
+   "views_gain": 412,
+   "likes_gain": 0,
+   "like_rate": 1.6655,
    "new_this_week": false
   },
   {
@@ -797,7 +801,7 @@
    "channel_id": "UC9ou1I80IWOxdJiNYLueQcg",
    "published": "2026-09-06",
    "seconds": 37,
-   "views": 284945,
+   "views": 285005,
    "likes": 3403,
    "type": "ad",
    "tags": [],
@@ -806,9 +810,9 @@
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.1943,
+   "views_gain": 60,
+   "likes_gain": 0,
+   "like_rate": 1.194,
    "new_this_week": false
   },
   {
@@ -818,8 +822,8 @@
    "channel_id": "UCqhdXqj-fa3W8yYwXGg6-zA",
    "published": "2026-10-27",
    "seconds": 47,
-   "views": 279866,
-   "likes": 6085,
+   "views": 281272,
+   "likes": 6092,
    "type": "ad",
    "tags": [
     "성분·기술",
@@ -832,9 +836,9 @@
     "시카",
     "진정"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.1743,
+   "views_gain": 1406,
+   "likes_gain": 7,
+   "like_rate": 2.1659,
    "new_this_week": false
   },
   {
@@ -844,7 +848,7 @@
    "channel_id": "UC0-yyrDjTJ1YFzmV12vEp0Q",
    "published": "2026-09-29",
    "seconds": 62,
-   "views": 277366,
+   "views": 277666,
    "likes": 2565,
    "type": "ad",
    "tags": [],
@@ -852,9 +856,9 @@
     "베이스"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.9248,
+   "views_gain": 300,
+   "likes_gain": 0,
+   "like_rate": 0.9238,
    "new_this_week": false
   },
   {
@@ -864,8 +868,8 @@
    "channel_id": "UCtCjKDmBCT7Docc9ajaxl-g",
    "published": "2026-09-22",
    "seconds": 36,
-   "views": 272879,
-   "likes": 2858,
+   "views": 273299,
+   "likes": 2860,
    "type": "creator",
    "tags": [
     "제형·무드"
@@ -878,9 +882,9 @@
     "글로우",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.0474,
+   "views_gain": 420,
+   "likes_gain": 2,
+   "like_rate": 1.0465,
    "new_this_week": false
   },
   {
@@ -890,7 +894,7 @@
    "channel_id": "UCn_b_mrrhtMGhiLZLCzF7rQ",
    "published": "2026-10-14",
    "seconds": 136,
-   "views": 265451,
+   "views": 265634,
    "likes": 4385,
    "type": "creator",
    "tags": [],
@@ -900,74 +904,9 @@
    "words": [
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.6519,
-   "new_this_week": false
-  },
-  {
-   "id": "c7jhTjEvLj4",
-   "title": "극락조합 초간단 맥주안주",
-   "channel": "푸디젠 Foodie Jen",
-   "channel_id": "UClrOEuBPOU5Gg60dJ_49M-g",
-   "published": "2026-11-28",
-   "seconds": 60,
-   "views": 261967,
-   "likes": 3976,
-   "type": "ad",
-   "tags": [
-    "성분·기술",
-    "혜택·세일"
-   ],
-   "product": [
-    "스킨케어"
-   ],
-   "words": [
-    "PDRN"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.5177,
-   "new_this_week": true
-  },
-  {
-   "id": "vGvlj0GPo6w",
-   "title": "광고없는 찐 추천템",
-   "channel": "하나둘세민 SEMIN",
-   "channel_id": "UCr3rS9bIcUVSwnoCjV7yLPQ",
-   "published": "2026-09-01",
-   "seconds": 174,
-   "views": 261245,
-   "likes": 7753,
-   "type": "creator",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.9677,
-   "new_this_week": false
-  },
-  {
-   "id": "ocn2DcsZTc4",
-   "title": "광고❌ 이거 안 보고 장벽크림 샀다가 후회 금지! #올영#장벽크림",
-   "channel": "스칼렛 언니",
-   "channel_id": "UCR8th9vv4cSnfoY-Gx5hnbA",
-   "published": "2026-10-17",
-   "seconds": 103,
-   "views": 256058,
-   "likes": 4133,
-   "type": "creator",
-   "tags": [],
-   "product": [
-    "스킨케어"
-   ],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.6141,
+   "views_gain": 183,
+   "likes_gain": 0,
+   "like_rate": 1.6508,
    "new_this_week": false
   },
   {
@@ -977,17 +916,57 @@
    "channel_id": "UCH4HTeEMlL_QuuLYeMEi8vA",
    "published": "2026-11-07",
    "seconds": 54,
-   "views": 255230,
-   "likes": 1202,
+   "views": 264401,
+   "likes": 1217,
    "type": "ad",
    "tags": [],
    "product": [
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.4709,
+   "views_gain": 9171,
+   "likes_gain": 15,
+   "like_rate": 0.4603,
+   "new_this_week": false
+  },
+  {
+   "id": "vGvlj0GPo6w",
+   "title": "광고없는 찐 추천템",
+   "channel": "하나둘세민 SEMIN",
+   "channel_id": "UCr3rS9bIcUVSwnoCjV7yLPQ",
+   "published": "2026-09-01",
+   "seconds": 174,
+   "views": 261434,
+   "likes": 7757,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [],
+   "words": [],
+   "views_gain": 189,
+   "likes_gain": 4,
+   "like_rate": 2.9671,
+   "new_this_week": false
+  },
+  {
+   "id": "ocn2DcsZTc4",
+   "title": "광고❌ 이거 안 보고 장벽크림 샀다가 후회 금지! #올영#장벽크림",
+   "channel": "스칼렛 언니",
+   "channel_id": "UCR8th9vv4cSnfoY-Gx5hnbA",
+   "published": "2026-10-17",
+   "seconds": 103,
+   "views": 257767,
+   "likes": 4141,
+   "type": "creator",
+   "tags": [],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [],
+   "views_gain": 1709,
+   "likes_gain": 8,
+   "like_rate": 1.6065,
    "new_this_week": false
   },
   {
@@ -997,17 +976,17 @@
    "channel_id": "UCVuxljGhpSkXztzk8X6vlMQ",
    "published": "2026-10-15",
    "seconds": 66,
-   "views": 250810,
-   "likes": 3038,
+   "views": 250916,
+   "likes": 3040,
    "type": "creator",
    "tags": [],
    "product": [
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.2113,
+   "views_gain": 106,
+   "likes_gain": 2,
+   "like_rate": 1.2116,
    "new_this_week": false
   },
   {
@@ -1017,8 +996,8 @@
    "channel_id": "UCSx-2fuyotB8WA8KytyhACg",
    "published": "2026-10-30",
    "seconds": 523,
-   "views": 247017,
-   "likes": 2399,
+   "views": 249729,
+   "likes": 2424,
    "type": "creator",
    "tags": [
     "제약·더마"
@@ -1028,9 +1007,9 @@
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.9712,
+   "views_gain": 2712,
+   "likes_gain": 25,
+   "like_rate": 0.9707,
    "new_this_week": false
   },
   {
@@ -1040,8 +1019,8 @@
    "channel_id": "UC_1ETgrcrLjHOP0YJmkWLVQ",
    "published": "2026-10-30",
    "seconds": 1338,
-   "views": 246751,
-   "likes": 2221,
+   "views": 247911,
+   "likes": 2235,
    "type": "creator",
    "tags": [
     "성분·기술"
@@ -1057,9 +1036,9 @@
     "모공",
     "수분"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.9001,
+   "views_gain": 1160,
+   "likes_gain": 14,
+   "like_rate": 0.9015,
    "new_this_week": false
   },
   {
@@ -1069,8 +1048,8 @@
    "channel_id": "UCmf_Xgbqr0WnQsUOJXWXLLA",
    "published": "2026-09-23",
    "seconds": 25,
-   "views": 244345,
-   "likes": 2860,
+   "views": 245210,
+   "likes": 2863,
    "type": "ad",
    "tags": [
     "스타 모델"
@@ -1079,10 +1058,42 @@
     "베이스"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.1705,
+   "views_gain": 865,
+   "likes_gain": 3,
+   "like_rate": 1.1676,
    "new_this_week": false
+  },
+  {
+   "id": "pxpl-RfNOL8",
+   "title": "❨광고❌❩ 🫒올해 마지막 올영세일, 셀프 산타 하라는 계시다..🎅🏻 | 종류별 추천템 31개❕올리브영 GOLD 등급의 겨울나기 필수템☃️",
+   "channel": "지냐 Jinyaa",
+   "channel_id": "UCRiIf6rt91BVfZVtURRXlOw",
+   "published": "2026-11-28",
+   "seconds": 2121,
+   "views": 225099,
+   "likes": 2312,
+   "type": "creator",
+   "tags": [
+    "성분·기술",
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "베이스",
+    "립·색조"
+   ],
+   "words": [
+    "펩타이드",
+    "어성초",
+    "글로우",
+    "진정",
+    "수분",
+    "올리브영"
+   ],
+   "views_gain": 54577,
+   "likes_gain": 275,
+   "like_rate": 1.0271,
+   "new_this_week": true
   },
   {
    "id": "4uHchz7vzxk",
@@ -1091,8 +1102,8 @@
    "channel_id": "UCB31aGWC8ToRsIwfwxREgdg",
    "published": "2026-10-06",
    "seconds": 1170,
-   "views": 215754,
-   "likes": 1160,
+   "views": 216964,
+   "likes": 1162,
    "type": "creator",
    "tags": [
     "제약·더마",
@@ -1108,47 +1119,9 @@
     "비타민",
     "수분"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.5376,
-   "new_this_week": false
-  },
-  {
-   "id": "n4atUirUbwc",
-   "title": "다이소에서 보이면 꼭 사야하는 인생템 모음🥵",
-   "channel": "로빗 lobit🐰🫧",
-   "channel_id": "UCYxuoueMuR3f80RU_ua4TXA",
-   "published": "2026-10-03",
-   "seconds": 24,
-   "views": 204638,
-   "likes": 2709,
-   "type": "ad",
-   "tags": [],
-   "product": [],
-   "words": [
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.3238,
-   "new_this_week": false
-  },
-  {
-   "id": "thJjcQBzTQs",
-   "title": "리즈가 하던 광고 뺐어간(?) 화장품 아저씨 성시경 [더 시즌즈-성시경의 고막남친] | KBS 방송",
-   "channel": "KBS Kpop",
-   "channel_id": "UCeLPm9yH_a_QH8n6445G-Ow",
-   "published": "2026-10-26",
-   "seconds": 36,
-   "views": 203342,
-   "likes": 1353,
-   "type": "ad",
-   "tags": [],
-   "product": [],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.6654,
+   "views_gain": 1210,
+   "likes_gain": 2,
+   "like_rate": 0.5356,
    "new_this_week": false
   },
   {
@@ -1158,17 +1131,55 @@
    "channel_id": "UCmzs-rXnRKVPY69kcKMeMDw",
    "published": "2026-11-10",
    "seconds": 28,
-   "views": 199724,
-   "likes": 5033,
+   "views": 208623,
+   "likes": 5162,
    "type": "ad",
    "tags": [],
    "product": [
     "립·색조"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.52,
+   "views_gain": 8899,
+   "likes_gain": 129,
+   "like_rate": 2.4743,
+   "new_this_week": false
+  },
+  {
+   "id": "n4atUirUbwc",
+   "title": "다이소에서 보이면 꼭 사야하는 인생템 모음🥵",
+   "channel": "로빗 lobit🐰🫧",
+   "channel_id": "UCYxuoueMuR3f80RU_ua4TXA",
+   "published": "2026-10-03",
+   "seconds": 24,
+   "views": 205192,
+   "likes": 2709,
+   "type": "ad",
+   "tags": [],
+   "product": [],
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": 554,
+   "likes_gain": 0,
+   "like_rate": 1.3202,
+   "new_this_week": false
+  },
+  {
+   "id": "thJjcQBzTQs",
+   "title": "리즈가 하던 광고 뺐어간(?) 화장품 아저씨 성시경 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+   "channel": "KBS Kpop",
+   "channel_id": "UCeLPm9yH_a_QH8n6445G-Ow",
+   "published": "2026-10-26",
+   "seconds": 36,
+   "views": 203513,
+   "likes": 1354,
+   "type": "ad",
+   "tags": [],
+   "product": [],
+   "words": [],
+   "views_gain": 171,
+   "likes_gain": 1,
+   "like_rate": 0.6653,
    "new_this_week": false
   },
   {
@@ -1178,8 +1189,8 @@
    "channel_id": "UCq9rEfDstNknA22wc8PrykQ",
    "published": "2026-09-14",
    "seconds": 77,
-   "views": 198468,
-   "likes": 11820,
+   "views": 198554,
+   "likes": 11827,
    "type": "creator",
    "tags": [
     "제형·무드"
@@ -1190,9 +1201,9 @@
    "words": [
     "글로우"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 5.9556,
+   "views_gain": 86,
+   "likes_gain": 7,
+   "like_rate": 5.9566,
    "new_this_week": false
   },
   {
@@ -1202,8 +1213,8 @@
    "channel_id": "UCK3L6x0ZGU-2cfTDMLnmUyw",
    "published": "2026-10-06",
    "seconds": 33,
-   "views": 191953,
-   "likes": 3602,
+   "views": 192931,
+   "likes": 3605,
    "type": "creator",
    "tags": [],
    "product": [
@@ -1212,9 +1223,9 @@
    "words": [
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.8765,
+   "views_gain": 978,
+   "likes_gain": 3,
+   "like_rate": 1.8685,
    "new_this_week": false
   },
   {
@@ -1224,8 +1235,8 @@
    "channel_id": "UCK3L6x0ZGU-2cfTDMLnmUyw",
    "published": "2026-10-31",
    "seconds": 48,
-   "views": 186813,
-   "likes": 2943,
+   "views": 187556,
+   "likes": 2949,
    "type": "creator",
    "tags": [
     "스타 모델"
@@ -1236,9 +1247,9 @@
    "words": [
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.5754,
+   "views_gain": 743,
+   "likes_gain": 6,
+   "like_rate": 1.5723,
    "new_this_week": false
   },
   {
@@ -1248,8 +1259,8 @@
    "channel_id": "UCOrOHFBWXwInC1-nycKzX-g",
    "published": "2026-10-26",
    "seconds": 1552,
-   "views": 185004,
-   "likes": 1992,
+   "views": 186322,
+   "likes": 2003,
    "type": "creator",
    "tags": [
     "스타 모델",
@@ -1270,9 +1281,9 @@
     "수분",
     "쿨링"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.0767,
+   "views_gain": 1318,
+   "likes_gain": 11,
+   "like_rate": 1.075,
    "new_this_week": false
   },
   {
@@ -1282,15 +1293,15 @@
    "channel_id": "UCwhsx-qcJhrk-uP9WU2iEzg",
    "published": "2026-10-03",
    "seconds": 45,
-   "views": 172965,
-   "likes": 3464,
+   "views": 174259,
+   "likes": 3473,
    "type": "creator",
    "tags": [],
    "product": [],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.0027,
+   "views_gain": 1294,
+   "likes_gain": 9,
+   "like_rate": 1.993,
    "new_this_week": false
   },
   {
@@ -1300,8 +1311,8 @@
    "channel_id": "UCTjwlF8Y8hxR85JPUoZv-6A",
    "published": "2026-09-28",
    "seconds": 37,
-   "views": 171118,
-   "likes": 2375,
+   "views": 171304,
+   "likes": 2376,
    "type": "ad",
    "tags": [
     "성분·기술",
@@ -1317,64 +1328,59 @@
     "글로우",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.3879,
+   "views_gain": 186,
+   "likes_gain": 1,
+   "like_rate": 1.387,
    "new_this_week": false
   },
   {
-   "id": "pxpl-RfNOL8",
-   "title": "❨광고❌❩ 🫒올해 마지막 올영세일, 셀프 산타 하라는 계시다..🎅🏻 | 종류별 추천템 31개❕올리브영 GOLD 등급의 겨울나기 필수템☃️",
-   "channel": "지냐 Jinyaa",
-   "channel_id": "UCRiIf6rt91BVfZVtURRXlOw",
-   "published": "2026-11-28",
-   "seconds": 2121,
-   "views": 170522,
-   "likes": 2037,
-   "type": "creator",
-   "tags": [
-    "성분·기술",
-    "제형·무드",
-    "혜택·세일"
-   ],
-   "product": [
-    "베이스",
-    "립·색조"
-   ],
-   "words": [
-    "펩타이드",
-    "어성초",
-    "글로우",
-    "진정",
-    "수분",
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.1946,
-   "new_this_week": true
-  },
-  {
-   "id": "4_YNWq5Kr7w",
-   "title": "출시 전부터 나만 몰래 쓰던 그 립!! 정보 푼다",
-   "channel": "가딩-Gading",
-   "channel_id": "UC2FGz8diNzNAg_j8n_9eGgw",
-   "published": "2026-08-31",
-   "seconds": 73,
-   "views": 151307,
-   "likes": 2018,
+   "id": "t5KZZAWxbiw",
+   "title": "[큐립연고 X 리센느] 광고 모델 발탁 ✨",
+   "channel": "동화약품(DongWha Pharm)",
+   "channel_id": "UCTvDA4HjUraby5HIHxRJD4A",
+   "published": "2026-11-27",
+   "seconds": 48,
+   "views": 157957,
+   "likes": 6484,
    "type": "ad",
    "tags": [
-    "혜택·세일"
+    "스타 모델",
+    "제약·더마"
    ],
    "product": [
     "립·색조"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.3337,
-   "new_this_week": false
+   "views_gain": 12511,
+   "likes_gain": 224,
+   "like_rate": 4.1049,
+   "new_this_week": true
+  },
+  {
+   "id": "ASoCjJpCp48",
+   "title": "(광고X) \"이게 만원대..?\" 가성비 좋은 올리브영 필수템 5가지를 13년차 피부과 전문의가 알려드립니다!",
+   "channel": "박지윤의 피부 설명서",
+   "channel_id": "UCKAwUq0rYJ7JVkwK-XWADnQ",
+   "published": "2026-11-26",
+   "seconds": 820,
+   "views": 156631,
+   "likes": 875,
+   "type": "creator",
+   "tags": [
+    "제약·더마"
+   ],
+   "product": [
+    "립·색조"
+   ],
+   "words": [
+    "주름",
+    "탄력",
+    "올리브영"
+   ],
+   "views_gain": 28915,
+   "likes_gain": 116,
+   "like_rate": 0.5586,
+   "new_this_week": true
   },
   {
    "id": "nJfYksHMvwU",
@@ -1383,8 +1389,8 @@
    "channel_id": "UCT0hOMxD29g2B6BrK6QTIag",
    "published": "2026-11-10",
    "seconds": 33,
-   "views": 151200,
-   "likes": 2212,
+   "views": 152505,
+   "likes": 2215,
    "type": "ad",
    "tags": [
     "스타 모델",
@@ -1399,32 +1405,54 @@
     "모공",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.463,
+   "views_gain": 1305,
+   "likes_gain": 3,
+   "like_rate": 1.4524,
    "new_this_week": false
   },
   {
-   "id": "t5KZZAWxbiw",
-   "title": "[큐립연고 X 리센느] 광고 모델 발탁 ✨",
-   "channel": "동화약품(DongWha Pharm)",
-   "channel_id": "UCTvDA4HjUraby5HIHxRJD4A",
-   "published": "2026-11-27",
-   "seconds": 48,
-   "views": 145446,
-   "likes": 6260,
+   "id": "qfWdHorByTw",
+   "title": "올영세일 D-1 ‼️ 성공소비 가보자고 ㅋ #유료광고",
+   "channel": "추구미",
+   "channel_id": "UCEqknXLI8591lskApM0pE1A",
+   "published": "2026-11-28",
+   "seconds": 32,
+   "views": 149813,
+   "likes": 3178,
    "type": "ad",
    "tags": [
+    "혜택·세일"
+   ],
+   "product": [],
+   "words": [],
+   "views_gain": 20231,
+   "likes_gain": 338,
+   "like_rate": 2.1213,
+   "new_this_week": true
+  },
+  {
+   "id": "YetibzAXuTs",
+   "title": "(광고❌) 12월 올리브영 세일! 메이크업 아티스트 신지훈과 안선영이 추천하는 찐템은!?",
+   "channel": "안선영의 이중생활",
+   "channel_id": "UC0NBLY62DmxBAat-C6au-IA",
+   "published": "2026-11-26",
+   "seconds": 1300,
+   "views": 149702,
+   "likes": 749,
+   "type": "creator",
+   "tags": [
     "스타 모델",
-    "제약·더마"
+    "혜택·세일"
    ],
    "product": [
     "립·색조"
    ],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 4.304,
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": 24011,
+   "likes_gain": 74,
+   "like_rate": 0.5003,
    "new_this_week": true
   },
   {
@@ -1434,39 +1462,17 @@
    "channel_id": "UCGbRYhxhgxau3h92-SiEuxA",
    "published": "2026-10-01",
    "seconds": 114,
-   "views": 144963,
-   "likes": 3552,
+   "views": 145216,
+   "likes": 3557,
    "type": "creator",
    "tags": [],
    "product": [
     "베이스"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.4503,
-   "new_this_week": false
-  },
-  {
-   "id": "nY5B3vCQ-Kk",
-   "title": "광고❌ 요즘 핫한 듀오립 에뛰드 vs 라카 대체 뭐 사야됨..? #에뛰드듀오픽싱틴트 #라카트윈립",
-   "channel": "진뉴 JINNEW",
-   "channel_id": "UCK3L6x0ZGU-2cfTDMLnmUyw",
-   "published": "2026-09-05",
-   "seconds": 36,
-   "views": 143346,
-   "likes": 1830,
-   "type": "creator",
-   "tags": [],
-   "product": [
-    "립·색조"
-   ],
-   "words": [
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.2766,
+   "views_gain": 253,
+   "likes_gain": 5,
+   "like_rate": 2.4495,
    "new_this_week": false
   },
   {
@@ -1476,8 +1482,8 @@
    "channel_id": "UCYdYEVp2t0zD5xJu0hKWAgw",
    "published": "2026-10-25",
    "seconds": 1860,
-   "views": 143164,
-   "likes": 1061,
+   "views": 144421,
+   "likes": 1070,
    "type": "creator",
    "tags": [
     "제형·무드",
@@ -1490,36 +1496,31 @@
    "words": [
     "글로우"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.7411,
+   "views_gain": 1257,
+   "likes_gain": 9,
+   "like_rate": 0.7409,
    "new_this_week": false
   },
   {
-   "id": "5B5pW-a0o6E",
-   "title": "광고❌ 올영세일 뽕뽑는 가성비 올영 신상, 올영세일 산리오 기획세트 추천템 싹 털어옴!! #올영추천템 #메이크업",
-   "channel": "겸다미",
-   "channel_id": "UCn_b_mrrhtMGhiLZLCzF7rQ",
-   "published": "2026-08-31",
-   "seconds": 50,
-   "views": 138859,
-   "likes": 1899,
+   "id": "nY5B3vCQ-Kk",
+   "title": "광고❌ 요즘 핫한 듀오립 에뛰드 vs 라카 대체 뭐 사야됨..? #에뛰드듀오픽싱틴트 #라카트윈립",
+   "channel": "진뉴 JINNEW",
+   "channel_id": "UCK3L6x0ZGU-2cfTDMLnmUyw",
+   "published": "2026-09-05",
+   "seconds": 36,
+   "views": 143768,
+   "likes": 1830,
    "type": "creator",
-   "tags": [
-    "제형·무드",
-    "혜택·세일"
-   ],
+   "tags": [],
    "product": [
-    "립·색조",
-    "스킨케어"
+    "립·색조"
    ],
    "words": [
-    "글로우",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.3676,
+   "views_gain": 422,
+   "likes_gain": 0,
+   "like_rate": 1.2729,
    "new_this_week": false
   },
   {
@@ -1529,8 +1530,8 @@
    "channel_id": "UCT0hOMxD29g2B6BrK6QTIag",
    "published": "2026-11-20",
    "seconds": 42,
-   "views": 138438,
-   "likes": 1999,
+   "views": 140225,
+   "likes": 2012,
    "type": "ad",
    "tags": [
     "제형·무드"
@@ -1544,9 +1545,36 @@
     "미백",
     "주름"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.444,
+   "views_gain": 1787,
+   "likes_gain": 13,
+   "like_rate": 1.4348,
+   "new_this_week": false
+  },
+  {
+   "id": "5B5pW-a0o6E",
+   "title": "광고❌ 올영세일 뽕뽑는 가성비 올영 신상, 올영세일 산리오 기획세트 추천템 싹 털어옴!! #올영추천템 #메이크업",
+   "channel": "겸다미",
+   "channel_id": "UCn_b_mrrhtMGhiLZLCzF7rQ",
+   "published": "2026-08-31",
+   "seconds": 50,
+   "views": 138954,
+   "likes": 1900,
+   "type": "creator",
+   "tags": [
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "립·색조",
+    "스킨케어"
+   ],
+   "words": [
+    "글로우",
+    "올리브영"
+   ],
+   "views_gain": 95,
+   "likes_gain": 1,
+   "like_rate": 1.3674,
    "new_this_week": false
   },
   {
@@ -1556,8 +1584,8 @@
    "channel_id": "UCwhsx-qcJhrk-uP9WU2iEzg",
    "published": "2026-10-23",
    "seconds": 48,
-   "views": 137607,
-   "likes": 1575,
+   "views": 138758,
+   "likes": 1584,
    "type": "creator",
    "tags": [
     "성분·기술"
@@ -1568,9 +1596,9 @@
    "words": [
     "엑소좀"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.1446,
+   "views_gain": 1151,
+   "likes_gain": 9,
+   "like_rate": 1.1416,
    "new_this_week": false
   },
   {
@@ -1580,8 +1608,8 @@
    "channel_id": "UCE6LxhwnpYUGEeqnngRCAuQ",
    "published": "2026-09-01",
    "seconds": 154,
-   "views": 137330,
-   "likes": 1464,
+   "views": 137629,
+   "likes": 1465,
    "type": "creator",
    "tags": [
     "혜택·세일"
@@ -1590,9 +1618,9 @@
     "립·색조"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.066,
+   "views_gain": 299,
+   "likes_gain": 1,
+   "like_rate": 1.0645,
    "new_this_week": false
   },
   {
@@ -1602,8 +1630,8 @@
    "channel_id": "UCHa6h8DGLYkAljbskQbIXHw",
    "published": "2026-09-03",
    "seconds": 149,
-   "views": 137303,
-   "likes": 2033,
+   "views": 137566,
+   "likes": 2035,
    "type": "creator",
    "tags": [
     "혜택·세일"
@@ -1612,9 +1640,9 @@
    "words": [
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.4807,
+   "views_gain": 263,
+   "likes_gain": 2,
+   "like_rate": 1.4793,
    "new_this_week": false
   },
   {
@@ -1624,17 +1652,17 @@
    "channel_id": "UCGbRYhxhgxau3h92-SiEuxA",
    "published": "2026-10-03",
    "seconds": 93,
-   "views": 136899,
-   "likes": 2159,
+   "views": 137093,
+   "likes": 2161,
    "type": "creator",
    "tags": [],
    "product": [
     "베이스"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.5771,
+   "views_gain": 194,
+   "likes_gain": 2,
+   "like_rate": 1.5763,
    "new_this_week": false
   },
   {
@@ -1644,7 +1672,7 @@
    "channel_id": "UCT0hOMxD29g2B6BrK6QTIag",
    "published": "2026-10-02",
    "seconds": 33,
-   "views": 136003,
+   "views": 136040,
    "likes": 2093,
    "type": "ad",
    "tags": [],
@@ -1652,30 +1680,30 @@
    "words": [
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.5389,
+   "views_gain": 37,
+   "likes_gain": 0,
+   "like_rate": 1.5385,
    "new_this_week": false
   },
   {
-   "id": "qfWdHorByTw",
-   "title": "올영세일 D-1 ‼️ 성공소비 가보자고 ㅋ #유료광고",
-   "channel": "추구미",
-   "channel_id": "UCEqknXLI8591lskApM0pE1A",
-   "published": "2026-11-28",
-   "seconds": 32,
-   "views": 129582,
-   "likes": 2840,
+   "id": "8W6BU8OCWdY",
+   "title": "연예인들 사이에서 소문난 피부 관리템 #백지영 #선우용여 #정석원 #세럼추천",
+   "channel": "만템",
+   "channel_id": "UCNVXvKAeo3mM3toKsg-Mqog",
+   "published": "2026-11-09",
+   "seconds": 15,
+   "views": 133697,
+   "likes": 604,
    "type": "ad",
-   "tags": [
-    "혜택·세일"
+   "tags": [],
+   "product": [
+    "스킨케어"
    ],
-   "product": [],
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.1917,
-   "new_this_week": true
+   "like_rate": 0.4518,
+   "new_this_week": false
   },
   {
    "id": "AYaotLaQeik",
@@ -1684,7 +1712,7 @@
    "channel_id": "UCa6EsGl8QGAtNLe773lNbHA",
    "published": "2026-09-04",
    "seconds": 1542,
-   "views": 128737,
+   "views": 130051,
    "likes": null,
    "type": "creator",
    "tags": [
@@ -1696,61 +1724,10 @@
    "words": [
     "올리브영"
    ],
-   "views_gain": null,
+   "views_gain": 1314,
    "likes_gain": null,
    "like_rate": null,
    "new_this_week": false
-  },
-  {
-   "id": "ASoCjJpCp48",
-   "title": "(광고X) \"이게 만원대..?\" 가성비 좋은 올리브영 필수템 5가지를 13년차 피부과 전문의가 알려드립니다!",
-   "channel": "박지윤의 피부 설명서",
-   "channel_id": "UCKAwUq0rYJ7JVkwK-XWADnQ",
-   "published": "2026-11-26",
-   "seconds": 820,
-   "views": 127716,
-   "likes": 759,
-   "type": "creator",
-   "tags": [
-    "제약·더마"
-   ],
-   "product": [
-    "립·색조"
-   ],
-   "words": [
-    "주름",
-    "탄력",
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.5943,
-   "new_this_week": true
-  },
-  {
-   "id": "YetibzAXuTs",
-   "title": "(광고❌) 12월 올리브영 세일! 메이크업 아티스트 신지훈과 안선영이 추천하는 찐템은!?",
-   "channel": "안선영의 이중생활",
-   "channel_id": "UC0NBLY62DmxBAat-C6au-IA",
-   "published": "2026-11-26",
-   "seconds": 1300,
-   "views": 125691,
-   "likes": 675,
-   "type": "creator",
-   "tags": [
-    "스타 모델",
-    "혜택·세일"
-   ],
-   "product": [
-    "립·색조"
-   ],
-   "words": [
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.537,
-   "new_this_week": true
   },
   {
    "id": "A4KQSaorLuA",
@@ -1759,8 +1736,8 @@
    "channel_id": "UCvKoukz94v7HHEhVJ6tTOjA",
    "published": "2026-11-02",
    "seconds": 23,
-   "views": 124263,
-   "likes": 221,
+   "views": 129422,
+   "likes": 229,
    "type": "ad",
    "tags": [
     "제형·무드"
@@ -1772,9 +1749,9 @@
    "words": [
     "수분"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.1778,
+   "views_gain": 5159,
+   "likes_gain": 8,
+   "like_rate": 0.1769,
    "new_this_week": false
   },
   {
@@ -1799,8 +1776,8 @@
     "수분",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
+   "views_gain": 0,
+   "likes_gain": 0,
    "like_rate": 0.0397,
    "new_this_week": false
   },
@@ -1811,17 +1788,17 @@
    "channel_id": "UCYck4enEhUcc2Rj0efiIzjw",
    "published": "2026-10-23",
    "seconds": 39,
-   "views": 114783,
-   "likes": 3150,
+   "views": 115063,
+   "likes": 3154,
    "type": "ad",
    "tags": [],
    "product": [
     "베이스"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.7443,
+   "views_gain": 280,
+   "likes_gain": 4,
+   "like_rate": 2.7411,
    "new_this_week": false
   },
   {
@@ -1831,8 +1808,8 @@
    "channel_id": "UCYdYEVp2t0zD5xJu0hKWAgw",
    "published": "2026-11-02",
    "seconds": 50,
-   "views": 112775,
-   "likes": 2605,
+   "views": 114101,
+   "likes": 2621,
    "type": "creator",
    "tags": [
     "혜택·세일"
@@ -1841,10 +1818,30 @@
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.3099,
+   "views_gain": 1326,
+   "likes_gain": 16,
+   "like_rate": 2.2971,
    "new_this_week": false
+  },
+  {
+   "id": "9wNyBjxnQAk",
+   "title": "광고X 12월 올영세일 기획세트 총정리🔥 딱 10개만 추천 ㄱㄱ",
+   "channel": "럽코",
+   "channel_id": "UCwd2eHObUX5_24-e9AUF-Zw",
+   "published": "2026-11-28",
+   "seconds": 26,
+   "views": 113506,
+   "likes": 2319,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [],
+   "words": [],
+   "views_gain": 18809,
+   "likes_gain": 155,
+   "like_rate": 2.0431,
+   "new_this_week": true
   },
   {
    "id": "NOADE8ikois",
@@ -1853,17 +1850,17 @@
    "channel_id": "UCEo8-CYHrpLwuiiCkJIyLBg",
    "published": "2026-11-11",
    "seconds": 6,
-   "views": 112404,
-   "likes": 1051,
+   "views": 113427,
+   "likes": 1054,
    "type": "ad",
    "tags": [],
    "product": [
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.935,
+   "views_gain": 1023,
+   "likes_gain": 3,
+   "like_rate": 0.9292,
    "new_this_week": false
   },
   {
@@ -1873,7 +1870,7 @@
    "channel_id": "UCff7sQ_kjCEPZvr8h8US8ww",
    "published": "2026-08-31",
    "seconds": 43,
-   "views": 108716,
+   "views": 108879,
    "likes": 565,
    "type": "ad",
    "tags": [
@@ -1892,9 +1889,9 @@
     "모공",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.5197,
+   "views_gain": 163,
+   "likes_gain": 0,
+   "like_rate": 0.5189,
    "new_this_week": false
   },
   {
@@ -1904,7 +1901,7 @@
    "channel_id": "UCvb9L87lw_Pa2P-iYjL_BCQ",
    "published": "2026-10-07",
    "seconds": 790,
-   "views": 106199,
+   "views": 106221,
    "likes": null,
    "type": "creator",
    "tags": [],
@@ -1912,29 +1909,56 @@
    "words": [
     "올리브영"
    ],
-   "views_gain": null,
+   "views_gain": 22,
    "likes_gain": null,
    "like_rate": null,
    "new_this_week": false
   },
   {
-   "id": "9wNyBjxnQAk",
-   "title": "광고X 12월 올영세일 기획세트 총정리🔥 딱 10개만 추천 ㄱㄱ",
-   "channel": "럽코",
-   "channel_id": "UCwd2eHObUX5_24-e9AUF-Zw",
+   "id": "9OnRouiGiD4",
+   "title": "광고❌ 12월 올영세일 찐템만 모았다! 추천템 8가지",
+   "channel": "은하루",
+   "channel_id": "UC2bN1vE7esxNXhBSYIHzQwg",
    "published": "2026-11-28",
-   "seconds": 26,
-   "views": 94697,
-   "likes": 2164,
+   "seconds": 37,
+   "views": 103316,
+   "likes": 1311,
    "type": "creator",
    "tags": [
     "혜택·세일"
    ],
    "product": [],
    "words": [],
+   "views_gain": 21444,
+   "likes_gain": 169,
+   "like_rate": 1.2689,
+   "new_this_week": true
+  },
+  {
+   "id": "1VMi1rQbJPs",
+   "title": "광고❌ 12월 올영세일 추천템🎄 겨울철 맞춤! 살거말거 걸러드립니다ㅣ투슬 블러쉬 듀오ㅣ겨울쿠션 비교ㅣ라카 키스 프루프ㅣ헤라 헤이즐 등 [cc]",
+   "channel": "담쓰 Dams Beauty",
+   "channel_id": "UCBlIcpkzSdcmp5G0XS7UsZA",
+   "published": "2026-11-28",
+   "seconds": 1444,
+   "views": 100112,
+   "likes": 1101,
+   "type": "creator",
+   "tags": [
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "베이스",
+    "립·색조"
+   ],
+   "words": [
+    "글로우",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.2852,
+   "like_rate": 1.0998,
    "new_this_week": true
   },
   {
@@ -1944,8 +1968,8 @@
    "channel_id": "UCB31aGWC8ToRsIwfwxREgdg",
    "published": "2026-10-23",
    "seconds": 42,
-   "views": 88096,
-   "likes": 405,
+   "views": 89898,
+   "likes": 406,
    "type": "creator",
    "tags": [
     "성분·기술"
@@ -1956,9 +1980,9 @@
    "words": [
     "나이아신"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.4597,
+   "views_gain": 1802,
+   "likes_gain": 1,
+   "like_rate": 0.4516,
    "new_this_week": false
   },
   {
@@ -1968,8 +1992,8 @@
    "channel_id": "UCUrCIBJ3ScRAOLgPElscZqA",
    "published": "2026-11-23",
    "seconds": 646,
-   "views": 86910,
-   "likes": 485,
+   "views": 89488,
+   "likes": 492,
    "type": "creator",
    "tags": [
     "제형·무드"
@@ -1978,49 +2002,9 @@
     "베이스"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.558,
-   "new_this_week": true
-  },
-  {
-   "id": "9OnRouiGiD4",
-   "title": "광고❌ 12월 올영세일 찐템만 모았다! 추천템 8가지",
-   "channel": "은하루",
-   "channel_id": "UC2bN1vE7esxNXhBSYIHzQwg",
-   "published": "2026-11-28",
-   "seconds": 37,
-   "views": 81872,
-   "likes": 1142,
-   "type": "creator",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.3949,
-   "new_this_week": true
-  },
-  {
-   "id": "p--I2RG7_qc",
-   "title": "12월 올영세일 역대급 기획세트...구성 대박",
-   "channel": "코덕요정🧚‍♀️",
-   "channel_id": "UCmf_Xgbqr0WnQsUOJXWXLLA",
-   "published": "2026-11-25",
-   "seconds": 26,
-   "views": 78953,
-   "likes": 1047,
-   "type": "ad",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.3261,
+   "views_gain": 2578,
+   "likes_gain": 7,
+   "like_rate": 0.5498,
    "new_this_week": true
   },
   {
@@ -2030,15 +2014,15 @@
    "channel_id": "UCURnLWTrLZVv_KiVaeZakog",
    "published": "2026-11-27",
    "seconds": 58,
-   "views": 76348,
-   "likes": 3233,
+   "views": 85051,
+   "likes": 3459,
    "type": "creator",
    "tags": [],
    "product": [],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 4.2346,
+   "views_gain": 8703,
+   "likes_gain": 226,
+   "like_rate": 4.067,
    "new_this_week": true
   },
   {
@@ -2048,8 +2032,8 @@
    "channel_id": "UCR8th9vv4cSnfoY-Gx5hnbA",
    "published": "2026-11-26",
    "seconds": 1334,
-   "views": 74738,
-   "likes": 700,
+   "views": 84251,
+   "likes": 742,
    "type": "creator",
    "tags": [
     "혜택·세일"
@@ -2063,9 +2047,29 @@
     "수분",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.9366,
+   "views_gain": 9513,
+   "likes_gain": 42,
+   "like_rate": 0.8807,
+   "new_this_week": true
+  },
+  {
+   "id": "p--I2RG7_qc",
+   "title": "12월 올영세일 역대급 기획세트...구성 대박",
+   "channel": "코덕요정🧚‍♀️",
+   "channel_id": "UCmf_Xgbqr0WnQsUOJXWXLLA",
+   "published": "2026-11-25",
+   "seconds": 26,
+   "views": 84130,
+   "likes": 1075,
+   "type": "ad",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [],
+   "words": [],
+   "views_gain": 5177,
+   "likes_gain": 28,
+   "like_rate": 1.2778,
    "new_this_week": true
   },
   {
@@ -2075,8 +2079,8 @@
    "channel_id": "UC-XLPtYxEpl7ZFJou0nJHwQ",
    "published": "2026-11-03",
    "seconds": 25,
-   "views": 74657,
-   "likes": 527,
+   "views": 79683,
+   "likes": 546,
    "type": "ad",
    "tags": [
     "제형·무드"
@@ -2089,28 +2093,10 @@
     "글로우",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.7059,
+   "views_gain": 5026,
+   "likes_gain": 19,
+   "like_rate": 0.6852,
    "new_this_week": false
-  },
-  {
-   "id": "s0vYlX06KQc",
-   "title": "갈 데까지 가 버린 광기의 매운 K-화장품",
-   "channel": "킥킥새",
-   "channel_id": "UCRKqOcoZpAfwZWic6Wyf1KA",
-   "published": "2026-11-23",
-   "seconds": 22,
-   "views": 71637,
-   "likes": 744,
-   "type": "ad",
-   "tags": [],
-   "product": [],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.0386,
-   "new_this_week": true
   },
   {
    "id": "7lREHcxtvJU",
@@ -2119,8 +2105,8 @@
    "channel_id": "UCHCL-VtQlNJTmPA7oy6HQXg",
    "published": "2026-11-27",
    "seconds": 46,
-   "views": 69619,
-   "likes": 1118,
+   "views": 73171,
+   "likes": 1133,
    "type": "ad",
    "tags": [
     "제형·무드",
@@ -2133,9 +2119,27 @@
    "words": [
     "글로우"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.6059,
+   "views_gain": 3552,
+   "likes_gain": 15,
+   "like_rate": 1.5484,
+   "new_this_week": true
+  },
+  {
+   "id": "s0vYlX06KQc",
+   "title": "갈 데까지 가 버린 광기의 매운 K-화장품",
+   "channel": "킥킥새",
+   "channel_id": "UCRKqOcoZpAfwZWic6Wyf1KA",
+   "published": "2026-11-23",
+   "seconds": 22,
+   "views": 72352,
+   "likes": 746,
+   "type": "ad",
+   "tags": [],
+   "product": [],
+   "words": [],
+   "views_gain": 715,
+   "likes_gain": 2,
+   "like_rate": 1.0311,
    "new_this_week": true
   },
   {
@@ -2145,7 +2149,7 @@
    "channel_id": "UCE9OR-C2vA7Iny7bDQrWrug",
    "published": "2026-09-23",
    "seconds": 1116,
-   "views": 66915,
+   "views": 66999,
    "likes": 912,
    "type": "creator",
    "tags": [
@@ -2161,56 +2165,32 @@
     "글로우",
     "모공"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.3629,
+   "views_gain": 84,
+   "likes_gain": 0,
+   "like_rate": 1.3612,
    "new_this_week": false
   },
   {
-   "id": "jqtn1eXp8cU",
-   "title": "롬앤 듀얼립 먼저 써볼 100명의 달미 구함⭐️🌙",
-   "channel": "이별미 Byeolmii",
-   "channel_id": "UCzpQOktfPxvYeq8OfRtAMYA",
-   "published": "2026-11-22",
-   "seconds": 83,
-   "views": 65645,
-   "likes": 1551,
+   "id": "SGDheu4fTnw",
+   "title": "(광고 ❌) 암 찾는 의사가 20년째 효과보고 있는 피부 관리 루틴 공개! | 실제 내돈내산 제품 포함",
+   "channel": "암 찾는 의사 이원경",
+   "channel_id": "UC5UwSbZuTkyaf_Givu_2bxQ",
+   "published": "2026-11-27",
+   "seconds": 1092,
+   "views": 56392,
+   "likes": 467,
    "type": "creator",
    "tags": [
-    "제형·무드"
+    "스타 모델",
+    "제약·더마"
    ],
-   "product": [
-    "립·색조"
-   ],
+   "product": [],
    "words": [
-    "올리브영"
+    "주름"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.3627,
-   "new_this_week": true
-  },
-  {
-   "id": "klJ0v7RQsJA",
-   "title": "광고❌ 내돈내산 다이소 11월 신상 싸그리 모아옴‼️",
-   "channel": "로빗 lobit🐰🫧",
-   "channel_id": "UCYxuoueMuR3f80RU_ua4TXA",
-   "published": "2026-11-22",
-   "seconds": 30,
-   "views": 48843,
-   "likes": 738,
-   "type": "creator",
-   "tags": [],
-   "product": [
-    "립·색조",
-    "바디·헤어"
-   ],
-   "words": [
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.511,
+   "views_gain": 10255,
+   "likes_gain": 53,
+   "like_rate": 0.8281,
    "new_this_week": true
   },
   {
@@ -2220,8 +2200,8 @@
    "channel_id": "UCsMKo0kS-Q-duhbE8nyaKbQ",
    "published": "2026-11-26",
    "seconds": 807,
-   "views": 48321,
-   "likes": 314,
+   "views": 53941,
+   "likes": 335,
    "type": "creator",
    "tags": [
     "스타 모델",
@@ -2235,32 +2215,129 @@
     "쿨링",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.6498,
+   "views_gain": 5620,
+   "likes_gain": 21,
+   "like_rate": 0.621,
    "new_this_week": true
   },
   {
-   "id": "SGDheu4fTnw",
-   "title": "(광고 ❌) 암 찾는 의사가 20년째 효과보고 있는 피부 관리 루틴 공개! | 실제 내돈내산 제품 포함",
-   "channel": "암 찾는 의사 이원경",
-   "channel_id": "UC5UwSbZuTkyaf_Givu_2bxQ",
-   "published": "2026-11-27",
-   "seconds": 1092,
-   "views": 46137,
-   "likes": 414,
+   "id": "klJ0v7RQsJA",
+   "title": "광고❌ 내돈내산 다이소 11월 신상 싸그리 모아옴‼️",
+   "channel": "로빗 lobit🐰🫧",
+   "channel_id": "UCYxuoueMuR3f80RU_ua4TXA",
+   "published": "2026-11-22",
+   "seconds": 30,
+   "views": 50170,
+   "likes": 745,
+   "type": "creator",
+   "tags": [],
+   "product": [
+    "립·색조",
+    "바디·헤어"
+   ],
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": 1327,
+   "likes_gain": 7,
+   "like_rate": 1.485,
+   "new_this_week": false
+  },
+  {
+   "id": "cCubwRAj1gI",
+   "title": "광고❌#올영세일 꼭 사야될 존예 신상 색조템3🛍️",
+   "channel": "하이영Hi, Young",
+   "channel_id": "UC8D8Zn4iOnfng75AffMRuPg",
+   "published": "2026-11-28",
+   "seconds": 41,
+   "views": 49109,
+   "likes": 458,
    "type": "creator",
    "tags": [
-    "스타 모델",
-    "제약·더마"
+    "혜택·세일"
    ],
-   "product": [],
+   "product": [
+    "립·색조",
+    "스킨케어"
+   ],
    "words": [
-    "주름"
+    "올리브영"
+   ],
+   "views_gain": 17553,
+   "likes_gain": 98,
+   "like_rate": 0.9326,
+   "new_this_week": true
+  },
+  {
+   "id": "dDo1Od7h27w",
+   "title": "너무 예뻐서 결국 화장품 광고까지 찍어버린 남자",
+   "channel": "덕질분석가 덕분",
+   "channel_id": "UCmoetiLD7wZ-AUNJjkG0xYg",
+   "published": "2026-11-29",
+   "seconds": 808,
+   "views": 48732,
+   "likes": 1061,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [
+    "수분"
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.8973,
+   "like_rate": 2.1772,
+   "new_this_week": true
+  },
+  {
+   "id": "rOXyw33Jj8s",
+   "title": "#소개팅 #상종못할새X #광고 #토리든 #다이브인마스크팩 #수분마스크팩",
+   "channel": "니야 Niiya",
+   "channel_id": "UCCZr7t-gZ62L056QOW3RXdQ",
+   "published": "2026-11-29",
+   "seconds": 110,
+   "views": 46124,
+   "likes": 1134,
+   "type": "creator",
+   "tags": [
+    "성분·기술",
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [
+    "히알루론",
+    "수분",
+    "올리브영"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 2.4586,
+   "new_this_week": true
+  },
+  {
+   "id": "tNugQMpGaPg",
+   "title": "로즈니치 향수 30초 광고",
+   "channel": "Gongskin 공스킨",
+   "channel_id": "UCurrbY5o8wmBd9aiZfxH4pg",
+   "published": "2026-11-24",
+   "seconds": 29,
+   "views": 45944,
+   "likes": 0,
+   "type": "ad",
+   "tags": [],
+   "product": [
+    "바디·헤어"
+   ],
+   "words": [],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 0.0,
    "new_this_week": true
   },
   {
@@ -2270,8 +2347,8 @@
    "channel_id": "UC9ou1I80IWOxdJiNYLueQcg",
    "published": "2026-10-15",
    "seconds": 40,
-   "views": 45229,
-   "likes": 961,
+   "views": 45247,
+   "likes": 962,
    "type": "ad",
    "tags": [],
    "product": [
@@ -2279,9 +2356,35 @@
     "립·색조"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.1247,
+   "views_gain": 18,
+   "likes_gain": 1,
+   "like_rate": 2.1261,
+   "new_this_week": false
+  },
+  {
+   "id": "TcS4c7ZM55k",
+   "title": "#광고 아니, 이게 지금 스퀴시라고????",
+   "channel": "말랑일기",
+   "channel_id": "UCHfaf_dhw6y6uKIMcyHFSvA",
+   "published": "2026-11-02",
+   "seconds": 38,
+   "views": 44701,
+   "likes": 870,
+   "type": "ad",
+   "tags": [
+    "제약·더마",
+    "혜택·세일"
+   ],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [
+    "진정",
+    "올리브영"
+   ],
+   "views_gain": 836,
+   "likes_gain": 6,
+   "like_rate": 1.9463,
    "new_this_week": false
   },
   {
@@ -2291,8 +2394,8 @@
    "channel_id": "UCv9IDxYYPZOHxK1w5gxsGUQ",
    "published": "2026-09-09",
    "seconds": 331,
-   "views": 44098,
-   "likes": 217,
+   "views": 44184,
+   "likes": 218,
    "type": "creator",
    "tags": [
     "제약·더마",
@@ -2309,109 +2412,10 @@
     "모공",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.4921,
+   "views_gain": 86,
+   "likes_gain": 1,
+   "like_rate": 0.4934,
    "new_this_week": false
-  },
-  {
-   "id": "TcS4c7ZM55k",
-   "title": "#광고 아니, 이게 지금 스퀴시라고????",
-   "channel": "말랑일기",
-   "channel_id": "UCHfaf_dhw6y6uKIMcyHFSvA",
-   "published": "2026-11-02",
-   "seconds": 38,
-   "views": 43865,
-   "likes": 864,
-   "type": "ad",
-   "tags": [
-    "제약·더마",
-    "혜택·세일"
-   ],
-   "product": [
-    "스킨케어"
-   ],
-   "words": [
-    "진정",
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.9697,
-   "new_this_week": false
-  },
-  {
-   "id": "8a-n_pUfwO0",
-   "title": "한국화장품 광고했다가 조롱당한 켄달제너 #k뷰티 #메이크업 #이슈 #해외반응 #스킨케어",
-   "channel": "한국뷰티패치",
-   "channel_id": "UC5HL79X5noCwI9NMu87O7PA",
-   "published": "2026-11-23",
-   "seconds": 39,
-   "views": 37432,
-   "likes": 550,
-   "type": "ad",
-   "tags": [],
-   "product": [
-    "스킨케어"
-   ],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.4693,
-   "new_this_week": true
-  },
-  {
-   "id": "9QntQUE7kng",
-   "title": "당장 사야되는 코스트코 추천템 Best3❗️#코스트코추천 #코스트코할인 #코스트코쇼핑 #코스트코",
-   "channel": "살림해커",
-   "channel_id": "UCFmWS6ExbVnYPYA05JX_LnQ",
-   "published": "2026-11-26",
-   "seconds": 57,
-   "views": 36155,
-   "likes": 302,
-   "type": "ad",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [
-    "립·색조",
-    "스킨케어"
-   ],
-   "words": [
-    "주름",
-    "탄력"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.8353,
-   "new_this_week": true
-  },
-  {
-   "id": "20_eeBUprC4",
-   "title": "2026 올영 어워즈템 딱 4개만 산다면!? #유료광고",
-   "channel": "현징이",
-   "channel_id": "UCT0hOMxD29g2B6BrK6QTIag",
-   "published": "2026-11-26",
-   "seconds": 37,
-   "views": 35542,
-   "likes": 847,
-   "type": "ad",
-   "tags": [
-    "제형·무드",
-    "혜택·세일"
-   ],
-   "product": [
-    "베이스",
-    "립·색조"
-   ],
-   "words": [
-    "수분",
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.3831,
-   "new_this_week": true
   },
   {
    "id": "bwAz9mPg7bw",
@@ -2420,8 +2424,8 @@
    "channel_id": "UCvGvf3Lk0Z5reU544g_SzPg",
    "published": "2026-11-27",
    "seconds": 747,
-   "views": 35109,
-   "likes": 121,
+   "views": 43828,
+   "likes": 137,
    "type": "creator",
    "tags": [
     "성분·기술",
@@ -2435,9 +2439,108 @@
     "시카",
     "수분"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.3446,
+   "views_gain": 8719,
+   "likes_gain": 16,
+   "like_rate": 0.3126,
+   "new_this_week": true
+  },
+  {
+   "id": "DfrBObQ1fJk",
+   "title": "#광고 올영세일 맞이 겨울 촉촉템 4가지! 🛒🤍",
+   "channel": "선스캣 sun's cat",
+   "channel_id": "UCHCL-VtQlNJTmPA7oy6HQXg",
+   "published": "2026-11-28",
+   "seconds": 47,
+   "views": 42079,
+   "likes": 690,
+   "type": "ad",
+   "tags": [
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "베이스",
+    "립·색조"
+   ],
+   "words": [
+    "수분"
+   ],
+   "views_gain": 11784,
+   "likes_gain": 19,
+   "like_rate": 1.6398,
+   "new_this_week": true
+  },
+  {
+   "id": "9QntQUE7kng",
+   "title": "당장 사야되는 코스트코 추천템 Best3❗️#코스트코추천 #코스트코할인 #코스트코쇼핑 #코스트코",
+   "channel": "살림해커",
+   "channel_id": "UCFmWS6ExbVnYPYA05JX_LnQ",
+   "published": "2026-11-26",
+   "seconds": 57,
+   "views": 41711,
+   "likes": 339,
+   "type": "ad",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [
+    "립·색조",
+    "스킨케어"
+   ],
+   "words": [
+    "주름",
+    "탄력"
+   ],
+   "views_gain": 5556,
+   "likes_gain": 37,
+   "like_rate": 0.8127,
+   "new_this_week": true
+  },
+  {
+   "id": "20_eeBUprC4",
+   "title": "2026 올영 어워즈템 딱 4개만 산다면!? #유료광고",
+   "channel": "현징이",
+   "channel_id": "UCT0hOMxD29g2B6BrK6QTIag",
+   "published": "2026-11-26",
+   "seconds": 37,
+   "views": 40202,
+   "likes": 879,
+   "type": "ad",
+   "tags": [
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "베이스",
+    "립·색조"
+   ],
+   "words": [
+    "수분",
+    "올리브영"
+   ],
+   "views_gain": 4660,
+   "likes_gain": 32,
+   "like_rate": 2.1865,
+   "new_this_week": true
+  },
+  {
+   "id": "8a-n_pUfwO0",
+   "title": "한국화장품 광고했다가 조롱당한 켄달제너 #k뷰티 #메이크업 #이슈 #해외반응 #스킨케어",
+   "channel": "한국뷰티패치",
+   "channel_id": "UC5HL79X5noCwI9NMu87O7PA",
+   "published": "2026-11-23",
+   "seconds": 39,
+   "views": 39084,
+   "likes": 553,
+   "type": "ad",
+   "tags": [],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [],
+   "views_gain": 1652,
+   "likes_gain": 3,
+   "like_rate": 1.4149,
    "new_this_week": true
   },
   {
@@ -2447,8 +2550,8 @@
    "channel_id": "UC7tJ_OL3Qtw1GVjeHHN4mjA",
    "published": "2026-11-25",
    "seconds": 35,
-   "views": 34360,
-   "likes": 424,
+   "views": 38360,
+   "likes": 444,
    "type": "ad",
    "tags": [
     "성분·기술",
@@ -2462,80 +2565,9 @@
     "수분",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.234,
-   "new_this_week": true
-  },
-  {
-   "id": "cCubwRAj1gI",
-   "title": "광고❌#올영세일 꼭 사야될 존예 신상 색조템3🛍️",
-   "channel": "하이영Hi, Young",
-   "channel_id": "UC8D8Zn4iOnfng75AffMRuPg",
-   "published": "2026-11-28",
-   "seconds": 41,
-   "views": 31556,
-   "likes": 360,
-   "type": "creator",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [
-    "립·색조",
-    "스킨케어"
-   ],
-   "words": [
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.1408,
-   "new_this_week": true
-  },
-  {
-   "id": "hfhUUe2iaFc",
-   "title": "(광고❌) 2026 마지막 올영세일, 진짜 잘 산 것만 공개합니다! 찐템 연말결산🏆(+구독자 이벤트)",
-   "channel": "고니 goeun",
-   "channel_id": "UC6KODul7GRM5hm6jR-lsnMg",
-   "published": "2026-11-27",
-   "seconds": 1868,
-   "views": 30447,
-   "likes": 396,
-   "type": "creator",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.3006,
-   "new_this_week": true
-  },
-  {
-   "id": "DfrBObQ1fJk",
-   "title": "#광고 올영세일 맞이 겨울 촉촉템 4가지! 🛒🤍",
-   "channel": "선스캣 sun's cat",
-   "channel_id": "UCHCL-VtQlNJTmPA7oy6HQXg",
-   "published": "2026-11-28",
-   "seconds": 47,
-   "views": 30295,
-   "likes": 671,
-   "type": "ad",
-   "tags": [
-    "제형·무드",
-    "혜택·세일"
-   ],
-   "product": [
-    "베이스",
-    "립·색조"
-   ],
-   "words": [
-    "수분"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.2149,
+   "views_gain": 4000,
+   "likes_gain": 20,
+   "like_rate": 1.1575,
    "new_this_week": true
   },
   {
@@ -2545,8 +2577,8 @@
    "channel_id": "UCiiYM77UGrWIdOmMopc0KHA",
    "published": "2026-11-26",
    "seconds": 1290,
-   "views": 29737,
-   "likes": 293,
+   "views": 37199,
+   "likes": 354,
    "type": "creator",
    "tags": [
     "성분·기술",
@@ -2575,21 +2607,21 @@
     "탄력",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.9853,
+   "views_gain": 7462,
+   "likes_gain": 61,
+   "like_rate": 0.9516,
    "new_this_week": true
   },
   {
-   "id": "2V3cTbSIhvE",
-   "title": "올리브영 세일에 사야하는 쌩얼 필승템 #광고! #추천 #올영 #올영추천 #올리브영 #올영세일 #makeup",
-   "channel": "홀앙희",
-   "channel_id": "UCH5Eg4KvlMGPNIHZJSAUH8A",
-   "published": "2026-11-27",
-   "seconds": 31,
-   "views": 28529,
-   "likes": 534,
-   "type": "ad",
+   "id": "xLQtK2aBMh0",
+   "title": "광고❌ 올영 골드등급 코덕의 검증 끝난 12월 올영세일 추천템 모음!! #올영세일 #메이크업",
+   "channel": "겸다미",
+   "channel_id": "UCn_b_mrrhtMGhiLZLCzF7rQ",
+   "published": "2026-11-29",
+   "seconds": 58,
+   "views": 36975,
+   "likes": 577,
+   "type": "creator",
    "tags": [
     "혜택·세일"
    ],
@@ -2599,7 +2631,7 @@
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.8718,
+   "like_rate": 1.5605,
    "new_this_week": true
   },
   {
@@ -2609,17 +2641,59 @@
    "channel_id": "UCh1pBw4VvwGskJsRPrFSaVw",
    "published": "2026-11-26",
    "seconds": 38,
-   "views": 27675,
-   "likes": 406,
+   "views": 36971,
+   "likes": 468,
    "type": "ad",
    "tags": [
     "혜택·세일"
    ],
    "product": [],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.467,
+   "views_gain": 9296,
+   "likes_gain": 62,
+   "like_rate": 1.2659,
+   "new_this_week": true
+  },
+  {
+   "id": "hfhUUe2iaFc",
+   "title": "(광고❌) 2026 마지막 올영세일, 진짜 잘 산 것만 공개합니다! 찐템 연말결산🏆(+구독자 이벤트)",
+   "channel": "고니 goeun",
+   "channel_id": "UC6KODul7GRM5hm6jR-lsnMg",
+   "published": "2026-11-27",
+   "seconds": 1868,
+   "views": 35594,
+   "likes": 429,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [],
+   "words": [],
+   "views_gain": 5147,
+   "likes_gain": 33,
+   "like_rate": 1.2053,
+   "new_this_week": true
+  },
+  {
+   "id": "8rYBQOZeEHc",
+   "title": "(광고❌) 아직도 여름에 쓰던 쿠션 쓰는 거 아니죠?! ❄️겨울에 맞는 쿠션 피부타입별로 추천드릴게요! (ft.메이크업 아티스트 PICK)",
+   "channel": "희소 heeso makeup",
+   "channel_id": "UCrKdzO--uk_NnYhFQ0j1BHg",
+   "published": "2026-11-28",
+   "seconds": 1648,
+   "views": 33084,
+   "likes": 198,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [
+    "베이스"
+   ],
+   "words": [],
+   "views_gain": 15255,
+   "likes_gain": 60,
+   "like_rate": 0.5985,
    "new_this_week": true
   },
   {
@@ -2629,8 +2703,8 @@
    "channel_id": "UC294X8EcA7CyoirMttWUlJQ",
    "published": "2026-11-26",
    "seconds": 31,
-   "views": 27249,
-   "likes": 205,
+   "views": 31749,
+   "likes": 239,
    "type": "ad",
    "tags": [
     "성분·기술",
@@ -2644,9 +2718,108 @@
     "콜라겐",
     "올리브영"
    ],
+   "views_gain": 4500,
+   "likes_gain": 34,
+   "like_rate": 0.7528,
+   "new_this_week": true
+  },
+  {
+   "id": "2V3cTbSIhvE",
+   "title": "올리브영 세일에 사야하는 쌩얼 필승템 #광고! #추천 #올영 #올영추천 #올리브영 #올영세일 #makeup",
+   "channel": "홀앙희",
+   "channel_id": "UCH5Eg4KvlMGPNIHZJSAUH8A",
+   "published": "2026-11-27",
+   "seconds": 31,
+   "views": 29783,
+   "likes": 542,
+   "type": "ad",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [],
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": 1254,
+   "likes_gain": 8,
+   "like_rate": 1.8198,
+   "new_this_week": true
+  },
+  {
+   "id": "Iq0jveNm59g",
+   "title": "광고❌ 올해 마지막 올영세일에서 꼭 사야할것들 ദ്ദി♥︎꒳♥︎) | 12월 올리브영 추천템 20가지 | 겨울 스킨케어, 신상 색조, 간식, 최애 헤어&바디케어",
+   "channel": "민제 meenje",
+   "channel_id": "UClsaLJyAdDlXjyAizmKt-1Q",
+   "published": "2026-11-29",
+   "seconds": 1142,
+   "views": 28321,
+   "likes": 312,
+   "type": "creator",
+   "tags": [
+    "제약·더마",
+    "성분·기술",
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "베이스",
+    "립·색조"
+   ],
+   "words": [
+    "히알루론",
+    "톤업",
+    "글로우",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.7523,
+   "like_rate": 1.1017,
+   "new_this_week": true
+  },
+  {
+   "id": "_mYIDuNVaic",
+   "title": "올해 마지막 올영세일, 딱 하나만 사라한다면?!!",
+   "channel": "예은 yerendipity",
+   "channel_id": "UC_3zuiuxex4cbO76QAUgDuQ",
+   "published": "2026-11-28",
+   "seconds": 54,
+   "views": 28278,
+   "likes": 657,
+   "type": "ad",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [
+    "수분",
+    "올리브영",
+    "1+1"
+   ],
+   "views_gain": 4086,
+   "likes_gain": 61,
+   "like_rate": 2.3234,
+   "new_this_week": true
+  },
+  {
+   "id": "bF0KGCVQLcY",
+   "title": "화장 탈바꿈 하면 될거 아냐ㅇㅇ;;  #광고#LUNA #루나 #올리브그린컨실러 #루나멜티드치크밤",
+   "channel": "좌두",
+   "channel_id": "UCDz7V1ce7L030DPcTLqGVqw",
+   "published": "2026-11-29",
+   "seconds": 57,
+   "views": 28101,
+   "likes": 752,
+   "type": "ad",
+   "tags": [],
+   "product": [
+    "베이스"
+   ],
+   "words": [],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 2.6761,
    "new_this_week": true
   },
   {
@@ -2656,7 +2829,7 @@
    "channel_id": "UCGF1LiJXehlPuy8GQTntqtQ",
    "published": "2026-10-08",
    "seconds": 35,
-   "views": 26684,
+   "views": 27004,
    "likes": 125,
    "type": "ad",
    "tags": [
@@ -2670,10 +2843,30 @@
     "PDRN",
     "시카"
    ],
+   "views_gain": 320,
+   "likes_gain": 0,
+   "like_rate": 0.4629,
+   "new_this_week": false
+  },
+  {
+   "id": "krjZtHirX4A",
+   "title": "(광고❌) 올영크루가 엄선한 12월 올영세일 ㄹㅈㄷ 기획세트",
+   "channel": "승연이zip",
+   "channel_id": "UC7OZLTOl_y6CW_ML8nFC4bw",
+   "published": "2026-11-29",
+   "seconds": 48,
+   "views": 26149,
+   "likes": 275,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.4684,
-   "new_this_week": false
+   "like_rate": 1.0517,
+   "new_this_week": true
   },
   {
    "id": "T7TqmVHM-0s",
@@ -2682,7 +2875,7 @@
    "channel_id": "UCOqZjAYcLXiHPrxhbakcslQ",
    "published": "2026-09-30",
    "seconds": 986,
-   "views": 25789,
+   "views": 25877,
    "likes": 147,
    "type": "creator",
    "tags": [
@@ -2695,35 +2888,100 @@
    "words": [
     "글로우"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.57,
+   "views_gain": 88,
+   "likes_gain": 0,
+   "like_rate": 0.5681,
    "new_this_week": false
   },
   {
-   "id": "_mYIDuNVaic",
-   "title": "올해 마지막 올영세일, 딱 하나만 사라한다면?!!",
-   "channel": "예은 yerendipity",
-   "channel_id": "UC_3zuiuxex4cbO76QAUgDuQ",
-   "published": "2026-11-28",
-   "seconds": 54,
-   "views": 24192,
-   "likes": 596,
+   "id": "Vo65g79ENlo",
+   "title": "#광고 12월 올영세일 꼭사야할 학생템 ㅊㅊ 💜",
+   "channel": "이재eze",
+   "channel_id": "UCznvBVFZZ9fZO8tb3xAyxKA",
+   "published": "2026-11-29",
+   "seconds": 46,
+   "views": 25224,
+   "likes": 611,
    "type": "ad",
    "tags": [
     "혜택·세일"
    ],
    "product": [
-    "스킨케어"
+    "선케어",
+    "베이스"
    ],
    "words": [
+    "PDRN",
+    "선세럼",
+    "톤업",
     "수분",
-    "올리브영",
-    "1+1"
+    "올리브영"
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.4636,
+   "like_rate": 2.4223,
+   "new_this_week": true
+  },
+  {
+   "id": "1h_JzCDnzVQ",
+   "title": "실패 없는 겨울 올영세일 최종편. 광고 ❌ #내돈내산",
+   "channel": "리뷰한다 송미니",
+   "channel_id": "UCk-Y9lv2UGfTfkfNw0j3WPQ",
+   "published": "2026-11-28",
+   "seconds": 52,
+   "views": 24356,
+   "likes": 304,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [],
+   "words": [],
+   "views_gain": 9808,
+   "likes_gain": 71,
+   "like_rate": 1.2482,
+   "new_this_week": true
+  },
+  {
+   "id": "It37CZ3965g",
+   "title": "바르는 척만 한 켄달 전 세계 놀림감ㅋㅋ",
+   "channel": "머니렌즈",
+   "channel_id": "UCtOeeY8qD0FWLXobkzgtqhQ",
+   "published": "2026-11-23",
+   "seconds": 40,
+   "views": 23541,
+   "likes": 59,
+   "type": "ad",
+   "tags": [],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [],
+   "views_gain": 4182,
+   "likes_gain": 4,
+   "like_rate": 0.2506,
+   "new_this_week": true
+  },
+  {
+   "id": "1bvtqtSzEh4",
+   "title": "12월 올영 세일 추천템/광고 ❌ 올영 가면 꼭사야하는 추천템",
+   "channel": "늘리뷰",
+   "channel_id": "UC1oCX3IIsMKawaUOaF3IsZg",
+   "published": "2026-11-25",
+   "seconds": 30,
+   "views": 23080,
+   "likes": 159,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [],
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": 3901,
+   "likes_gain": 8,
+   "like_rate": 0.6889,
    "new_this_week": true
   },
   {
@@ -2742,10 +3000,32 @@
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
+   "views_gain": 0,
+   "likes_gain": 0,
    "like_rate": 0.4813,
    "new_this_week": false
+  },
+  {
+   "id": "Vc_pm1CWxa0",
+   "title": "올영세일 개미친 기획세트 모아옴 #올리브영 #올영세일 #12월올영세일 #올영세일추천템 #올영추천템 #올리브영세일 #올영깡",
+   "channel": "채은",
+   "channel_id": "UCQt1DGijDdForV2fE8qYHwQ",
+   "published": "2026-11-29",
+   "seconds": 20,
+   "views": 22998,
+   "likes": 274,
+   "type": "ad",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [],
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 1.1914,
+   "new_this_week": true
   },
   {
    "id": "GkZa0fN-DB8",
@@ -2763,73 +3043,109 @@
     "립·색조"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
+   "views_gain": 0,
+   "likes_gain": 0,
    "like_rate": 0.1312,
    "new_this_week": false
   },
   {
-   "id": "X-mm6f9oq90",
-   "title": "명품관 선크림 버리고 박정수가 정착해버린 반전 선크림의 정체",
-   "channel": "셀럽조아",
-   "channel_id": "UCu_ILLMcPkdXXj4zocX3nIw",
-   "published": "2026-10-23",
-   "seconds": 17,
-   "views": 20261,
-   "likes": 32,
-   "type": "ad",
-   "tags": [],
+   "id": "yIkb0TJyCBc",
+   "title": "광고❌ 핑잘봄립 추천! 요즘 진짜 잘 쓰는 젤리포!!💕🐾 #올영세일추천템",
+   "channel": "효블리 Hyovely",
+   "channel_id": "UCB44fSGXvnBP6CVp10CenPg",
+   "published": "2026-11-28",
+   "seconds": 46,
+   "views": 22110,
+   "likes": null,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
    "product": [
-    "선케어",
-    "스킨케어"
+    "립·색조"
    ],
    "words": [],
-   "views_gain": null,
+   "views_gain": 4621,
    "likes_gain": null,
-   "like_rate": 0.1579,
-   "new_this_week": false
+   "like_rate": null,
+   "new_this_week": true
   },
   {
-   "id": "91YVWi9Y0Zc",
-   "title": "올리브영 선크림 지성 여드름 피부",
-   "channel": "피부조아정 강민정 - 피부과 전문의",
-   "channel_id": "UCrYNYrJ9hysbd2DiqqYqU9g",
-   "published": "2026-09-19",
-   "seconds": 44,
-   "views": 20209,
-   "likes": 113,
-   "type": "ad",
-   "tags": [],
+   "id": "RuTjNtW0fFs",
+   "title": "(광고X) 12월 올영세일 꼭 사야 할 찐추천템🔥10년째 쓰는 재구매템부터 메이크업 치트키까지!🛒✨",
+   "channel": "오영주 OH!YOUNGJOO",
+   "channel_id": "UCFsSyiKOtZD7YNt8uXHRlzg",
+   "published": "2026-11-28",
+   "seconds": 1599,
+   "views": 21874,
+   "likes": 158,
+   "type": "creator",
+   "tags": [
+    "제형·무드",
+    "혜택·세일"
+   ],
    "product": [
     "선케어",
-    "스킨케어"
+    "베이스"
    ],
    "words": [
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.5592,
-   "new_this_week": false
+   "views_gain": 7766,
+   "likes_gain": 25,
+   "like_rate": 0.7223,
+   "new_this_week": true
   },
   {
-   "id": "It37CZ3965g",
-   "title": "바르는 척만 한 켄달 전 세계 놀림감ㅋㅋ",
-   "channel": "머니렌즈",
-   "channel_id": "UCtOeeY8qD0FWLXobkzgtqhQ",
-   "published": "2026-11-23",
-   "seconds": 40,
-   "views": 19359,
-   "likes": 55,
-   "type": "ad",
-   "tags": [],
+   "id": "HyMEqjqL5Fs",
+   "title": "악건성 주목‼️",
+   "channel": "박비비 VIVI",
+   "channel_id": "UCpSa5CzQedAxXFGfmeeFdIw",
+   "published": "2026-11-29",
+   "seconds": 97,
+   "views": 21329,
+   "likes": 438,
+   "type": "creator",
+   "tags": [
+    "성분·기술",
+    "혜택·세일"
+   ],
    "product": [
     "스킨케어"
    ],
-   "words": [],
+   "words": [
+    "콜라겐",
+    "펩타이드",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.2841,
+   "like_rate": 2.0535,
+   "new_this_week": true
+  },
+  {
+   "id": "u1b8rNOtHrU",
+   "title": "데이트 전날 국룰!",
+   "channel": "팔리아치",
+   "channel_id": "UCBk8oleC_xGffYOg9AyWLog",
+   "published": "2026-11-24",
+   "seconds": 56,
+   "views": 21039,
+   "likes": 437,
+   "type": "ad",
+   "tags": [
+    "스타 모델",
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [],
+   "words": [
+    "모공",
+    "올리브영"
+   ],
+   "views_gain": 4336,
+   "likes_gain": 10,
+   "like_rate": 2.0771,
    "new_this_week": true
   },
   {
@@ -2839,8 +3155,8 @@
    "channel_id": "UCYdYEVp2t0zD5xJu0hKWAgw",
    "published": "2026-11-25",
    "seconds": 1636,
-   "views": 19324,
-   "likes": 250,
+   "views": 20706,
+   "likes": 262,
    "type": "creator",
    "tags": [
     "제약·더마",
@@ -2854,67 +3170,92 @@
     "나이아신",
     "진정"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.2937,
+   "views_gain": 1382,
+   "likes_gain": 12,
+   "like_rate": 1.2653,
    "new_this_week": true
   },
   {
-   "id": "1bvtqtSzEh4",
-   "title": "12월 올영 세일 추천템/광고 ❌ 올영 가면 꼭사야하는 추천템",
-   "channel": "늘리뷰",
-   "channel_id": "UC1oCX3IIsMKawaUOaF3IsZg",
-   "published": "2026-11-25",
-   "seconds": 30,
-   "views": 19179,
-   "likes": 151,
-   "type": "creator",
-   "tags": [
-    "혜택·세일"
+   "id": "91YVWi9Y0Zc",
+   "title": "올리브영 선크림 지성 여드름 피부",
+   "channel": "피부조아정 강민정 - 피부과 전문의",
+   "channel_id": "UCrYNYrJ9hysbd2DiqqYqU9g",
+   "published": "2026-09-19",
+   "seconds": 44,
+   "views": 20587,
+   "likes": 113,
+   "type": "ad",
+   "tags": [],
+   "product": [
+    "선케어",
+    "스킨케어"
    ],
-   "product": [],
    "words": [
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.7873,
-   "new_this_week": true
+   "views_gain": 378,
+   "likes_gain": 0,
+   "like_rate": 0.5489,
+   "new_this_week": false
   },
   {
-   "id": "8rYBQOZeEHc",
-   "title": "(광고❌) 아직도 여름에 쓰던 쿠션 쓰는 거 아니죠?! ❄️겨울에 맞는 쿠션 피부타입별로 추천드릴게요! (ft.메이크업 아티스트 PICK)",
-   "channel": "희소 heeso makeup",
-   "channel_id": "UCrKdzO--uk_NnYhFQ0j1BHg",
+   "id": "X-mm6f9oq90",
+   "title": "명품관 선크림 버리고 박정수가 정착해버린 반전 선크림의 정체",
+   "channel": "셀럽조아",
+   "channel_id": "UCu_ILLMcPkdXXj4zocX3nIw",
+   "published": "2026-10-23",
+   "seconds": 17,
+   "views": 20263,
+   "likes": 32,
+   "type": "ad",
+   "tags": [],
+   "product": [
+    "선케어",
+    "스킨케어"
+   ],
+   "words": [],
+   "views_gain": 2,
+   "likes_gain": 0,
+   "like_rate": 0.1579,
+   "new_this_week": false
+  },
+  {
+   "id": "mH68TBxCKr0",
+   "title": "요즘 최애 여기 다 있음. 광고없는 올영세일 추천템 𝟮𝟭개 🤶🏻🎄✮₊˚",
+   "channel": "데이 DAY",
+   "channel_id": "UCXabf0I5bq2SJMOKhzDK7Gg",
    "published": "2026-11-28",
-   "seconds": 1648,
-   "views": 17829,
-   "likes": 138,
+   "seconds": 1950,
+   "views": 20080,
+   "likes": null,
    "type": "creator",
    "tags": [
     "혜택·세일"
    ],
    "product": [
-    "베이스"
+    "베이스",
+    "립·색조"
    ],
-   "words": [],
-   "views_gain": null,
+   "words": [
+    "진정"
+   ],
+   "views_gain": 4445,
    "likes_gain": null,
-   "like_rate": 0.774,
+   "like_rate": null,
    "new_this_week": true
   },
   {
-   "id": "yIkb0TJyCBc",
-   "title": "광고❌ 핑잘봄립 추천! 요즘 진짜 잘 쓰는 젤리포!!💕🐾 #올영세일추천템",
-   "channel": "효블리 Hyovely",
-   "channel_id": "UCB44fSGXvnBP6CVp10CenPg",
-   "published": "2026-11-28",
-   "seconds": 46,
-   "views": 17489,
-   "likes": null,
-   "type": "creator",
+   "id": "nxoJ2Bb-Dug",
+   "title": "리센느(RESCENE) - 약국도 리센느의 향으로~ | 큐립연고",
+   "channel": "에브리센느",
+   "channel_id": "UC4uq8cnhpfozAmkshVdKWMw",
+   "published": "2026-11-26",
+   "seconds": 44,
+   "views": 19799,
+   "likes": 1373,
+   "type": "ad",
    "tags": [
-    "혜택·세일"
+    "제약·더마"
    ],
    "product": [
     "립·색조"
@@ -2922,32 +3263,43 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": null,
+   "like_rate": 6.9347,
    "new_this_week": true
   },
   {
-   "id": "u1b8rNOtHrU",
-   "title": "데이트 전날 국룰!",
-   "channel": "팔리아치",
-   "channel_id": "UCBk8oleC_xGffYOg9AyWLog",
-   "published": "2026-11-24",
-   "seconds": 56,
-   "views": 16703,
-   "likes": 427,
-   "type": "ad",
+   "id": "QIR8Lhd1g1g",
+   "title": "광고❌ 12월 올영세일🫒 지성·여드름 피부 N통째 재구매한 인생템만 싹 털어옴🔥 (2026 연말결산) 신상템 살까? 말까? 정해드림⭕️",
+   "channel": "조말랭Jomalraeng",
+   "channel_id": "UCYdYEVp2t0zD5xJu0hKWAgw",
+   "published": "2026-11-29",
+   "seconds": 1902,
+   "views": 19601,
+   "likes": 226,
+   "type": "creator",
    "tags": [
-    "스타 모델",
+    "제약·더마",
+    "성분·기술",
     "제형·무드",
     "혜택·세일"
    ],
-   "product": [],
+   "product": [
+    "베이스",
+    "립·색조"
+   ],
    "words": [
+    "펩타이드",
+    "나이아신",
+    "시카",
+    "히알루론",
+    "글로우",
     "모공",
+    "수분",
+    "쿨링",
     "올리브영"
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 2.5564,
+   "like_rate": 1.153,
    "new_this_week": true
   },
   {
@@ -2957,8 +3309,8 @@
    "channel_id": "UC7tJ_OL3Qtw1GVjeHHN4mjA",
    "published": "2026-11-26",
    "seconds": 39,
-   "views": 16363,
-   "likes": 329,
+   "views": 17673,
+   "likes": 332,
    "type": "ad",
    "tags": [
     "성분·기술",
@@ -2973,34 +3325,9 @@
     "펩타이드",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.0106,
-   "new_this_week": true
-  },
-  {
-   "id": "mH68TBxCKr0",
-   "title": "요즘 최애 여기 다 있음. 광고없는 올영세일 추천템 𝟮𝟭개 🤶🏻🎄✮₊˚",
-   "channel": "데이 DAY",
-   "channel_id": "UCXabf0I5bq2SJMOKhzDK7Gg",
-   "published": "2026-11-28",
-   "seconds": 1950,
-   "views": 15635,
-   "likes": null,
-   "type": "creator",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [
-    "베이스",
-    "립·색조"
-   ],
-   "words": [
-    "진정"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": null,
+   "views_gain": 1310,
+   "likes_gain": 3,
+   "like_rate": 1.8786,
    "new_this_week": true
   },
   {
@@ -3010,133 +3337,17 @@
    "channel_id": "UCEqknXLI8591lskApM0pE1A",
    "published": "2026-11-26",
    "seconds": 22,
-   "views": 14657,
-   "likes": 359,
+   "views": 15821,
+   "likes": 368,
    "type": "ad",
    "tags": [],
    "product": [
     "베이스"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.4493,
-   "new_this_week": true
-  },
-  {
-   "id": "1h_JzCDnzVQ",
-   "title": "실패 없는 겨울 올영세일 최종편. 광고 ❌ #내돈내산",
-   "channel": "리뷰한다 송미니",
-   "channel_id": "UCk-Y9lv2UGfTfkfNw0j3WPQ",
-   "published": "2026-11-28",
-   "seconds": 52,
-   "views": 14548,
-   "likes": 233,
-   "type": "creator",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.6016,
-   "new_this_week": true
-  },
-  {
-   "id": "RuTjNtW0fFs",
-   "title": "(광고X) 12월 올영세일 꼭 사야 할 찐추천템🔥10년째 쓰는 재구매템부터 메이크업 치트키까지!🛒✨",
-   "channel": "오영주 OH!YOUNGJOO",
-   "channel_id": "UCFsSyiKOtZD7YNt8uXHRlzg",
-   "published": "2026-11-28",
-   "seconds": 1599,
-   "views": 14108,
-   "likes": 133,
-   "type": "creator",
-   "tags": [
-    "제형·무드",
-    "혜택·세일"
-   ],
-   "product": [
-    "선케어",
-    "베이스"
-   ],
-   "words": [
-    "주름",
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.9427,
-   "new_this_week": true
-  },
-  {
-   "id": "aYPfWvmerH4",
-   "title": "올리브영 존예 섀도우 딱 알려줄게!!(저장 필수) #유료광고",
-   "channel": "현징이",
-   "channel_id": "UCT0hOMxD29g2B6BrK6QTIag",
-   "published": "2026-11-27",
-   "seconds": 25,
-   "views": 13568,
-   "likes": 401,
-   "type": "ad",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [
-    "립·색조"
-   ],
-   "words": [
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.9555,
-   "new_this_week": true
-  },
-  {
-   "id": "I1XSfj98yu0",
-   "title": "#광고 올영세일에 속지마;; 12월 올영세일 전략개꿀팁🚨",
-   "channel": "유나러부",
-   "channel_id": "UCduTIiPlLEaqtyGQ2u7H-vg",
-   "published": "2026-11-25",
-   "seconds": 56,
-   "views": 13038,
-   "likes": 269,
-   "type": "ad",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.0632,
-   "new_this_week": true
-  },
-  {
-   "id": "Hv3sjxVqInI",
-   "title": "*광고 개맛도리 녀석을 발견함(앙) #올영세일 #립추천 #틴트추천 #메이크업 #makeup #추천",
-   "channel": "김와짝",
-   "channel_id": "UCw5wXTGBqrjOKgo2pPeNArw",
-   "published": "2026-11-26",
-   "seconds": 17,
-   "views": 12895,
-   "likes": 355,
-   "type": "ad",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [
-    "립·색조"
-   ],
-   "words": [
-    "주름",
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.753,
+   "views_gain": 1164,
+   "likes_gain": 9,
+   "like_rate": 2.326,
    "new_this_week": true
   },
   {
@@ -3146,8 +3357,8 @@
    "channel_id": "UCOqZjAYcLXiHPrxhbakcslQ",
    "published": "2026-11-24",
    "seconds": 806,
-   "views": 12890,
-   "likes": 87,
+   "views": 14330,
+   "likes": 92,
    "type": "creator",
    "tags": [],
    "product": [
@@ -3157,107 +3368,34 @@
    "words": [
     "어성초"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.6749,
+   "views_gain": 1440,
+   "likes_gain": 5,
+   "like_rate": 0.642,
    "new_this_week": true
   },
   {
-   "id": "hufUP_HyFPo",
-   "title": "나만 알기 아까운 겨울 기초 정착템🥵🔥 #에스트라 #유료광고",
-   "channel": "현징이",
-   "channel_id": "UCT0hOMxD29g2B6BrK6QTIag",
-   "published": "2026-11-24",
-   "seconds": 25,
-   "views": 12459,
-   "likes": 402,
-   "type": "ad",
-   "tags": [
-    "제약·더마",
-    "혜택·세일"
-   ],
-   "product": [
-    "선케어",
-    "스킨케어"
-   ],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 3.2266,
-   "new_this_week": true
-  },
-  {
-   "id": "uXdv5ClwS5Q",
-   "title": "안사면 손해인 올영세일 때 꼭 사야하는거 #광고! #추천 #올영 #올영세일 #올영추천 #올리브영",
-   "channel": "홀앙희",
-   "channel_id": "UCH5Eg4KvlMGPNIHZJSAUH8A",
-   "published": "2026-11-28",
-   "seconds": 36,
-   "views": 12060,
-   "likes": 253,
-   "type": "ad",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [],
-   "words": [
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.0978,
-   "new_this_week": true
-  },
-  {
-   "id": "nD4GkrtVGqU",
-   "title": "광고❌ 약사자매의 장벽크림 6개 팩폭리뷰 (수부지, 중건성 찐 후기)",
-   "channel": "한알두알",
-   "channel_id": "UCWNAVcHqYqPzO6RDvLrGahA",
+   "id": "Hv3sjxVqInI",
+   "title": "*광고 개맛도리 녀석을 발견함(앙) #올영세일 #립추천 #틴트추천 #메이크업 #makeup #추천",
+   "channel": "김와짝",
+   "channel_id": "UCw5wXTGBqrjOKgo2pPeNArw",
    "published": "2026-11-26",
-   "seconds": 678,
-   "views": 11973,
-   "likes": 42,
-   "type": "creator",
-   "tags": [
-    "제약·더마",
-    "성분·기술"
-   ],
-   "product": [
-    "스킨케어"
-   ],
-   "words": [
-    "세라마이드",
-    "시카",
-    "진정"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.3508,
-   "new_this_week": true
-  },
-  {
-   "id": "yNPZ-atLYuk",
-   "title": "12월 올영세일 추천템!!/ 절대 실패없는 올영 찐 추천/ 광고 절대 ❌",
-   "channel": "늘리뷰",
-   "channel_id": "UC1oCX3IIsMKawaUOaF3IsZg",
-   "published": "2026-11-24",
-   "seconds": 34,
-   "views": 11789,
-   "likes": 107,
+   "seconds": 17,
+   "views": 13455,
+   "likes": 359,
    "type": "ad",
    "tags": [
     "혜택·세일"
    ],
    "product": [
-    "베이스",
     "립·색조"
    ],
    "words": [
+    "주름",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.9076,
+   "views_gain": 560,
+   "likes_gain": 4,
+   "like_rate": 2.6682,
    "new_this_week": true
   },
   {
@@ -3267,8 +3405,8 @@
    "channel_id": "UCem0s_50gLmV91r_xMs3b6Q",
    "published": "2026-11-29",
    "seconds": 1881,
-   "views": 9239,
-   "likes": 82,
+   "views": 12842,
+   "likes": 100,
    "type": "creator",
    "tags": [
     "성분·기술",
@@ -3282,9 +3420,225 @@
    "words": [
     "콜라겐"
    ],
+   "views_gain": 3603,
+   "likes_gain": 18,
+   "like_rate": 0.7787,
+   "new_this_week": true
+  },
+  {
+   "id": "hufUP_HyFPo",
+   "title": "나만 알기 아까운 겨울 기초 정착템🥵🔥 #에스트라 #유료광고",
+   "channel": "현징이",
+   "channel_id": "UCT0hOMxD29g2B6BrK6QTIag",
+   "published": "2026-11-24",
+   "seconds": 25,
+   "views": 12726,
+   "likes": 403,
+   "type": "ad",
+   "tags": [
+    "제약·더마",
+    "혜택·세일"
+   ],
+   "product": [
+    "선케어",
+    "스킨케어"
+   ],
+   "words": [],
+   "views_gain": 267,
+   "likes_gain": 1,
+   "like_rate": 3.1667,
+   "new_this_week": true
+  },
+  {
+   "id": "scadRtLr97I",
+   "title": "40대 뷰티쇼호스트 퇴근 후 홈케어✨",
+   "channel": "종희비행기",
+   "channel_id": "UC91hDMARTS2NMQKaOj-zThw",
+   "published": "2026-11-26",
+   "seconds": 77,
+   "views": 12448,
+   "likes": 33,
+   "type": "creator",
+   "tags": [
+    "성분·기술"
+   ],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [
+    "PDRN",
+    "탄력"
+   ],
+   "views_gain": 5922,
+   "likes_gain": 5,
+   "like_rate": 0.2651,
+   "new_this_week": true
+  },
+  {
+   "id": "fz9jLV-aFM4",
+   "title": "광고❌ D-Day 올영세일 립은 이거보고가기 !!! 올영돌격 ㄱㄱㄱ",
+   "channel": "코덕순",
+   "channel_id": "UCa6F7kUQnN8fmLBnSRSpY_g",
+   "published": "2026-11-29",
+   "seconds": 19,
+   "views": 12406,
+   "likes": 276,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [
+    "선케어",
+    "립·색조"
+   ],
+   "words": [
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.8875,
+   "like_rate": 2.2247,
+   "new_this_week": true
+  },
+  {
+   "id": "nD4GkrtVGqU",
+   "title": "광고❌ 약사자매의 장벽크림 6개 팩폭리뷰 (수부지, 중건성 찐 후기)",
+   "channel": "한알두알",
+   "channel_id": "UCWNAVcHqYqPzO6RDvLrGahA",
+   "published": "2026-11-26",
+   "seconds": 678,
+   "views": 12315,
+   "likes": 43,
+   "type": "creator",
+   "tags": [
+    "제약·더마",
+    "성분·기술"
+   ],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [
+    "세라마이드",
+    "시카",
+    "진정"
+   ],
+   "views_gain": 342,
+   "likes_gain": 1,
+   "like_rate": 0.3492,
+   "new_this_week": true
+  },
+  {
+   "id": "933OCLtlK9E",
+   "title": "광고❌이번에 꼭 사야할 올영세일 추천템💚(강력진정 마스크팩•매끈결 에센스•건성 쿠션•존예 글로스•얼굴형 관리템•사우나 꿀템•장벽케어 클렌저•갓성비 스프레이) / 윤이든 ",
+   "channel": "You need 윤이든",
+   "channel_id": "UC57_jVZTM427hTqYMXf7utA",
+   "published": "2026-11-29",
+   "seconds": 1024,
+   "views": 10819,
+   "likes": null,
+   "type": "creator",
+   "tags": [
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "선케어",
+    "베이스"
+   ],
+   "words": [
+    "톤업",
+    "진정",
+    "모공"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": null,
+   "new_this_week": true
+  },
+  {
+   "id": "YPvgidMjMYM",
+   "title": "광고❌ 올리브영 수분크림 TOP5 검증｜피부과 전문의가 내돈내산 솔직 후기를 공개합니다!",
+   "channel": "피부하면",
+   "channel_id": "UCv7nkXsi4U5PdwuSKiJKPCg",
+   "published": "2026-11-26",
+   "seconds": 492,
+   "views": 10523,
+   "likes": 48,
+   "type": "creator",
+   "tags": [
+    "제약·더마",
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "립·색조",
+    "스킨케어"
+   ],
+   "words": [
+    "수분",
+    "올리브영"
+   ],
+   "views_gain": 3328,
+   "likes_gain": 5,
+   "like_rate": 0.4561,
+   "new_this_week": true
+  },
+  {
+   "id": "4Orba0KF40c",
+   "title": "올영에 최소 1000만원 이상쓴 사람의 개추천템 🚨 ft.올영세일",
+   "channel": "유리 YURI",
+   "channel_id": "UCceUWPM7SkvOmJ3bs9ZYJCw",
+   "published": "2026-11-27",
+   "seconds": 90,
+   "views": 9819,
+   "likes": 184,
+   "type": "creator",
+   "tags": [
+    "스타 모델",
+    "성분·기술",
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [
+    "비타민",
+    "탄력",
+    "올리브영"
+   ],
+   "views_gain": 2154,
+   "likes_gain": 33,
+   "like_rate": 1.8739,
+   "new_this_week": true
+  },
+  {
+   "id": "wBWdvK5klj0",
+   "title": "광고❌ 인생템만 모아온 올영세일 추천템💚 겨울 스킨케어, 올영 쿠션 추천, 봄웜 최애 색조, 헤어 전공 헤어템 | 올리브영 추천템 | 유채 YUCHAE",
+   "channel": "유채 YUCHAE",
+   "channel_id": "UCK_SS-VZj0tQORGbdDnel8A",
+   "published": "2026-11-28",
+   "seconds": 1053,
+   "views": 9478,
+   "likes": 77,
+   "type": "creator",
+   "tags": [
+    "성분·기술",
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "베이스",
+    "립·색조"
+   ],
+   "words": [
+    "엑소좀",
+    "비타민",
+    "글로우",
+    "올리브영"
+   ],
+   "views_gain": 1750,
+   "likes_gain": 9,
+   "like_rate": 0.8124,
    "new_this_week": true
   },
   {
@@ -3294,7 +3648,7 @@
    "channel_id": "UC57_jVZTM427hTqYMXf7utA",
    "published": "2026-11-22",
    "seconds": 544,
-   "views": 8863,
+   "views": 8959,
    "likes": null,
    "type": "creator",
    "tags": [
@@ -3315,9 +3669,34 @@
     "탄력",
     "올리브영"
    ],
-   "views_gain": null,
+   "views_gain": 96,
    "likes_gain": null,
    "like_rate": null,
+   "new_this_week": false
+  },
+  {
+   "id": "6WN0ImdSTsE",
+   "title": "(광고❌) 올영세일 장바구니 채워드립니다🛒 코덕의 색조 찐추천템💚",
+   "channel": "유알비 UareB",
+   "channel_id": "UC1EF4_0XfxjY6yFDwGi6BVA",
+   "published": "2026-11-27",
+   "seconds": 1424,
+   "views": 8903,
+   "likes": 86,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [
+    "베이스",
+    "립·색조"
+   ],
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 0.966,
    "new_this_week": true
   },
   {
@@ -3327,7 +3706,7 @@
    "channel_id": "UCoMNFh_1SZ5-qrkktzdSPGA",
    "published": "2026-11-23",
    "seconds": 579,
-   "views": 8614,
+   "views": 8697,
    "likes": 74,
    "type": "creator",
    "tags": [],
@@ -3339,9 +3718,31 @@
     "미백",
     "수분"
    ],
+   "views_gain": 83,
+   "likes_gain": 0,
+   "like_rate": 0.8509,
+   "new_this_week": true
+  },
+  {
+   "id": "1PfOyfe1tJU",
+   "title": "(광고X)올영세일 기념 스킨케어 화장대털이💚",
+   "channel": "김퍼프PUFF",
+   "channel_id": "UCYUUPZ6nD_OHpVfViJwRFDA",
+   "published": "2026-11-29",
+   "seconds": 124,
+   "views": 7916,
+   "likes": 350,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.8591,
+   "like_rate": 4.4214,
    "new_this_week": true
   },
   {
@@ -3365,69 +3766,10 @@
     "선세럼",
     "탄력"
    ],
-   "views_gain": null,
-   "likes_gain": null,
+   "views_gain": 0,
+   "likes_gain": 0,
    "like_rate": 0.2946,
    "new_this_week": false
-  },
-  {
-   "id": "wBWdvK5klj0",
-   "title": "광고❌ 인생템만 모아온 올영세일 추천템💚 겨울 스킨케어, 올영 쿠션 추천, 봄웜 최애 색조, 헤어 전공 헤어템 | 올리브영 추천템 | 유채 YUCHAE",
-   "channel": "유채 YUCHAE",
-   "channel_id": "UCK_SS-VZj0tQORGbdDnel8A",
-   "published": "2026-11-28",
-   "seconds": 1053,
-   "views": 7728,
-   "likes": 68,
-   "type": "creator",
-   "tags": [
-    "성분·기술",
-    "제형·무드",
-    "혜택·세일"
-   ],
-   "product": [
-    "베이스",
-    "립·색조"
-   ],
-   "words": [
-    "엑소좀",
-    "비타민",
-    "글로우",
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.8799,
-   "new_this_week": true
-  },
-  {
-   "id": "4Orba0KF40c",
-   "title": "올영에 최소 1000만원 이상쓴 사람의 개추천템 🚨 ft.올영세일",
-   "channel": "유리 YURI",
-   "channel_id": "UCceUWPM7SkvOmJ3bs9ZYJCw",
-   "published": "2026-11-27",
-   "seconds": 90,
-   "views": 7665,
-   "likes": 151,
-   "type": "creator",
-   "tags": [
-    "스타 모델",
-    "성분·기술",
-    "제형·무드",
-    "혜택·세일"
-   ],
-   "product": [
-    "스킨케어"
-   ],
-   "words": [
-    "비타민",
-    "탄력",
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.97,
-   "new_this_week": true
   },
   {
    "id": "ojtG0FrTqfM",
@@ -3436,7 +3778,7 @@
    "channel_id": "UCPBXXHL9lapYss3PwwLe0fQ",
    "published": "2026-11-19",
    "seconds": 24,
-   "views": 7389,
+   "views": 7690,
    "likes": 92,
    "type": "ad",
    "tags": [],
@@ -3447,38 +3789,10 @@
    "words": [
     "톤업"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.2451,
+   "views_gain": 301,
+   "likes_gain": 0,
+   "like_rate": 1.1964,
    "new_this_week": false
-  },
-  {
-   "id": "YPvgidMjMYM",
-   "title": "광고❌ 올리브영 수분크림 TOP5 검증｜피부과 전문의가 내돈내산 솔직 후기를 공개합니다!",
-   "channel": "피부하면",
-   "channel_id": "UCv7nkXsi4U5PdwuSKiJKPCg",
-   "published": "2026-11-26",
-   "seconds": 492,
-   "views": 7195,
-   "likes": 43,
-   "type": "creator",
-   "tags": [
-    "제약·더마",
-    "제형·무드",
-    "혜택·세일"
-   ],
-   "product": [
-    "립·색조",
-    "스킨케어"
-   ],
-   "words": [
-    "수분",
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.5976,
-   "new_this_week": true
   },
   {
    "id": "C23BzX4TPeI",
@@ -3487,8 +3801,8 @@
    "channel_id": "UC1oF9ZrjT3Z1nwaRG1c-4bw",
    "published": "2026-10-08",
    "seconds": 33,
-   "views": 7005,
-   "likes": 93,
+   "views": 7025,
+   "likes": 94,
    "type": "ad",
    "tags": [],
    "product": [
@@ -3498,9 +3812,9 @@
    "words": [
     "톤업"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.3276,
+   "views_gain": 20,
+   "likes_gain": 1,
+   "like_rate": 1.3381,
    "new_this_week": false
   },
   {
@@ -3510,17 +3824,17 @@
    "channel_id": "UC294X8EcA7CyoirMttWUlJQ",
    "published": "2026-11-24",
    "seconds": 31,
-   "views": 6869,
-   "likes": 141,
+   "views": 6968,
+   "likes": 143,
    "type": "ad",
    "tags": [],
    "product": [
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.0527,
+   "views_gain": 99,
+   "likes_gain": 2,
+   "like_rate": 2.0522,
    "new_this_week": true
   },
   {
@@ -3530,7 +3844,7 @@
    "channel_id": "UC6gbVH-zlupe0E1iUbnI8XQ",
    "published": "2026-11-24",
    "seconds": 902,
-   "views": 6663,
+   "views": 6691,
    "likes": 45,
    "type": "creator",
    "tags": [
@@ -3553,34 +3867,9 @@
     "미백",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.6754,
-   "new_this_week": true
-  },
-  {
-   "id": "scadRtLr97I",
-   "title": "40대 뷰티쇼호스트 퇴근 후 홈케어✨",
-   "channel": "종희비행기",
-   "channel_id": "UC91hDMARTS2NMQKaOj-zThw",
-   "published": "2026-11-26",
-   "seconds": 77,
-   "views": 6526,
-   "likes": 28,
-   "type": "creator",
-   "tags": [
-    "성분·기술"
-   ],
-   "product": [
-    "스킨케어"
-   ],
-   "words": [
-    "PDRN",
-    "탄력"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.4291,
+   "views_gain": 28,
+   "likes_gain": 0,
+   "like_rate": 0.6725,
    "new_this_week": true
   },
   {
@@ -3590,7 +3879,7 @@
    "channel_id": "UCY-sTVmXRY2JXnVjm9QjYBw",
    "published": "2026-11-27",
    "seconds": 1442,
-   "views": 5783,
+   "views": 6493,
    "likes": null,
    "type": "creator",
    "tags": [
@@ -3610,31 +3899,113 @@
     "진정",
     "올리브영"
    ],
-   "views_gain": null,
+   "views_gain": 710,
    "likes_gain": null,
    "like_rate": null,
    "new_this_week": true
   },
   {
-   "id": "94yQkfX4W8A",
-   "title": "입소문 자자한 일본 역대급 선크림",
-   "channel": "세오의 일본살이",
-   "channel_id": "UCW93TxguFksJh7K4gZL6UqA",
-   "published": "2026-09-27",
-   "seconds": 39,
-   "views": 5629,
-   "likes": 33,
+   "id": "soCfDuAx97Y",
+   "title": "광고❌ 올영세일때 뭘 사야할지 아직도 고민이시라구요?🥹 이번에 구매한 것들 싹 다 공개",
+   "channel": "채우 Chaewoo",
+   "channel_id": "UCOqZjAYcLXiHPrxhbakcslQ",
+   "published": "2026-11-28",
+   "seconds": 1369,
+   "views": 6324,
+   "likes": 58,
+   "type": "creator",
+   "tags": [
+    "제약·더마",
+    "성분·기술",
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "베이스",
+    "립·색조"
+   ],
+   "words": [
+    "세라마이드",
+    "시카",
+    "어성초",
+    "올리브영",
+    "1+1"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 0.9171,
+   "new_this_week": true
+  },
+  {
+   "id": "R-R1FMgArTM",
+   "title": "[광고]딸 목걸이 가격에 기절!!",
+   "channel": "쏭쏭하우스",
+   "channel_id": "UCsksefBaigmWQ-28gqxFIOA",
+   "published": "2026-11-27",
+   "seconds": 18,
+   "views": 6042,
+   "likes": 31,
    "type": "ad",
    "tags": [],
    "product": [
-    "선케어",
-    "스킨케어"
+    "베이스"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.5862,
-   "new_this_week": false
+   "views_gain": 1661,
+   "likes_gain": 5,
+   "like_rate": 0.5131,
+   "new_this_week": true
+  },
+  {
+   "id": "Lyse0PXVk3M",
+   "title": "광고❌ 40대 50대 피부 완전 좋아보이는 건성 인생 쿠션 올리브영 추천템",
+   "channel": "블링수 뷰티",
+   "channel_id": "UCrsAwsy2NfLOfXBw3qhaRYQ",
+   "published": "2026-11-28",
+   "seconds": 45,
+   "views": 5969,
+   "likes": 39,
+   "type": "creator",
+   "tags": [
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "베이스"
+   ],
+   "words": [
+    "글로우",
+    "올리브영"
+   ],
+   "views_gain": 1957,
+   "likes_gain": 11,
+   "like_rate": 0.6534,
+   "new_this_week": true
+  },
+  {
+   "id": "mT8-3AzBlO4",
+   "title": "수능 끝난 공쥬들 주목!! #광고",
+   "channel": "메이뮤 maymew",
+   "channel_id": "UCxsYCApltUjVsu2fg9iacVw",
+   "published": "2026-11-28",
+   "seconds": 69,
+   "views": 5872,
+   "likes": 112,
+   "type": "ad",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [
+    "선케어",
+    "베이스"
+   ],
+   "words": [
+    "모공"
+   ],
+   "views_gain": 1815,
+   "likes_gain": 29,
+   "like_rate": 1.9074,
+   "new_this_week": true
   },
   {
    "id": "4qh0EsFEV70",
@@ -3643,7 +4014,7 @@
    "channel_id": "UCOqZjAYcLXiHPrxhbakcslQ",
    "published": "2026-11-27",
    "seconds": 1076,
-   "views": 5469,
+   "views": 5759,
    "likes": 41,
    "type": "creator",
    "tags": [
@@ -3659,34 +4030,9 @@
     "올리브영",
     "1+1"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.7497,
-   "new_this_week": true
-  },
-  {
-   "id": "1ScnyM5IJ6c",
-   "title": "12월 올영세일 강추 추천템/ 올영 스킨케어 추천 드루와 /광고❌❌",
-   "channel": "늘리뷰",
-   "channel_id": "UC1oCX3IIsMKawaUOaF3IsZg",
-   "published": "2026-11-27",
-   "seconds": 43,
-   "views": 4603,
-   "likes": 49,
-   "type": "creator",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [
-    "베이스",
-    "스킨케어"
-   ],
-   "words": [
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.0645,
+   "views_gain": 290,
+   "likes_gain": 0,
+   "like_rate": 0.7119,
    "new_this_week": true
   },
   {
@@ -3696,7 +4042,7 @@
    "channel_id": "UC7bsnxoyZMvmUfjSi1uFdSg",
    "published": "2026-11-27",
    "seconds": 511,
-   "views": 4530,
+   "views": 5697,
    "likes": null,
    "type": "creator",
    "tags": [
@@ -3715,9 +4061,77 @@
     "수분",
     "올리브영"
    ],
-   "views_gain": null,
+   "views_gain": 1167,
    "likes_gain": null,
    "like_rate": null,
+   "new_this_week": true
+  },
+  {
+   "id": "94yQkfX4W8A",
+   "title": "입소문 자자한 일본 역대급 선크림",
+   "channel": "세오의 일본살이",
+   "channel_id": "UCW93TxguFksJh7K4gZL6UqA",
+   "published": "2026-09-27",
+   "seconds": 39,
+   "views": 5635,
+   "likes": 33,
+   "type": "ad",
+   "tags": [],
+   "product": [
+    "선케어",
+    "스킨케어"
+   ],
+   "words": [],
+   "views_gain": 6,
+   "likes_gain": 0,
+   "like_rate": 0.5856,
+   "new_this_week": false
+  },
+  {
+   "id": "1ScnyM5IJ6c",
+   "title": "12월 올영세일 강추 추천템/ 올영 스킨케어 추천 드루와 /광고❌❌",
+   "channel": "늘리뷰",
+   "channel_id": "UC1oCX3IIsMKawaUOaF3IsZg",
+   "published": "2026-11-27",
+   "seconds": 43,
+   "views": 5258,
+   "likes": 61,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [
+    "베이스",
+    "스킨케어"
+   ],
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": 655,
+   "likes_gain": 12,
+   "like_rate": 1.1601,
+   "new_this_week": true
+  },
+  {
+   "id": "hQV10JxXQAI",
+   "title": "🙏🏼 (광고X)쿠션 유목민 생활 청산하게 만든 인생 쿠션 BEST 5 #올영세일추천템#수부지",
+   "channel": "현소를 찾아서 HYUNSO 🍀",
+   "channel_id": "UClmqCkwdC4w7R4vluatqkfw",
+   "published": "2026-11-29",
+   "seconds": 41,
+   "views": 5251,
+   "likes": 82,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [
+    "베이스"
+   ],
+   "words": [],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 1.5616,
    "new_this_week": true
   },
   {
@@ -3727,8 +4141,8 @@
    "channel_id": "UCHCL-VtQlNJTmPA7oy6HQXg",
    "published": "2026-11-26",
    "seconds": 52,
-   "views": 4526,
-   "likes": 158,
+   "views": 5131,
+   "likes": 174,
    "type": "ad",
    "tags": [
     "제형·무드",
@@ -3740,20 +4154,48 @@
    "words": [
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 3.4909,
+   "views_gain": 605,
+   "likes_gain": 16,
+   "like_rate": 3.3912,
    "new_this_week": true
   },
   {
-   "id": "R-R1FMgArTM",
-   "title": "[광고]딸 목걸이 가격에 기절!!",
-   "channel": "쏭쏭하우스",
-   "channel_id": "UCsksefBaigmWQ-28gqxFIOA",
-   "published": "2026-11-27",
-   "seconds": 18,
-   "views": 4381,
-   "likes": 26,
+   "id": "cCi2zY0_ERg",
+   "title": "이젠 티도 안 나겠다는 리센느 멤버",
+   "channel": "짤잉 Zzal ing",
+   "channel_id": "UCMilw9TMHP-zAoWBiuYZvug",
+   "published": "2026-11-29",
+   "seconds": 24,
+   "views": 4713,
+   "likes": 96,
+   "type": "ad",
+   "tags": [
+    "성분·기술",
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [
+    "PDRN",
+    "수분",
+    "올리브영"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 2.0369,
+   "new_this_week": true
+  },
+  {
+   "id": "wImuR2_AVDs",
+   "title": "파우더 없어도 되는 세미 매트 정석 쿠션의 등장••🪽",
+   "channel": "코코초 COCOCHO",
+   "channel_id": "UCvpD0KP2b7nVLbEAydjjNaQ",
+   "published": "2026-11-29",
+   "seconds": 69,
+   "views": 4567,
+   "likes": 88,
    "type": "ad",
    "tags": [],
    "product": [
@@ -3762,7 +4204,29 @@
    "words": [],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.5935,
+   "like_rate": 1.9269,
+   "new_this_week": true
+  },
+  {
+   "id": "apmldZcZ2qo",
+   "title": "가을 겨울 무조건 써야되는 쿠션1탄🫧(광고일 시 계삭함)#올영세일추천템",
+   "channel": "혜븐hyeven",
+   "channel_id": "UCTHs35hSEbQ7YiAygBtTYtA",
+   "published": "2026-11-29",
+   "seconds": 58,
+   "views": 4482,
+   "likes": 108,
+   "type": "ad",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [
+    "베이스"
+   ],
+   "words": [],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 2.4096,
    "new_this_week": true
   },
   {
@@ -3772,7 +4236,7 @@
    "channel_id": "UCdR4zulaEv3D5H3qS2htzoQ",
    "published": "2026-10-17",
    "seconds": 52,
-   "views": 4268,
+   "views": 4401,
    "likes": 40,
    "type": "ad",
    "tags": [],
@@ -3783,35 +4247,10 @@
    "words": [
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.9372,
+   "views_gain": 133,
+   "likes_gain": 0,
+   "like_rate": 0.9089,
    "new_this_week": false
-  },
-  {
-   "id": "mT8-3AzBlO4",
-   "title": "수능 끝난 공쥬들 주목!! #광고",
-   "channel": "메이뮤 maymew",
-   "channel_id": "UCxsYCApltUjVsu2fg9iacVw",
-   "published": "2026-11-28",
-   "seconds": 69,
-   "views": 4057,
-   "likes": 83,
-   "type": "ad",
-   "tags": [
-    "혜택·세일"
-   ],
-   "product": [
-    "선케어",
-    "베이스"
-   ],
-   "words": [
-    "모공"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.0458,
-   "new_this_week": true
   },
   {
    "id": "QgJOSOHJqvg",
@@ -3820,7 +4259,7 @@
    "channel_id": "UCQ88ZVXCOdKvzhAyDhIZ_BA",
    "published": "2026-11-24",
    "seconds": 371,
-   "views": 4045,
+   "views": 4089,
    "likes": 22,
    "type": "creator",
    "tags": [
@@ -3837,111 +4276,9 @@
     "진정",
     "수분"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.5439,
-   "new_this_week": true
-  },
-  {
-   "id": "Lyse0PXVk3M",
-   "title": "광고❌ 40대 50대 피부 완전 좋아보이는 건성 인생 쿠션 올리브영 추천템",
-   "channel": "블링수 뷰티",
-   "channel_id": "UCrsAwsy2NfLOfXBw3qhaRYQ",
-   "published": "2026-11-28",
-   "seconds": 45,
-   "views": 4012,
-   "likes": 28,
-   "type": "creator",
-   "tags": [
-    "제형·무드",
-    "혜택·세일"
-   ],
-   "product": [
-    "베이스"
-   ],
-   "words": [
-    "글로우",
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.6979,
-   "new_this_week": true
-  },
-  {
-   "id": "0dG1DJ8bYMk",
-   "title": "7일 만에 11만 개 지금은 못 산다",
-   "channel": "리센느의두번째질문",
-   "channel_id": "UC4_kUCHqwM8wRJFNzcTEuPg",
-   "published": "2026-11-27",
-   "seconds": 48,
-   "views": 3540,
-   "likes": 80,
-   "type": "ad",
-   "tags": [
-    "스타 모델",
-    "성분·기술",
-    "제형·무드",
-    "혜택·세일"
-   ],
-   "product": [
-    "스킨케어"
-   ],
-   "words": [
-    "PDRN",
-    "모공"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 2.2599,
-   "new_this_week": true
-  },
-  {
-   "id": "aij9Yq74d0g",
-   "title": "#광고 N번째 소개하는 나의 최애 효소 클렌저",
-   "channel": "메이뮤 maymew",
-   "channel_id": "UCxsYCApltUjVsu2fg9iacVw",
-   "published": "2026-11-26",
-   "seconds": 88,
-   "views": 3375,
-   "likes": 39,
-   "type": "creator",
-   "tags": [
-    "스타 모델",
-    "제형·무드"
-   ],
-   "product": [],
-   "words": [
-    "모공"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.1556,
-   "new_this_week": true
-  },
-  {
-   "id": "MOAUrvYWX_M",
-   "title": "#광고 올영세일 역대급 기획세트 ㅊㅊ🤍",
-   "channel": "이재eze",
-   "channel_id": "UCznvBVFZZ9fZO8tb3xAyxKA",
-   "published": "2026-11-24",
-   "seconds": 30,
-   "views": 3365,
-   "likes": 61,
-   "type": "ad",
-   "tags": [
-    "제형·무드",
-    "혜택·세일"
-   ],
-   "product": [
-    "베이스"
-   ],
-   "words": [
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.8128,
+   "views_gain": 44,
+   "likes_gain": 0,
+   "like_rate": 0.538,
    "new_this_week": true
   },
   {
@@ -3951,8 +4288,8 @@
    "channel_id": "UC1EF4_0XfxjY6yFDwGi6BVA",
    "published": "2026-11-28",
    "seconds": 1122,
-   "views": 3332,
-   "likes": 40,
+   "views": 3863,
+   "likes": 45,
    "type": "creator",
    "tags": [
     "혜택·세일"
@@ -3967,9 +4304,132 @@
     "수분",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.2005,
+   "views_gain": 531,
+   "likes_gain": 5,
+   "like_rate": 1.1649,
+   "new_this_week": true
+  },
+  {
+   "id": "0dG1DJ8bYMk",
+   "title": "7일 만에 11만 개 지금은 못 산다",
+   "channel": "리센느의두번째질문",
+   "channel_id": "UC4_kUCHqwM8wRJFNzcTEuPg",
+   "published": "2026-11-27",
+   "seconds": 48,
+   "views": 3685,
+   "likes": 84,
+   "type": "ad",
+   "tags": [
+    "스타 모델",
+    "성분·기술",
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [
+    "PDRN",
+    "모공"
+   ],
+   "views_gain": 145,
+   "likes_gain": 4,
+   "like_rate": 2.2795,
+   "new_this_week": true
+  },
+  {
+   "id": "aij9Yq74d0g",
+   "title": "#광고 N번째 소개하는 나의 최애 효소 클렌저",
+   "channel": "메이뮤 maymew",
+   "channel_id": "UCxsYCApltUjVsu2fg9iacVw",
+   "published": "2026-11-26",
+   "seconds": 88,
+   "views": 3666,
+   "likes": 41,
+   "type": "creator",
+   "tags": [
+    "스타 모델",
+    "제형·무드"
+   ],
+   "product": [],
+   "words": [
+    "모공"
+   ],
+   "views_gain": 291,
+   "likes_gain": 2,
+   "like_rate": 1.1184,
+   "new_this_week": true
+  },
+  {
+   "id": "JzyOV-pWi84",
+   "title": "설마 나도 올리브톤..? 에스쁘아 쿠션 리뷰 *광고",
+   "channel": "풀소유",
+   "channel_id": "UCyYRK1qwlPXr6yFoz7lOFYQ",
+   "published": "2026-11-29",
+   "seconds": 41,
+   "views": 3620,
+   "likes": 53,
+   "type": "ad",
+   "tags": [
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "베이스"
+   ],
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": 1580,
+   "likes_gain": 15,
+   "like_rate": 1.4641,
+   "new_this_week": true
+  },
+  {
+   "id": "MOAUrvYWX_M",
+   "title": "#광고 올영세일 역대급 기획세트 ㅊㅊ🤍",
+   "channel": "이재eze",
+   "channel_id": "UCznvBVFZZ9fZO8tb3xAyxKA",
+   "published": "2026-11-24",
+   "seconds": 30,
+   "views": 3490,
+   "likes": 61,
+   "type": "ad",
+   "tags": [
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "베이스"
+   ],
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": 125,
+   "likes_gain": 0,
+   "like_rate": 1.7479,
+   "new_this_week": true
+  },
+  {
+   "id": "AEHWzHdvtpc",
+   "title": "아내가 앉자마자 편하다고 한 테슬라 목쿠션",
+   "channel": "soir_ee",
+   "channel_id": "UCOy2EZczoaL8iOWOIvWXQrg",
+   "published": "2026-11-27",
+   "seconds": 23,
+   "views": 3460,
+   "likes": 27,
+   "type": "ad",
+   "tags": [
+    "스타 모델"
+   ],
+   "product": [
+    "베이스"
+   ],
+   "words": [],
+   "views_gain": 615,
+   "likes_gain": 4,
+   "like_rate": 0.7803,
    "new_this_week": true
   },
   {
@@ -3979,7 +4439,7 @@
    "channel_id": "UC9-uFfcriWi-sw1fj7emSyg",
    "published": "2026-11-22",
    "seconds": 640,
-   "views": 3100,
+   "views": 3107,
    "likes": 31,
    "type": "creator",
    "tags": [
@@ -3994,32 +4454,10 @@
     "나이아신",
     "수분"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.0,
-   "new_this_week": true
-  },
-  {
-   "id": "AEHWzHdvtpc",
-   "title": "아내가 앉자마자 편하다고 한 테슬라 목쿠션",
-   "channel": "soir_ee",
-   "channel_id": "UCOy2EZczoaL8iOWOIvWXQrg",
-   "published": "2026-11-27",
-   "seconds": 23,
-   "views": 2845,
-   "likes": 23,
-   "type": "ad",
-   "tags": [
-    "스타 모델"
-   ],
-   "product": [
-    "베이스"
-   ],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.8084,
-   "new_this_week": true
+   "views_gain": 7,
+   "likes_gain": 0,
+   "like_rate": 0.9977,
+   "new_this_week": false
   },
   {
    "id": "clH77dWnjj0",
@@ -4028,8 +4466,8 @@
    "channel_id": "UCX9F_fi6Dzfa5-NUTARfaPg",
    "published": "2026-11-24",
    "seconds": 495,
-   "views": 2605,
-   "likes": 34,
+   "views": 2708,
+   "likes": 37,
    "type": "creator",
    "tags": [
     "스타 모델",
@@ -4040,9 +4478,9 @@
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.3052,
+   "views_gain": 103,
+   "likes_gain": 3,
+   "like_rate": 1.3663,
    "new_this_week": true
   },
   {
@@ -4052,7 +4490,7 @@
    "channel_id": "UCU4hKyXi1fKsZGLIthsWzTQ",
    "published": "2026-11-28",
    "seconds": 48,
-   "views": 2381,
+   "views": 2399,
    "likes": 2,
    "type": "ad",
    "tags": [
@@ -4070,9 +4508,9 @@
     "수분",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.084,
+   "views_gain": 18,
+   "likes_gain": 0,
+   "like_rate": 0.0834,
    "new_this_week": true
   },
   {
@@ -4082,7 +4520,7 @@
    "channel_id": "UChLr0rJAhEZZTUKT577QECA",
    "published": "2026-11-24",
    "seconds": 82,
-   "views": 2232,
+   "views": 2330,
    "likes": 28,
    "type": "creator",
    "tags": [
@@ -4094,9 +4532,9 @@
    "words": [
     "모공"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.2545,
+   "views_gain": 98,
+   "likes_gain": 0,
+   "like_rate": 1.2017,
    "new_this_week": true
   },
   {
@@ -4106,7 +4544,7 @@
    "channel_id": "UC8hzk_TPvWnEUp5Cwa0DJgQ",
    "published": "2026-11-24",
    "seconds": 19,
-   "views": 2113,
+   "views": 2119,
    "likes": 3,
    "type": "creator",
    "tags": [
@@ -4117,9 +4555,9 @@
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.142,
+   "views_gain": 6,
+   "likes_gain": 0,
+   "like_rate": 0.1416,
    "new_this_week": true
   },
   {
@@ -4129,7 +4567,7 @@
    "channel_id": "UCCapyciQ07tS7mFIOBj03IA",
    "published": "2026-11-23",
    "seconds": 16,
-   "views": 2085,
+   "views": 2089,
    "likes": 22,
    "type": "ad",
    "tags": [],
@@ -4137,9 +4575,9 @@
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.0552,
+   "views_gain": 4,
+   "likes_gain": 0,
+   "like_rate": 1.0531,
    "new_this_week": true
   },
   {
@@ -4149,7 +4587,7 @@
    "channel_id": "UC-_D6NxZg1l2RrvOzzt2Dfw",
    "published": "2026-11-23",
    "seconds": 18,
-   "views": 2070,
+   "views": 2073,
    "likes": 10,
    "type": "creator",
    "tags": [],
@@ -4157,34 +4595,37 @@
     "베이스"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.4831,
+   "views_gain": 3,
+   "likes_gain": 0,
+   "like_rate": 0.4824,
    "new_this_week": true
   },
   {
-   "id": "JzyOV-pWi84",
-   "title": "설마 나도 올리브톤..? 에스쁘아 쿠션 리뷰 *광고",
-   "channel": "풀소유",
-   "channel_id": "UCyYRK1qwlPXr6yFoz7lOFYQ",
+   "id": "4DJK3MhNTj0",
+   "title": "올영세일💚오특 2일차!(광고❌)네이밍x서뮤뮤 립신상!크림블러셔zip프레시안 모브 블러셔, 어뮤즈 오트로즈, 촉촉 데일리쿠션 올영추천",
+   "channel": "쎄씰 Cécile",
+   "channel_id": "UCem0s_50gLmV91r_xMs3b6Q",
    "published": "2026-11-29",
-   "seconds": 41,
-   "views": 2040,
-   "likes": 38,
-   "type": "ad",
+   "seconds": 3808,
+   "views": 1934,
+   "likes": 57,
+   "type": "creator",
    "tags": [
+    "성분·기술",
     "제형·무드",
     "혜택·세일"
    ],
    "product": [
-    "베이스"
+    "베이스",
+    "립·색조"
    ],
    "words": [
-    "올리브영"
+    "비타민",
+    "글로우"
    ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 1.8627,
+   "like_rate": 2.9473,
    "new_this_week": true
   },
   {
@@ -4194,7 +4635,7 @@
    "channel_id": "UCI-5RT2lDQRc_kOB_ltV3Iw",
    "published": "2026-11-24",
    "seconds": 27,
-   "views": 1905,
+   "views": 1913,
    "likes": 15,
    "type": "ad",
    "tags": [],
@@ -4203,9 +4644,61 @@
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.7874,
+   "views_gain": 8,
+   "likes_gain": 0,
+   "like_rate": 0.7841,
+   "new_this_week": true
+  },
+  {
+   "id": "BJVGMq9i4EI",
+   "title": "#광고 @begins_official_ 동글동글 블루 팝핑보바 먹기 💧 #비긴스바이정샘물 #비긴스 #수분미스트 #수분세럼",
+   "channel": "박햄식",
+   "channel_id": "UCA1GlWYDuQUVAdwL2pMlw2Q",
+   "published": "2026-11-26",
+   "seconds": 59,
+   "views": 1895,
+   "likes": 29,
+   "type": "ad",
+   "tags": [],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [
+    "수분"
+   ],
+   "views_gain": 157,
+   "likes_gain": 3,
+   "like_rate": 1.5303,
+   "new_this_week": true
+  },
+  {
+   "id": "lOS6PSY11S4",
+   "title": "(광고X) 올리브영 수분세럼 1·2·3위 비교💧 토리든·에스트라·파티온 손등 흡수력 테스트 #올리브영추천템 #수분세럼",
+   "channel": "혜삐의 뷰티룸",
+   "channel_id": "UCvPq1SxKu6UWcLHcP4hUMBA",
+   "published": "2026-11-28",
+   "seconds": 16,
+   "views": 1862,
+   "likes": 6,
+   "type": "creator",
+   "tags": [
+    "성분·기술",
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [
+    "시카",
+    "히알루론",
+    "진정",
+    "수분",
+    "올리브영"
+   ],
+   "views_gain": 199,
+   "likes_gain": 1,
+   "like_rate": 0.3222,
    "new_this_week": true
   },
   {
@@ -4226,8 +4719,8 @@
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
+   "views_gain": 0,
+   "likes_gain": 0,
    "like_rate": 0.2746,
    "new_this_week": true
   },
@@ -4238,7 +4731,7 @@
    "channel_id": "UCRgdwNaIgxOhiTFrHsoLwkQ",
    "published": "2026-11-22",
    "seconds": 19,
-   "views": 1765,
+   "views": 1770,
    "likes": 18,
    "type": "ad",
    "tags": [
@@ -4248,62 +4741,10 @@
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.0198,
-   "new_this_week": true
-  },
-  {
-   "id": "BJVGMq9i4EI",
-   "title": "#광고 @begins_official_ 동글동글 블루 팝핑보바 먹기 💧 #비긴스바이정샘물 #비긴스 #수분미스트 #수분세럼",
-   "channel": "박햄식",
-   "channel_id": "UCA1GlWYDuQUVAdwL2pMlw2Q",
-   "published": "2026-11-26",
-   "seconds": 59,
-   "views": 1738,
-   "likes": 26,
-   "type": "ad",
-   "tags": [],
-   "product": [
-    "스킨케어"
-   ],
-   "words": [
-    "수분"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.496,
-   "new_this_week": true
-  },
-  {
-   "id": "lOS6PSY11S4",
-   "title": "(광고X) 올리브영 수분세럼 1·2·3위 비교💧 토리든·에스트라·파티온 손등 흡수력 테스트 #올리브영추천템 #수분세럼",
-   "channel": "혜삐의 뷰티룸",
-   "channel_id": "UCvPq1SxKu6UWcLHcP4hUMBA",
-   "published": "2026-11-28",
-   "seconds": 16,
-   "views": 1663,
-   "likes": 5,
-   "type": "creator",
-   "tags": [
-    "성분·기술",
-    "제형·무드",
-    "혜택·세일"
-   ],
-   "product": [
-    "스킨케어"
-   ],
-   "words": [
-    "시카",
-    "히알루론",
-    "진정",
-    "수분",
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.3007,
-   "new_this_week": true
+   "views_gain": 5,
+   "likes_gain": 0,
+   "like_rate": 1.0169,
+   "new_this_week": false
   },
   {
    "id": "tmWa8gidluQ",
@@ -4312,7 +4753,7 @@
    "channel_id": "UCEmxbvU8gyD64F19tkBc7vg",
    "published": "2026-11-28",
    "seconds": 20,
-   "views": 1511,
+   "views": 1764,
    "likes": 3,
    "type": "ad",
    "tags": [
@@ -4325,9 +4766,60 @@
    "words": [
     "수분"
    ],
+   "views_gain": 253,
+   "likes_gain": 0,
+   "like_rate": 0.1701,
+   "new_this_week": true
+  },
+  {
+   "id": "KUP83VvhrGU",
+   "title": "리센느 원이에 이어 제나가 광고계 씹어먹고 있음  #한스킨 #클렌징오일 #블랙헤드",
+   "channel": "큐리컷",
+   "channel_id": "UC6fuKrAW2kMo53mvtu_IBXw",
+   "published": "2026-11-29",
+   "seconds": 35,
+   "views": 1657,
+   "likes": 20,
+   "type": "ad",
+   "tags": [
+    "성분·기술",
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [
+    "PDRN",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.1985,
+   "like_rate": 1.207,
+   "new_this_week": true
+  },
+  {
+   "id": "UZl8KM-DN_s",
+   "title": "(광고❌) 올영 전직원의 찐기초템(세럼편)✨ #올리브영 #올영세일추천템 #올영세일 #올리브영세일 #세럼 #세럼추천 #아누아 #이즈앤트리 #아비브 #여드름케어 #트러블 #색소침착",
+   "channel": "지유니",
+   "channel_id": "UCjysdxi_m-y730kwmvbDjMA",
+   "published": "2026-11-29",
+   "seconds": 48,
+   "views": 1551,
+   "likes": 20,
+   "type": "creator",
+   "tags": [
+    "혜택·세일"
+   ],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": null,
+   "likes_gain": null,
+   "like_rate": 1.2895,
    "new_this_week": true
   },
   {
@@ -4337,8 +4829,8 @@
    "channel_id": "UCfPFiBWidNSh85ccwjj2WFg",
    "published": "2026-11-24",
    "seconds": 38,
-   "views": 1494,
-   "likes": 18,
+   "views": 1540,
+   "likes": 17,
    "type": "ad",
    "tags": [
     "혜택·세일"
@@ -4349,9 +4841,9 @@
    "words": [
     "수분"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.2048,
+   "views_gain": 46,
+   "likes_gain": -1,
+   "like_rate": 1.1039,
    "new_this_week": true
   },
   {
@@ -4361,8 +4853,8 @@
    "channel_id": "UCKKSk9QtcCzTqsiRzYd8g_Q",
    "published": "2026-11-27",
    "seconds": 70,
-   "views": 1409,
-   "likes": 11,
+   "views": 1496,
+   "likes": 12,
    "type": "creator",
    "tags": [
     "성분·기술",
@@ -4376,9 +4868,9 @@
     "레티놀",
     "글로우"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.7807,
+   "views_gain": 87,
+   "likes_gain": 1,
+   "like_rate": 0.8021,
    "new_this_week": true
   },
   {
@@ -4388,37 +4880,17 @@
    "channel_id": "UCjlI0vOAIADrh7MyKHWd3Jw",
    "published": "2026-11-26",
    "seconds": 28,
-   "views": 1366,
-   "likes": 8,
+   "views": 1386,
+   "likes": 9,
    "type": "ad",
    "tags": [],
    "product": [
     "베이스"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.5857,
-   "new_this_week": true
-  },
-  {
-   "id": "PWNg8_Au1LE",
-   "title": "광고 촬영 끝나고도 계속 쓰는 제나 세럼 #세럼 #스킨케어 #리센느",
-   "channel": "뷰티픽 화장품 추천",
-   "channel_id": "UCs0oki8gYv4tD10jZT7O5DQ",
-   "published": "2026-11-24",
-   "seconds": 18,
-   "views": 1284,
-   "likes": 8,
-   "type": "ad",
-   "tags": [],
-   "product": [
-    "스킨케어"
-   ],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.6231,
+   "views_gain": 20,
+   "likes_gain": 1,
+   "like_rate": 0.6494,
    "new_this_week": true
   },
   {
@@ -4428,7 +4900,7 @@
    "channel_id": "UCu00yIxYtKaEyiG-ELDb2-g",
    "published": "2026-11-24",
    "seconds": 53,
-   "views": 1283,
+   "views": 1295,
    "likes": 2,
    "type": "ad",
    "tags": [
@@ -4440,9 +4912,29 @@
    "words": [
     "수분"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.1559,
+   "views_gain": 12,
+   "likes_gain": 0,
+   "like_rate": 0.1544,
+   "new_this_week": true
+  },
+  {
+   "id": "PWNg8_Au1LE",
+   "title": "광고 촬영 끝나고도 계속 쓰는 제나 세럼 #세럼 #스킨케어 #리센느",
+   "channel": "뷰티픽 화장품 추천",
+   "channel_id": "UCs0oki8gYv4tD10jZT7O5DQ",
+   "published": "2026-11-24",
+   "seconds": 18,
+   "views": 1285,
+   "likes": 8,
+   "type": "ad",
+   "tags": [],
+   "product": [
+    "스킨케어"
+   ],
+   "words": [],
+   "views_gain": 1,
+   "likes_gain": 0,
+   "like_rate": 0.6226,
    "new_this_week": true
   },
   {
@@ -4452,7 +4944,7 @@
    "channel_id": "UCD32e4DGYtoselIHhCUiT3w",
    "published": "2026-11-25",
    "seconds": 28,
-   "views": 1256,
+   "views": 1277,
    "likes": 1,
    "type": "ad",
    "tags": [
@@ -4468,9 +4960,34 @@
     "선세럼",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.0796,
+   "views_gain": 21,
+   "likes_gain": 0,
+   "like_rate": 0.0783,
+   "new_this_week": true
+  },
+  {
+   "id": "sg0T4rLdTgM",
+   "title": "난 원래 아이돌 연말 무대를 사랑해~! 💖",
+   "channel": "채하나 CHAE HANA",
+   "channel_id": "UC8UyBg2k3nSk3avtszjwiIQ",
+   "published": "2026-11-27",
+   "seconds": 39,
+   "views": 1262,
+   "likes": 6,
+   "type": "ad",
+   "tags": [
+    "스타 모델",
+    "혜택·세일"
+   ],
+   "product": [
+    "베이스"
+   ],
+   "words": [
+    "올리브영"
+   ],
+   "views_gain": 77,
+   "likes_gain": 1,
+   "like_rate": 0.4754,
    "new_this_week": true
   },
   {
@@ -4493,8 +5010,8 @@
    "words": [
     "글로우"
    ],
-   "views_gain": null,
-   "likes_gain": null,
+   "views_gain": 0,
+   "likes_gain": 0,
    "like_rate": 0.1594,
    "new_this_week": true
   },
@@ -4505,7 +5022,7 @@
    "channel_id": "UC-ZM5RNicjmT-gWXZOkwBZQ",
    "published": "2026-11-27",
    "seconds": 18,
-   "views": 1227,
+   "views": 1229,
    "likes": 3,
    "type": "creator",
    "tags": [],
@@ -4515,9 +5032,30 @@
    "words": [
     "수분"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.2445,
+   "views_gain": 2,
+   "likes_gain": 0,
+   "like_rate": 0.2441,
+   "new_this_week": true
+  },
+  {
+   "id": "H13K5Bhr4gs",
+   "title": "눈에 들어가도 안 시리다는 선우용여 선크림",
+   "channel": "누가쓰길래",
+   "channel_id": "UCa1XLNBxI7KTb3SFcvd-RCA",
+   "published": "2026-11-23",
+   "seconds": 16,
+   "views": 1226,
+   "likes": 4,
+   "type": "ad",
+   "tags": [],
+   "product": [
+    "선케어",
+    "스킨케어"
+   ],
+   "words": [],
+   "views_gain": 7,
+   "likes_gain": 0,
+   "like_rate": 0.3263,
    "new_this_week": true
   },
   {
@@ -4527,7 +5065,7 @@
    "channel_id": "UC4U8YLCaIrDMQO1kIQhPPiQ",
    "published": "2026-11-26",
    "seconds": 22,
-   "views": 1220,
+   "views": 1221,
    "likes": 2,
    "type": "ad",
    "tags": [
@@ -4541,55 +5079,9 @@
    "words": [
     "수분"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.1639,
-   "new_this_week": true
-  },
-  {
-   "id": "H13K5Bhr4gs",
-   "title": "눈에 들어가도 안 시리다는 선우용여 선크림",
-   "channel": "누가쓰길래",
-   "channel_id": "UCa1XLNBxI7KTb3SFcvd-RCA",
-   "published": "2026-11-23",
-   "seconds": 16,
-   "views": 1219,
-   "likes": 4,
-   "type": "ad",
-   "tags": [],
-   "product": [
-    "선케어",
-    "스킨케어"
-   ],
-   "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.3281,
-   "new_this_week": true
-  },
-  {
-   "id": "sg0T4rLdTgM",
-   "title": "난 원래 아이돌 연말 무대를 사랑해~! 💖",
-   "channel": "채하나 CHAE HANA",
-   "channel_id": "UC8UyBg2k3nSk3avtszjwiIQ",
-   "published": "2026-11-27",
-   "seconds": 39,
-   "views": 1185,
-   "likes": 5,
-   "type": "ad",
-   "tags": [
-    "스타 모델",
-    "혜택·세일"
-   ],
-   "product": [
-    "베이스"
-   ],
-   "words": [
-    "올리브영"
-   ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.4219,
+   "views_gain": 1,
+   "likes_gain": 0,
+   "like_rate": 0.1638,
    "new_this_week": true
   },
   {
@@ -4599,7 +5091,7 @@
    "channel_id": "UCF1oy1pj-Q49YJ_oNRhprWg",
    "published": "2026-11-28",
    "seconds": 42,
-   "views": 1176,
+   "views": 1171,
    "likes": 7,
    "type": "ad",
    "tags": [
@@ -4610,9 +5102,36 @@
     "스킨케어"
    ],
    "words": [],
+   "views_gain": -5,
+   "likes_gain": 0,
+   "like_rate": 0.5978,
+   "new_this_week": true
+  },
+  {
+   "id": "ZFQu2todrMs",
+   "title": "#광고  엄미새의 하루",
+   "channel": "혜이니",
+   "channel_id": "UC95kjr3z0xnEmWqNMy3zGWg",
+   "published": "2026-11-29",
+   "seconds": 46,
+   "views": 1166,
+   "likes": 3,
+   "type": "ad",
+   "tags": [
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "선케어",
+    "베이스"
+   ],
+   "words": [
+    "톤업",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 0.5952,
+   "like_rate": 0.2573,
    "new_this_week": true
   },
   {
@@ -4622,7 +5141,7 @@
    "channel_id": "UCjMOCWqdQY4k-hcM6D4nqkQ",
    "published": "2026-11-25",
    "seconds": 20,
-   "views": 1138,
+   "views": 1144,
    "likes": 3,
    "type": "creator",
    "tags": [
@@ -4633,9 +5152,9 @@
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.2636,
+   "views_gain": 6,
+   "likes_gain": 0,
+   "like_rate": 0.2622,
    "new_this_week": true
   },
   {
@@ -4645,7 +5164,7 @@
    "channel_id": "UCFYHXYWr2yzyUmSiduja_aQ",
    "published": "2026-11-24",
    "seconds": 53,
-   "views": 1132,
+   "views": 1140,
    "likes": 12,
    "type": "ad",
    "tags": [],
@@ -4653,9 +5172,9 @@
     "스킨케어"
    ],
    "words": [],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 1.0601,
+   "views_gain": 8,
+   "likes_gain": 0,
+   "like_rate": 1.0526,
    "new_this_week": true
   },
   {
@@ -4665,7 +5184,7 @@
    "channel_id": "UCK3CEJF9CmdlhIA2AvwIiXA",
    "published": "2026-11-27",
    "seconds": 22,
-   "views": 1102,
+   "views": 1114,
    "likes": 4,
    "type": "creator",
    "tags": [
@@ -4679,9 +5198,9 @@
     "톤업",
     "물광"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.363,
+   "views_gain": 12,
+   "likes_gain": 0,
+   "like_rate": 0.3591,
    "new_this_week": true
   },
   {
@@ -4691,7 +5210,7 @@
    "channel_id": "UCdQrFVArzORCe-1-dEnKVHw",
    "published": "2026-11-24",
    "seconds": 39,
-   "views": 1017,
+   "views": 1019,
    "likes": 4,
    "type": "creator",
    "tags": [
@@ -4705,9 +5224,9 @@
     "미백",
     "올리브영"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 0.3933,
+   "views_gain": 2,
+   "likes_gain": 0,
+   "like_rate": 0.3925,
    "new_this_week": true
   },
   {
@@ -4731,9 +5250,42 @@
     "물광",
     "수분"
    ],
+   "views_gain": 0,
+   "likes_gain": 0,
+   "like_rate": 3.2028,
+   "new_this_week": true
+  },
+  {
+   "id": "ho05K9GbgI4",
+   "title": "광고❌12월 올영세일🫒초민감성 지성의 찐 애정템 9가지",
+   "channel": "피부연구원 레모이",
+   "channel_id": "UCQ88ZVXCOdKvzhAyDhIZ_BA",
+   "published": "2026-11-28",
+   "seconds": 370,
+   "views": 709,
+   "likes": 6,
+   "type": "creator",
+   "tags": [
+    "스타 모델",
+    "성분·기술",
+    "제형·무드",
+    "혜택·세일"
+   ],
+   "product": [
+    "립·색조",
+    "바디·헤어"
+   ],
+   "words": [
+    "세라마이드",
+    "나이아신",
+    "진정",
+    "수분",
+    "쿨링",
+    "올리브영"
+   ],
    "views_gain": null,
    "likes_gain": null,
-   "like_rate": 3.2028,
+   "like_rate": 0.8463,
    "new_this_week": true
   },
   {
@@ -4743,7 +5295,7 @@
    "channel_id": "UC7Lqe35QHPDeRWMYW8DnzHQ",
    "published": "2026-11-23",
    "seconds": 23,
-   "views": 506,
+   "views": 509,
    "likes": 26,
    "type": "ad",
    "tags": [
@@ -4757,9 +5309,9 @@
     "물광",
     "수분"
    ],
-   "views_gain": null,
-   "likes_gain": null,
-   "like_rate": 5.1383,
+   "views_gain": 3,
+   "likes_gain": 0,
+   "like_rate": 5.1081,
    "new_this_week": true
   }
  ],
@@ -4768,52 +5320,48 @@
    "keyword": "콜라겐",
    "points": [
     {
-     "week": "2026-08-31",
-     "value": 9.4548
-    },
-    {
      "week": "2026-09-07",
-     "value": 9.30655
+     "value": 14.49462
     },
     {
      "week": "2026-09-14",
-     "value": 11.06088
+     "value": 17.22693
     },
     {
      "week": "2026-09-21",
-     "value": 8.36761
+     "value": 13.03225
     },
     {
      "week": "2026-09-28",
-     "value": 9.10669
+     "value": 14.18336
     },
     {
      "week": "2026-10-05",
-     "value": 9.79491
+     "value": 15.25523
     },
     {
      "week": "2026-10-12",
-     "value": 11.17425
+     "value": 17.4035
     },
     {
      "week": "2026-10-19",
-     "value": 10.37702
+     "value": 16.16185
     },
     {
      "week": "2026-10-26",
-     "value": 10.84722
+     "value": 16.89417
     },
     {
      "week": "2026-11-02",
-     "value": 9.22661
+     "value": 14.37011
     },
     {
      "week": "2026-11-09",
-     "value": 7.81602
+     "value": 12.17317
     },
     {
      "week": "2026-11-16",
-     "value": 8.44391
+     "value": 13.1511
     }
    ],
    "change": 8.0
@@ -4822,52 +5370,48 @@
    "keyword": "엑소좀",
    "points": [
     {
-     "week": "2026-08-31",
-     "value": 23.08973
-    },
-    {
      "week": "2026-09-07",
-     "value": 22.55881
+     "value": 22.96523
     },
     {
      "week": "2026-09-14",
-     "value": 22.57963
+     "value": 22.98643
     },
     {
      "week": "2026-09-21",
-     "value": 17.85342
+     "value": 18.17507
     },
     {
      "week": "2026-09-28",
-     "value": 22.66291
+     "value": 23.07121
     },
     {
      "week": "2026-10-05",
-     "value": 29.29419
+     "value": 29.82195
     },
     {
      "week": "2026-10-12",
-     "value": 25.6194
+     "value": 26.08096
     },
     {
      "week": "2026-10-19",
-     "value": 21.55944
+     "value": 21.94785
     },
     {
      "week": "2026-10-26",
-     "value": 20.98688
+     "value": 21.36498
     },
     {
      "week": "2026-11-02",
-     "value": 21.07016
+     "value": 21.44976
     },
     {
      "week": "2026-11-09",
-     "value": 20.54965
+     "value": 20.91988
     },
     {
      "week": "2026-11-16",
-     "value": 19.86258
+     "value": 20.22043
     }
    ],
    "change": -3.3
@@ -4876,52 +5420,48 @@
    "keyword": "레티놀",
    "points": [
     {
-     "week": "2026-08-31",
-     "value": 76.71247
-    },
-    {
      "week": "2026-09-07",
-     "value": 71.1118
+     "value": 72.39296
     },
     {
      "week": "2026-09-14",
-     "value": 67.78055
+     "value": 69.00169
     },
     {
      "week": "2026-09-21",
-     "value": 65.63606
+     "value": 66.81856
     },
     {
      "week": "2026-09-28",
-     "value": 70.03955
+     "value": 71.30139
     },
     {
      "week": "2026-10-05",
-     "value": 65.90672
+     "value": 67.0941
     },
     {
      "week": "2026-10-12",
-     "value": 65.79221
+     "value": 66.97753
     },
     {
      "week": "2026-10-19",
-     "value": 59.06724
+     "value": 60.13141
     },
     {
      "week": "2026-10-26",
-     "value": 72.52758
+     "value": 73.83425
     },
     {
      "week": "2026-11-02",
-     "value": 75.58817
+     "value": 76.94997
     },
     {
      "week": "2026-11-09",
-     "value": 72.17364
+     "value": 73.47392
     },
     {
      "week": "2026-11-16",
-     "value": 68.5509
+     "value": 69.78592
     }
    ],
    "change": -5.0
@@ -4930,52 +5470,48 @@
    "keyword": "글로우 쿠션",
    "points": [
     {
-     "week": "2026-08-31",
-     "value": 0.14534
-    },
-    {
      "week": "2026-09-07",
-     "value": 0.15915
+     "value": 0.24787
     },
     {
      "week": "2026-09-14",
-     "value": 0.14534
+     "value": 0.22637
     },
     {
      "week": "2026-09-21",
-     "value": 0.16206
+     "value": 0.2524
     },
     {
      "week": "2026-09-28",
-     "value": 0.1497
+     "value": 0.23316
     },
     {
      "week": "2026-10-05",
-     "value": 0.17586
+     "value": 0.27391
     },
     {
      "week": "2026-10-12",
-     "value": 0.13081
+     "value": 0.20373
     },
     {
      "week": "2026-10-19",
-     "value": 0.15043
+     "value": 0.23429
     },
     {
      "week": "2026-10-26",
-     "value": 0.14098
+     "value": 0.21958
     },
     {
      "week": "2026-11-02",
-     "value": 0.14825
+     "value": 0.23089
     },
     {
      "week": "2026-11-09",
-     "value": 0.16932
+     "value": 0.26372
     },
     {
      "week": "2026-11-16",
-     "value": 0.15842
+     "value": 0.24674
     }
    ],
    "change": -6.4
@@ -4984,52 +5520,48 @@
    "keyword": "세라마이드",
    "points": [
     {
-     "week": "2026-08-31",
-     "value": 12.38809
-    },
-    {
      "week": "2026-09-07",
-     "value": 12.34645
+     "value": 12.56888
     },
     {
      "week": "2026-09-14",
-     "value": 14.68873
+     "value": 14.95337
     },
     {
      "week": "2026-09-21",
-     "value": 11.33666
+     "value": 11.5409
     },
     {
      "week": "2026-09-28",
-     "value": 12.53383
+     "value": 12.75964
     },
     {
      "week": "2026-10-05",
-     "value": 12.89818
+     "value": 13.13056
     },
     {
      "week": "2026-10-12",
-     "value": 14.09535
+     "value": 14.3493
     },
     {
      "week": "2026-10-19",
-     "value": 12.24234
+     "value": 12.4629
     },
     {
      "week": "2026-10-26",
-     "value": 14.07453
+     "value": 14.3281
     },
     {
      "week": "2026-11-02",
-     "value": 15.11555
+     "value": 15.38787
     },
     {
      "week": "2026-11-09",
-     "value": 15.87549
+     "value": 16.1615
     },
     {
      "week": "2026-11-16",
-     "value": 14.61586
+     "value": 14.87918
     }
    ],
    "change": -7.9
@@ -5038,52 +5570,48 @@
    "keyword": "선세럼",
    "points": [
     {
-     "week": "2026-08-31",
-     "value": 13.04393
-    },
-    {
      "week": "2026-09-07",
-     "value": 12.63793
+     "value": 12.86562
     },
     {
      "week": "2026-09-14",
-     "value": 11.20133
+     "value": 11.40313
     },
     {
      "week": "2026-09-21",
-     "value": 9.06724
+     "value": 9.2306
     },
     {
      "week": "2026-09-28",
-     "value": 8.96314
+     "value": 9.12462
     },
     {
      "week": "2026-10-05",
-     "value": 8.52592
+     "value": 8.67952
     },
     {
      "week": "2026-10-12",
-     "value": 8.53633
+     "value": 8.69012
     },
     {
      "week": "2026-10-19",
-     "value": 7.0789
+     "value": 7.20644
     },
     {
      "week": "2026-10-26",
-     "value": 7.34957
+     "value": 7.48198
     },
     {
      "week": "2026-11-02",
-     "value": 8.86945
+     "value": 9.02924
     },
     {
      "week": "2026-11-09",
-     "value": 7.90131
+     "value": 8.04366
     },
     {
      "week": "2026-11-16",
-     "value": 7.0789
+     "value": 7.20644
     }
    ],
    "change": -10.4
@@ -5092,52 +5620,48 @@
    "keyword": "올리브영 세일",
    "points": [
     {
-     "week": "2026-08-31",
-     "value": 100
-    },
-    {
      "week": "2026-09-07",
-     "value": 22.11741
+     "value": 34.44708
     },
     {
      "week": "2026-09-14",
-     "value": 13.31085
+     "value": 20.73118
     },
     {
      "week": "2026-09-21",
-     "value": 16.70978
+     "value": 26.0249
     },
     {
      "week": "2026-09-28",
-     "value": 17.8086
+     "value": 27.73627
     },
     {
      "week": "2026-10-05",
-     "value": 16.19017
+     "value": 25.21561
     },
     {
      "week": "2026-10-12",
-     "value": 16.4031
+     "value": 25.54725
     },
     {
      "week": "2026-10-19",
-     "value": 27.75395
+     "value": 43.2258
     },
     {
      "week": "2026-10-26",
-     "value": 53.03265
+     "value": 82.59649
     },
     {
      "week": "2026-11-02",
-     "value": 64.20691
+     "value": 100
     },
     {
      "week": "2026-11-09",
-     "value": 23.37829
+     "value": 36.41086
     },
     {
      "week": "2026-11-16",
-     "value": 20.19956
+     "value": 31.4601
     }
    ],
    "change": -13.6
@@ -5146,52 +5670,48 @@
    "keyword": "톤업크림",
    "points": [
     {
-     "week": "2026-08-31",
-     "value": 1.91857
-    },
-    {
      "week": "2026-09-07",
-     "value": 1.84881
+     "value": 2.87945
     },
     {
      "week": "2026-09-14",
-     "value": 1.79648
+     "value": 2.79796
     },
     {
      "week": "2026-09-21",
-     "value": 1.53994
+     "value": 2.39841
     },
     {
      "week": "2026-09-28",
-     "value": 1.80084
+     "value": 2.80475
     },
     {
      "week": "2026-10-05",
-     "value": 1.6802
+     "value": 2.61686
     },
     {
      "week": "2026-10-12",
-     "value": 1.77395
+     "value": 2.76287
     },
     {
      "week": "2026-10-19",
-     "value": 1.73325
+     "value": 2.69949
     },
     {
      "week": "2026-10-26",
-     "value": 2.45781
+     "value": 3.82795
     },
     {
      "week": "2026-11-02",
-     "value": 2.51522
+     "value": 3.91737
     },
     {
      "week": "2026-11-09",
-     "value": 2.60534
+     "value": 4.05772
     },
     {
      "week": "2026-11-16",
-     "value": 2.1802
+     "value": 3.39558
     }
    ],
    "change": -16.3
@@ -5200,52 +5720,48 @@
    "keyword": "립글로스",
    "points": [
     {
-     "week": "2026-08-31",
-     "value": 0.45202
-    },
-    {
      "week": "2026-09-07",
-     "value": 0.52106
+     "value": 0.81154
     },
     {
      "week": "2026-09-14",
-     "value": 0.54868
+     "value": 0.85455
     },
     {
      "week": "2026-09-21",
-     "value": 0.47383
+     "value": 0.73797
     },
     {
      "week": "2026-09-28",
-     "value": 0.50871
+     "value": 0.7923
     },
     {
      "week": "2026-10-05",
-     "value": 0.50217
+     "value": 0.78211
     },
     {
      "week": "2026-10-12",
-     "value": 0.55813
+     "value": 0.86926
     },
     {
      "week": "2026-10-19",
-     "value": 0.54214
+     "value": 0.84436
     },
     {
      "week": "2026-10-26",
-     "value": 1.23472
+     "value": 1.92303
     },
     {
      "week": "2026-11-02",
-     "value": 1.47308
+     "value": 2.29428
     },
     {
      "week": "2026-11-09",
-     "value": 1.65695
+     "value": 2.58064
     },
     {
      "week": "2026-11-16",
-     "value": 1.19038
+     "value": 1.85398
     }
    ],
    "change": -28.2
@@ -5254,52 +5770,48 @@
    "keyword": "PDRN",
    "points": [
     {
-     "week": "2026-08-31",
-     "value": 100
-    },
-    {
      "week": "2026-09-07",
-     "value": 63.325
+     "value": 64.46587
     },
     {
      "week": "2026-09-14",
-     "value": 53.98709
+     "value": 54.95972
     },
     {
      "week": "2026-09-21",
-     "value": 59.91047
+     "value": 60.98982
     },
     {
      "week": "2026-09-28",
-     "value": 70.20612
+     "value": 71.47096
     },
     {
      "week": "2026-10-05",
-     "value": 65.59442
+     "value": 66.77617
     },
     {
      "week": "2026-10-12",
-     "value": 73.20424
+     "value": 74.5231
     },
     {
      "week": "2026-10-19",
-     "value": 71.75723
+     "value": 73.05002
     },
     {
      "week": "2026-10-26",
-     "value": 55.48615
+     "value": 56.48579
     },
     {
      "week": "2026-11-02",
-     "value": 85.42577
+     "value": 86.96481
     },
     {
      "week": "2026-11-09",
-     "value": 98.23027
+     "value": 100
     },
     {
      "week": "2026-11-16",
-     "value": 54.17447
+     "value": 55.15048
     }
    ],
    "change": -44.8
@@ -5308,135 +5820,135 @@
  "ad_keywords": [
   {
    "keyword": "올리브영",
-   "count": 34,
-   "views": 10176174,
-   "prev": null
+   "count": 36,
+   "views": 10381004,
+   "prev": 34
   },
   {
    "keyword": "수분",
-   "count": 16,
-   "views": 4342013,
-   "prev": null
+   "count": 18,
+   "views": 4533108,
+   "prev": 16
+  },
+  {
+   "keyword": "PDRN",
+   "count": 8,
+   "views": 994049,
+   "prev": 5
   },
   {
    "keyword": "모공",
    "count": 7,
-   "views": 6053691,
-   "prev": null
+   "views": 6101515,
+   "prev": 7
+  },
+  {
+   "keyword": "톤업",
+   "count": 6,
+   "views": 299745,
+   "prev": 4
   },
   {
    "keyword": "시카",
    "count": 5,
-   "views": 4011103,
-   "prev": null
-  },
-  {
-   "keyword": "PDRN",
-   "count": 5,
-   "views": 806262,
-   "prev": null
+   "views": 4142207,
+   "prev": 5
   },
   {
    "keyword": "진정",
    "count": 5,
-   "views": 553243,
-   "prev": null
+   "views": 555666,
+   "prev": 5
   },
   {
    "keyword": "글로우",
    "count": 4,
-   "views": 703212,
-   "prev": null
-  },
-  {
-   "keyword": "톤업",
-   "count": 4,
-   "views": 271247,
-   "prev": null
+   "views": 711987,
+   "prev": 4
   },
   {
    "keyword": "탄력",
    "count": 3,
-   "views": 3638543,
-   "prev": null
+   "views": 3773293,
+   "prev": 3
   },
   {
    "keyword": "주름",
    "count": 3,
-   "views": 187488,
-   "prev": null
+   "views": 195391,
+   "prev": 3
+  },
+  {
+   "keyword": "선세럼",
+   "count": 3,
+   "views": 34308,
+   "prev": 2
   },
   {
    "keyword": "세라마이드",
    "count": 2,
-   "views": 2373507,
-   "prev": null
+   "views": 2378180,
+   "prev": 2
   },
   {
    "keyword": "나이아신",
    "count": 2,
-   "views": 390199,
-   "prev": null
+   "views": 390228,
+   "prev": 2
   },
   {
    "keyword": "미백",
    "count": 2,
-   "views": 247154,
-   "prev": null
+   "views": 249104,
+   "prev": 2
   },
   {
    "keyword": "콜라겐",
    "count": 2,
-   "views": 43612,
-   "prev": null
+   "views": 49422,
+   "prev": 2
   },
   {
    "keyword": "히알루론",
    "count": 2,
-   "views": 36741,
-   "prev": null
-  },
-  {
-   "keyword": "선세럼",
-   "count": 2,
-   "views": 9063,
-   "prev": null
+   "views": 40759,
+   "prev": 2
   },
   {
    "keyword": "물광",
    "count": 2,
-   "views": 1349,
-   "prev": null
+   "views": 1352,
+   "prev": 2
   },
   {
    "keyword": "쿨링",
    "count": 1,
-   "views": 387818,
-   "prev": null
+   "views": 387829,
+   "prev": 1
   },
   {
    "keyword": "어성초",
    "count": 1,
    "views": 118415,
-   "prev": null
+   "prev": 1
   },
   {
    "keyword": "레티놀",
    "count": 1,
-   "views": 108716,
-   "prev": null
+   "views": 108879,
+   "prev": 1
   },
   {
    "keyword": "1+1",
    "count": 1,
-   "views": 24192,
-   "prev": null
+   "views": 28278,
+   "prev": 1
   },
   {
    "keyword": "펩타이드",
    "count": 1,
-   "views": 16363,
-   "prev": null
+   "views": 17673,
+   "prev": 1
   }
  ],
  "blog": [
@@ -5444,1531 +5956,75 @@
    "keyword": "콜라겐",
    "week": 7000,
    "estimated": true,
-   "total": 5172304,
-   "prev": null
-  },
-  {
-   "keyword": "올리브영 세일",
-   "week": 7000,
-   "estimated": true,
-   "total": 542967,
-   "prev": null
+   "total": 5173658,
+   "prev": 7000
   },
   {
    "keyword": "PDRN",
    "week": 3500,
    "estimated": true,
-   "total": 323104,
-   "prev": null
-  },
-  {
-   "keyword": "레티놀",
-   "week": 3500,
-   "estimated": true,
-   "total": 384409,
-   "prev": null
+   "total": 323453,
+   "prev": 3500
   },
   {
    "keyword": "세라마이드",
    "week": 3500,
    "estimated": true,
-   "total": 1034071,
-   "prev": null
+   "total": 1034742,
+   "prev": 3500
+  },
+  {
+   "keyword": "올리브영 세일",
+   "week": 3500,
+   "estimated": true,
+   "total": 544161,
+   "prev": 7000
   },
   {
    "keyword": "선세럼",
    "week": 2333,
    "estimated": true,
-   "total": 414315,
-   "prev": null
+   "total": 414613,
+   "prev": 2333
+  },
+  {
+   "keyword": "레티놀",
+   "week": 2333,
+   "estimated": true,
+   "total": 384657,
+   "prev": 3500
   },
   {
    "keyword": "톤업크림",
    "week": 2333,
    "estimated": true,
-   "total": 626158,
-   "prev": null
+   "total": 626188,
+   "prev": 2333
   },
   {
    "keyword": "엑소좀",
    "week": 1167,
    "estimated": true,
-   "total": 201159,
-   "prev": null
+   "total": 201194,
+   "prev": 1167
   },
   {
    "keyword": "립글로스",
    "week": 1167,
    "estimated": true,
-   "total": 249901,
-   "prev": null
+   "total": 249893,
+   "prev": 1167
   },
   {
    "keyword": "글로우 쿠션",
    "week": 1000,
    "estimated": true,
-   "total": 145007,
-   "prev": null
+   "total": 145032,
+   "prev": 1000
   }
  ],
  "instagram": [],
- "brands": [
-  {
-   "brand": "메디큐브",
-   "count": 3,
-   "views": 3019,
-   "channel_id": "UCa8pMUKdiOLQqAKtD6oWrQg",
-   "videos": [
-    {
-     "id": "_F0SnZSVuAQ",
-     "title": "#광고 @medicube_korea 파란통 모공패드💙AHA·PHA로 각질·피지 케어, 원데이 세럼까지 레이어드해 쫀쫀한 모공 관리! #메디큐브 #제로모공패드 #패드추천 #모공패드",
-     "channel": "르미💛",
-     "channel_id": "UCmCieHylCR6QZfAfhgmR1ww",
-     "published": "2026-11-07",
-     "seconds": 33,
-     "views": 1294,
-     "likes": 10,
-     "type": "ad",
-     "tags": [],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "모공"
-     ],
-     "like_rate": 0.7728
-    },
-    {
-     "id": "1r9GdFaPJnI",
-     "title": "#광고 올영 빌런들..... 근데 이건 사야겠는데..?💙 메디큐브 제로모공패드 💙단 7일간 진행되는 올영세일 혜택이니까놓치지 말고 올리브영에서#메디큐브 #제로모공패드 #올영세일",
-     "channel": "아무것도하지않으면아무일도일어나지않는다",
-     "channel_id": "UCg5i_Z6R3YWovkZ4MrnjoDg",
-     "published": "2026-11-28",
-     "seconds": 33,
-     "views": 895,
-     "likes": 4,
-     "type": "ad",
-     "tags": [
-      "혜택·세일"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "모공",
-      "올리브영"
-     ],
-     "like_rate": 0.4469
-    },
-    {
-     "id": "JV1wJ8HZjZI",
-     "title": "비누 팔던 청년의 회사, 연매출 1조 5천억을 넘겼다 (메디큐브) #shorts",
-     "channel": "첫삽",
-     "channel_id": "UCjg1nkVDLl-7WiXxMkoBuqg",
-     "published": "2026-11-25",
-     "seconds": 74,
-     "views": 830,
-     "likes": 24,
-     "type": "ad",
-     "tags": [],
-     "product": [],
-     "words": [],
-     "like_rate": 2.8916
-    }
-   ],
-   "logo": "https://yt3.ggpht.com/KSSX6KmfEXBlQgfh8UdQa4lSNwnoirq_iD591sy-M-1GLhe4B9oOVCMFCeEFIreHOpfkXBK4aQ=s240-c-k-c0x00ffffff-no-rj"
-  },
-  {
-   "brand": "달바",
-   "count": 14,
-   "views": 50073,
-   "channel_id": "UC5aDl92qZxBDGphaeAVLfCw",
-   "videos": [
-    {
-     "id": "7UaQq1QeaOI",
-     "title": "이런 미스트 또 없습니다…🥹✨ #미스트추천 #속건조 #달바 #달바미스트",
-     "channel": "또니DDonieBEAUTY",
-     "channel_id": "UC7YZs-gjYRCuDRPPym9Pm9g",
-     "published": "2026-11-07",
-     "seconds": 41,
-     "views": 23956,
-     "likes": 52,
-     "type": "ad",
-     "tags": [
-      "성분·기술",
-      "제형·무드"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "엑소좀",
-      "펩타이드",
-      "수분",
-      "탄력"
-     ],
-     "like_rate": 0.2171
-    },
-    {
-     "id": "XGWdowTQ7lk",
-     "title": "달바 쿠션 리뉴얼됐다고 해서 써봤더니 #shorts #디렉터파이",
-     "channel": "디렉터파이",
-     "channel_id": "UCqrNqg3UgVoD3Sa-F_TxuSA",
-     "published": "2026-11-12",
-     "seconds": 33,
-     "views": 15632,
-     "likes": 82,
-     "type": "ad",
-     "tags": [],
-     "product": [
-      "베이스"
-     ],
-     "words": [],
-     "like_rate": 0.5246
-    },
-    {
-     "id": "fvq3EWZP_P4",
-     "title": "달바 크림 둘 중 뭐 사요?🤔 둘 다 써보고 골라드림 #shorts",
-     "channel": "윤새 Yoonsae",
-     "channel_id": "UC8cBqbVAQVltRE039s_H6nA",
-     "published": "2026-11-11",
-     "seconds": 53,
-     "views": 1468,
-     "likes": 12,
-     "type": "ad",
-     "tags": [
-      "성분·기술",
-      "제형·무드"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "비타민"
-     ],
-     "like_rate": 0.8174
-    },
-    {
-     "id": "aJDit5jic7I",
-     "title": "#광고 30대 워킹맘의 5분 메이크업 루틴✨ #달바 #달바선크림 #톤업선크림 #파데프리 #뷰티",
-     "channel": "나경이남편",
-     "channel_id": "UCIALMFMt2rAWV_iKtD7O4OA",
-     "published": "2026-11-21",
-     "seconds": 62,
-     "views": 1281,
-     "likes": 11,
-     "type": "ad",
-     "tags": [
-      "성분·기술",
-      "제형·무드",
-      "혜택·세일"
-     ],
-     "product": [
-      "선케어",
-      "베이스"
-     ],
-     "words": [
-      "히알루론",
-      "톤업",
-      "수분",
-      "올리브영"
-     ],
-     "like_rate": 0.8587
-    },
-    {
-     "id": "7BWCflV4XfI",
-     "title": "하나를 사면 두개가 같이 있어요 🧴달바 더블 크림✳︎",
-     "channel": "쓰여진",
-     "channel_id": "UCAVQgXV2W6u1_jS2A8jzNdA",
-     "published": "2026-11-13",
-     "seconds": 32,
-     "views": 1226,
-     "likes": 4,
-     "type": "ad",
-     "tags": [
-      "혜택·세일"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [],
-     "like_rate": 0.3263
-    },
-    {
-     "id": "AeZbNviPAgk",
-     "title": "집 앞 나갈 때 예쁜 쌩얼 비결 #달바 #달바선크림 #톤업선크림",
-     "channel": "아듀요",
-     "channel_id": "UCk81QcmLN4qLzrZ_H7uteIA",
-     "published": "2026-11-22",
-     "seconds": 23,
-     "views": 1206,
-     "likes": 2,
-     "type": "ad",
-     "tags": [
-      "제형·무드"
-     ],
-     "product": [
-      "선케어",
-      "베이스"
-     ],
-     "words": [
-      "톤업",
-      "물광",
-      "올리브영"
-     ],
-     "like_rate": 0.1658
-    },
-    {
-     "id": "43XiYTt_4vs",
-     "title": "달바 선크림, 건조함과 백탁이 고민이라면 주목하세요 #shorts",
-     "channel": "오늘뭐사",
-     "channel_id": "UCdxa7nh9dxWGzgN5J8S26AQ",
-     "published": "2026-11-02",
-     "seconds": 49,
-     "views": 1180,
-     "likes": 1,
-     "type": "ad",
-     "tags": [
-      "제형·무드",
-      "혜택·세일"
-     ],
-     "product": [
-      "선케어",
-      "스킨케어"
-     ],
-     "words": [
-      "수분",
-      "1+1"
-     ],
-     "like_rate": 0.0847
-    },
-    {
-     "id": "qdzwNIRlr_4",
-     "title": "광채 미쳤다… 카즈하 달바 비타 크림 + 비디비치 쿠션 조합 피부 표현 수위",
-     "channel": "득템노트",
-     "channel_id": "UC6g0GBXD6LwdPH_5Zy36cdg",
-     "published": "2026-11-10",
-     "seconds": 25,
-     "views": 1131,
-     "likes": 5,
-     "type": "ad",
-     "tags": [
-      "스타 모델",
-      "제형·무드",
-      "혜택·세일"
-     ],
-     "product": [
-      "베이스",
-      "립·색조"
-     ],
-     "words": [],
-     "like_rate": 0.4421
-    }
-   ],
-   "logo": "https://yt3.ggpht.com/WpxnMJNmcHQj1igQ8ngD-f1BketV99VXA7QTVEact3mVqfIwRuUMrJG16wL1sz4DJZe0ynylpw=s240-c-k-c0x00ffffff-no-rj"
-  },
-  {
-   "brand": "토리든",
-   "count": 6,
-   "views": 129445,
-   "channel_id": "UC3wmXZAsLYGINtBuZZOonLQ",
-   "videos": [
-    {
-     "id": "dITmP2Fk4nA",
-     "title": "[어워즈 어디든 토리든] 𝑬𝑽𝑬𝑹𝒀 𝑾𝑯𝑬𝑹𝑬, 𝑮𝑶𝑳𝑫𝑬𝑵 𝑻𝒐𝒓𝒓𝒊𝒅𝒆𝒏🏆",
-     "channel": "torriden토리든",
-     "channel_id": "UC3wmXZAsLYGINtBuZZOonLQ",
-     "published": "2026-11-29",
-     "seconds": 19,
-     "views": 67729,
-     "likes": 3,
-     "type": "ad",
-     "tags": [
-      "혜택·세일"
-     ],
-     "product": [
-      "립·색조",
-      "스킨케어"
-     ],
-     "words": [
-      "수분",
-      "올리브영"
-     ],
-     "like_rate": 0.0044
-    },
-    {
-     "id": "sv1TYm02p1o",
-     "title": "[어워즈 어디든 토리든] 𝑬𝑽𝑬𝑹𝒀 𝑾𝑯𝑬𝑹𝑬, 𝑮𝑶𝑳𝑫𝑬𝑵 𝑻𝒐𝒓𝒓𝒊𝒅𝒆𝒏🏆",
-     "channel": "torriden토리든",
-     "channel_id": "UC3wmXZAsLYGINtBuZZOonLQ",
-     "published": "2026-11-29",
-     "seconds": 19,
-     "views": 60951,
-     "likes": 60,
-     "type": "ad",
-     "tags": [
-      "혜택·세일"
-     ],
-     "product": [
-      "립·색조",
-      "스킨케어"
-     ],
-     "words": [
-      "수분",
-      "올리브영"
-     ],
-     "like_rate": 0.0984
-    },
-    {
-     "id": "RwbTps4ol9I",
-     "title": "피부 당길 때 쟁여둘 수분크림 #토리든 #다이브인크림 #수분크림추천",
-     "channel": "YEYE",
-     "channel_id": "UCHzj0vX0gHOOsqSgvILUXVA",
-     "published": "2026-11-12",
-     "seconds": 27,
-     "views": 323,
-     "likes": 1,
-     "type": "ad",
-     "tags": [
-      "성분·기술",
-      "제형·무드",
-      "혜택·세일"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "세라마이드",
-      "히알루론",
-      "수분",
-      "올리브영"
-     ],
-     "like_rate": 0.3096
-    },
-    {
-     "id": "H5OmgYW9qpg",
-     "title": "토리든 다이브인 세럼 ❤️👎광고",
-     "channel": "행복한 우리집",
-     "channel_id": "UCtIzdoZRf4FN8tPfhNoHznA",
-     "published": "2026-11-15",
-     "seconds": 6,
-     "views": 182,
-     "likes": 0,
-     "type": "ad",
-     "tags": [],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [],
-     "like_rate": 0.0
-    },
-    {
-     "id": "3_VGOfNQpYI",
-     "title": "토리든 솔리드인 세라마이드 립 세럼 (AI광고, 대학 과제)",
-     "channel": "튤린_",
-     "channel_id": "UChJOTrxr-ze77Lu_mEE5_Yg",
-     "published": "2026-11-24",
-     "seconds": 6,
-     "views": 156,
-     "likes": 0,
-     "type": "ad",
-     "tags": [
-      "성분·기술"
-     ],
-     "product": [
-      "립·색조",
-      "스킨케어"
-     ],
-     "words": [
-      "세라마이드"
-     ],
-     "like_rate": 0.0
-    },
-    {
-     "id": "45kg-PrNT6g",
-     "title": "속당김 싹 잡는 남자 올인원 로션 #토리든 #토리든포맨 #올인원로션",
-     "channel": "스마트Shorts",
-     "channel_id": "UC-2UlljyLbeNfjk3vMBEzmw",
-     "published": "2026-11-10",
-     "seconds": 31,
-     "views": 104,
-     "likes": 0,
-     "type": "ad",
-     "tags": [
-      "성분·기술",
-      "제형·무드"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "히알루론",
-      "탄력",
-      "올리브영"
-     ],
-     "like_rate": 0.0
-    }
-   ],
-   "logo": "https://yt3.ggpht.com/bjz7kMxDf4j1ljoNhVdIjISLIKSF4mY3iLl4qKaHj0PmOK7UReaeXcPP352mjLX0xHzo73pZzjQ=s240-c-k-c0x00ffffff-no-rj"
-  },
-  {
-   "brand": "아누아",
-   "count": 15,
-   "views": 4359,
-   "channel_id": "UCRxwmI8qwn9nWMzHGsOjNEg",
-   "videos": [
-    {
-     "id": "3oGCMvnJNgI",
-     "title": "아누아 잡티 세럼 3개월 쓴 흑인 언니",
-     "channel": "헉뷰티",
-     "channel_id": "UC4PnMsY40UAAeCIp1W04CVA",
-     "published": "2026-11-05",
-     "seconds": 29,
-     "views": 1357,
-     "likes": 7,
-     "type": "ad",
-     "tags": [
-      "성분·기술"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "나이아신"
-     ],
-     "like_rate": 0.5158
-    },
-    {
-     "id": "59t4vw0WNzw",
-     "title": "츄가 사보고 반한 아누아 100 수분크림 #츄 #수분크림",
-     "channel": "찐템장바구니",
-     "channel_id": "UCcIyg0d8oDeMo-IaBnb6PXQ",
-     "published": "2026-11-04",
-     "seconds": 22,
-     "views": 1246,
-     "likes": 3,
-     "type": "ad",
-     "tags": [],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "수분"
-     ],
-     "like_rate": 0.2408
-    },
-    {
-     "id": "soElRrltPV8",
-     "title": "귀찮은 스킨케어 한 장으로 끝내기 #아누아 #토너패드 #어성초패드",
-     "channel": "알짜밍",
-     "channel_id": "UCMUCElCxUeKKvGgZ6yvPUPQ",
-     "published": "2026-11-19",
-     "seconds": 28,
-     "views": 740,
-     "likes": 0,
-     "type": "ad",
-     "tags": [
-      "혜택·세일"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "어성초",
-      "진정",
-      "올리브영"
-     ],
-     "like_rate": 0.0
-    },
-    {
-     "id": "JE0Evn6zKtM",
-     "title": "아누아 TXA 세럼 30mL × 2개 칙칙해진 피부 톤과 잡티 흔적이 고민이라면, 세럼은 스킨케어 에센스 단계에서 적당량을 덜어 부드럽게 흡수시켜 주세요.",
-     "channel": "피부한컷",
-     "channel_id": "UCoNuCiZd4pnvXP6T4UxKgBg",
-     "published": "2026-11-15",
-     "seconds": 17,
-     "views": 228,
-     "likes": 2,
-     "type": "ad",
-     "tags": [
-      "스타 모델"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "미백"
-     ],
-     "like_rate": 0.8772
-    },
-    {
-     "id": "gtVfDSO_lQw",
-     "title": "거뭇한 잡티 흔적 싹 지워요 #아누아 #아누아잡티세럼 #잡티세럼",
-     "channel": "호박",
-     "channel_id": "UCKpzQQi1syBu7IsNTzJYlOg",
-     "published": "2026-11-28",
-     "seconds": 27,
-     "views": 166,
-     "likes": 0,
-     "type": "ad",
-     "tags": [
-      "성분·기술",
-      "제형·무드",
-      "혜택·세일"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "나이아신",
-      "미백",
-      "수분",
-      "1+1"
-     ],
-     "like_rate": 0.0
-    },
-    {
-     "id": "NjmKufaqCTM",
-     "title": "톡 터지는 아누아 PDRN 캡슐 세럼 #Shorts",
-     "channel": "Honey Pick",
-     "channel_id": "UC1AP6-00I5bcBz1O5cxNdUA",
-     "published": "2026-11-28",
-     "seconds": 13,
-     "views": 162,
-     "likes": 1,
-     "type": "ad",
-     "tags": [
-      "성분·기술",
-      "제형·무드"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "PDRN",
-      "히알루론",
-      "주름"
-     ],
-     "like_rate": 0.6173
-    },
-    {
-     "id": "EXJqa5aJGEA",
-     "title": "아이돌이 쓰는 화장품 저렴하게 사고 싶다면? 수지 광고 아누아 세럼 39,000원 → 성분 67% 닮은 12,000원 #듀프 #화장품추천",
-     "channel": "미엘핏",
-     "channel_id": "UCVqrKMB128ok-GcDneisXvA",
-     "published": "2026-11-02",
-     "seconds": 16,
-     "views": 114,
-     "likes": 0,
-     "type": "ad",
-     "tags": [
-      "제약·더마",
-      "성분·기술"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "PDRN",
-      "히알루론",
-      "올리브영"
-     ],
-     "like_rate": 0.0
-    },
-    {
-     "id": "kec40E9OnJE",
-     "title": "[1+1/수지세럼] 아누아 PDRN 히알루론산 캡슐 주름케어 보습 세럼 30ml, 2개 3%판매가78,000원할인율56%할인가33,900원",
-     "channel": "🔗Link Store",
-     "channel_id": "UC3yNSfB-xizM0icRDwO9iZg",
-     "published": "2026-11-07",
-     "seconds": 26,
-     "views": 91,
-     "likes": 0,
-     "type": "ad",
-     "tags": [
-      "성분·기술",
-      "혜택·세일"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "PDRN",
-      "히알루론",
-      "주름",
-      "1+1"
-     ],
-     "like_rate": 0.0
-    }
-   ],
-   "logo": "https://yt3.ggpht.com/ytc/AIdro_mnooZnjYQRf_kXxG0OXNFt_vHD6-jFOR-nQnDRKvzR8Q=s240-c-k-c0x00ffffff-no-rj"
-  },
-  {
-   "brand": "라운드랩",
-   "count": 7,
-   "views": 20154,
-   "channel_id": "UCH-GEdKDs-xWJnySXxXqFRA",
-   "videos": [
-    {
-     "id": "um4R6SvRiCU",
-     "title": "#광고 이렇게 귀여운 히퍼 받는 법?!💕 #올영추천템 #크림추천 #올리브영 #올영세일 #세럼추천 #라운드랩 #데코보코 #수부지세럼 #겨울세럼",
-     "channel": "유쿄",
-     "channel_id": "UCVtKoFzGBO7XOtr-4mTkLKw",
-     "published": "2026-11-18",
-     "seconds": 41,
-     "views": 14442,
-     "likes": 382,
-     "type": "ad",
-     "tags": [
-      "혜택·세일"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "올리브영"
-     ],
-     "like_rate": 2.6451
-    },
-    {
-     "id": "IsgPs-jfEZI",
-     "title": "#광고 모지리와 라운드랩의 콜라보 굿즈 출시…? 🧔🏻‍♀️🩵가 아니구,,, 라운드랩 자작나무 수분 드롭 세럼 & 수분크림 구매 시 귀여운 히퍼를 증정한대요! 💦",
-     "channel": "조은 CHOEUN",
-     "channel_id": "UCPyjlklzNCy8D3uPZK8sEdA",
-     "published": "2026-11-03",
-     "seconds": 73,
-     "views": 2037,
-     "likes": 56,
-     "type": "ad",
-     "tags": [
-      "혜택·세일"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "수분",
-      "올리브영",
-      "1+1"
-     ],
-     "like_rate": 2.7491
-    },
-    {
-     "id": "tkNkKfqadJw",
-     "title": "#광고 건성•수부지 수분충전템 추천! 자작나무 수분 드롭 세럼으로 수분 충전해주고💦자작나무 수분크림으로 수분 날아가지 않게 잠금까지!🔐#라운드랩 #수분앰플 #수분크림 #올영세일",
-     "channel": "퓨에드🩰",
-     "channel_id": "UCfPFiBWidNSh85ccwjj2WFg",
-     "published": "2026-11-24",
-     "seconds": 38,
-     "views": 1494,
-     "likes": 18,
-     "type": "ad",
-     "tags": [
-      "혜택·세일"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "수분"
-     ],
-     "like_rate": 1.2048
-    },
-    {
-     "id": "CRM8GUPzcZQ",
-     "title": "[딘딘의 히트맨] 기초 화장품 고를 때 필수 호신술 7가지 🥋 | 라운드랩 독도 베리어",
-     "channel": "채널쓴",
-     "channel_id": "UCuu3pr3rprueuy_8L0lLoOA",
-     "published": "2026-11-19",
-     "seconds": 60,
-     "views": 1263,
-     "likes": 14,
-     "type": "ad",
-     "tags": [
-      "스타 모델",
-      "혜택·세일"
-     ],
-     "product": [
-      "립·색조",
-      "스킨케어"
-     ],
-     "words": [],
-     "like_rate": 1.1085
-    },
-    {
-     "id": "6tLGtVXCVL8",
-     "title": "춘천에서 받은 라운드랩 3종세트 깡🌀❗️#라운드랩#자작나무#선크림#선크림추천#토너추천#토너#코덕#cosmetics#kbeauty#코스메틱#기초화장품#기초화장품추천",
-     "channel": "쁘유",
-     "channel_id": "UCO1F3pgfHH_LLtJe8Jnw_jg",
-     "published": "2026-11-08",
-     "seconds": 23,
-     "views": 565,
-     "likes": null,
-     "type": "ad",
-     "tags": [],
-     "product": [
-      "선케어",
-      "스킨케어"
-     ],
-     "words": [],
-     "like_rate": null
-    },
-    {
-     "id": "_r3mAiXBLHA",
-     "title": "[해양환경공단 X 라운드랩] MISSION! 화장품 용기를 올바르게 분리배출하라! ♻️",
-     "channel": "해양환경공단",
-     "channel_id": "UCtEJITAHVVTdlbvGM4tiaJg",
-     "published": "2026-11-11",
-     "seconds": 68,
-     "views": 220,
-     "likes": 6,
-     "type": "ad",
-     "tags": [
-      "스타 모델"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [],
-     "like_rate": 2.7273
-    },
-    {
-     "id": "Q6TwkuCzTbo",
-     "title": "선크림 바르면 퍽퍽하고 들뜰 때 | 라운드랩 자작나무 수분 선크림 50ml 2개 #Shorts",
-     "channel": "2분 세상",
-     "channel_id": "UCq8qzSB3m8GoPpddgMOd-ww",
-     "published": "2026-11-27",
-     "seconds": 28,
-     "views": 133,
-     "likes": 0,
-     "type": "ad",
-     "tags": [
-      "스타 모델",
-      "성분·기술",
-      "제형·무드"
-     ],
-     "product": [
-      "선케어",
-      "스킨케어"
-     ],
-     "words": [
-      "나이아신",
-      "히알루론",
-      "수분"
-     ],
-     "like_rate": 0.0
-    }
-   ],
-   "logo": "https://yt3.ggpht.com/ytc/AIdro_lLlKeDBBNPBO1FW7jkxvXpJyyM6CU2AR7NMx2GIjFFxQ=s240-c-k-c0x00ffffff-no-rj"
-  },
-  {
-   "brand": "닥터지",
-   "count": 10,
-   "views": 2065,
-   "channel_id": "UCOmjR-JVOshlZbUoQYOCxWg",
-   "videos": [
-    {
-     "id": "rRXBEYoPRwo",
-     "title": "아니 어떻게 더 좋아져? 그의 용안에서 빛이나네요✨️ 변우석배우님 닥터지 블랙 스네일 크림 쓰셨나봐요👍🫶나오늘 여기 누울자리 🫠💙🫡 #byeonwooseok #변우석 #광고",
-     "channel": "이승미",
-     "channel_id": "UCY5H0FEtZM0VgWhm6fdFfRA",
-     "published": "2026-11-12",
-     "seconds": 15,
-     "views": 838,
-     "likes": 46,
-     "type": "ad",
-     "tags": [],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [],
-     "like_rate": 5.4893
-    },
-    {
-     "id": "HUNcF3tm0Wc",
-     "title": "닥터지 블랙 스네일 프로모션✨️ #변우석배우님🤴 #byeonwooseok #변우석 #닥터지광고모델 #Dr.G #피부광채 #겨울보습 #광채크림 #얼굴공격💙",
-     "channel": "이승미",
-     "channel_id": "UCY5H0FEtZM0VgWhm6fdFfRA",
-     "published": "2026-11-15",
-     "seconds": 15,
-     "views": 417,
-     "likes": 22,
-     "type": "ad",
-     "tags": [
-      "스타 모델",
-      "제형·무드"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [],
-     "like_rate": 5.2758
-    },
-    {
-     "id": "D_yHB1uAnXI",
-     "title": "볼 당겨 화장 들뜰 때? 닥터지 블랙 스네일크림 50ml 55% 할인 12,020원 #shorts",
-     "channel": "K-Beauty K뷰티 메디컬",
-     "channel_id": "UChBb5CU7VoKvsjdjPh19J7w",
-     "published": "2026-11-03",
-     "seconds": 21,
-     "views": 295,
-     "likes": 0,
-     "type": "ad",
-     "tags": [
-      "혜택·세일"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "수분"
-     ],
-     "like_rate": 0.0
-    },
-    {
-     "id": "f7vnEjqAvj4",
-     "title": "[광고] 닥터지 크림, 푸석한 날의 작은 사치",
-     "channel": "오늘도 넬리 | Nelri",
-     "channel_id": "UCUcy0nctCC82dMuACGPCsUA",
-     "published": "2026-11-04",
-     "seconds": 16,
-     "views": 166,
-     "likes": 5,
-     "type": "ad",
-     "tags": [],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "수분",
-      "탄력"
-     ],
-     "like_rate": 3.012
-    },
-    {
-     "id": "F6-5sRegIbQ",
-     "title": "닥터지 레드 블레미쉬 시카 수딩 크림, 50ml, 2개",
-     "channel": "뷰티샵",
-     "channel_id": "UCArY7EG5weKTPDmMKWrslvw",
-     "published": "2026-11-11",
-     "seconds": 25,
-     "views": 138,
-     "likes": 3,
-     "type": "ad",
-     "tags": [
-      "성분·기술"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "시카"
-     ],
-     "like_rate": 2.1739
-    },
-    {
-     "id": "3Uv8kCYA3u4",
-     "title": "닥터지 레드 블레미쉬 시카 수분크림",
-     "channel": "지니마켓",
-     "channel_id": "UC9_bgl2FoXO7G_fnMTciiXg",
-     "published": "2026-11-02",
-     "seconds": 24,
-     "views": 74,
-     "likes": 0,
-     "type": "ad",
-     "tags": [
-      "성분·기술"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "시카",
-      "수분"
-     ],
-     "like_rate": 0.0
-    },
-    {
-     "id": "6i9enhjGx1A",
-     "title": "미연이 광고한 셀퓨전씨 선크림, 같은 공장 닥터지랑 몇 배 차이일까?",
-     "channel": "미엘핏",
-     "channel_id": "UCVqrKMB128ok-GcDneisXvA",
-     "published": "2026-11-12",
-     "seconds": 16,
-     "views": 60,
-     "likes": 0,
-     "type": "ad",
-     "tags": [
-      "제형·무드"
-     ],
-     "product": [
-      "선케어",
-      "스킨케어"
-     ],
-     "words": [
-      "글로우"
-     ],
-     "like_rate": 0.0
-    },
-    {
-     "id": "f27uawsB7hw",
-     "title": "[광고] 닥터지 약산성 클렌징 젤 폼 200ml 5개 리뷰 , 58% 할인",
-     "channel": "딜사냥꾼",
-     "channel_id": "UCte8rJ8vJxlc6B54W-2Fhvg",
-     "published": "2026-11-19",
-     "seconds": 49,
-     "views": 45,
-     "likes": 0,
-     "type": "ad",
-     "tags": [
-      "혜택·세일"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [],
-     "like_rate": 0.0
-    }
-   ],
-   "logo": "https://yt3.ggpht.com/df4bgJHFlGYmbGpFENllu8SDBGZw8DyfmR8cGVeNSwzKd22AzEnM3ZyOIurUr3xbbeXfFpgnEQ=s240-c-k-c0x00ffffff-no-rj"
-  },
-  {
-   "brand": "에스트라",
-   "count": 18,
-   "views": 36091,
-   "channel_id": "UCVj6JWY6c9IYvI0MWZPp2Gg",
-   "videos": [
-    {
-     "id": "kPOLyq4a-LE",
-     "title": "#광고 에스트라 장벽크림 잘 맞는 사람 드루와바 에스트라에 장벽 선크림도 있음!!!",
-     "channel": "chaengure ",
-     "channel_id": "UC8wTVf9HfcN4_yQ-VbkuTDA",
-     "published": "2026-11-24",
-     "seconds": 51,
-     "views": 15190,
-     "likes": 26,
-     "type": "ad",
-     "tags": [
-      "제약·더마",
-      "제형·무드"
-     ],
-     "product": [
-      "선케어",
-      "스킨케어"
-     ],
-     "words": [
-      "수분"
-     ],
-     "like_rate": 0.1712
-    },
-    {
-     "id": "hufUP_HyFPo",
-     "title": "나만 알기 아까운 겨울 기초 정착템🥵🔥 #에스트라 #유료광고",
-     "channel": "현징이",
-     "channel_id": "UCT0hOMxD29g2B6BrK6QTIag",
-     "published": "2026-11-24",
-     "seconds": 25,
-     "views": 12459,
-     "likes": 402,
-     "type": "ad",
-     "tags": [
-      "제약·더마",
-      "혜택·세일"
-     ],
-     "product": [
-      "선케어",
-      "스킨케어"
-     ],
-     "words": [],
-     "like_rate": 3.2266
-    },
-    {
-     "id": "pqje6A08JKI",
-     "title": "환절기 속건조💧 캡슐 100만 개 에스트라 아토베리어 보습크림",
-     "channel": "우밀키 WOOMILKY",
-     "channel_id": "UCPyxqlqi2uDHR48IV2RQjaQ",
-     "published": "2026-11-13",
-     "seconds": 31,
-     "views": 1564,
-     "likes": 6,
-     "type": "ad",
-     "tags": [
-      "성분·기술",
-      "혜택·세일"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "세라마이드",
-      "올리브영"
-     ],
-     "like_rate": 0.3836
-    },
-    {
-     "id": "SKcJMlVvOhE",
-     "title": "강수정이 「요새 사랑하는 브랜드」라는 에스트라 비타C 선크림",
-     "channel": "그 셀럽 그 물건",
-     "channel_id": "UC4U8YLCaIrDMQO1kIQhPPiQ",
-     "published": "2026-11-26",
-     "seconds": 22,
-     "views": 1220,
-     "likes": 2,
-     "type": "ad",
-     "tags": [
-      "제약·더마",
-      "제형·무드"
-     ],
-     "product": [
-      "선케어",
-      "베이스"
-     ],
-     "words": [
-      "수분"
-     ],
-     "like_rate": 0.1639
-    },
-    {
-     "id": "YWmnuDh6GU8",
-     "title": "에스트라 토너가 찐인데...이거 왜안써",
-     "channel": "얼렁뚠딴 DDUNDDAN",
-     "channel_id": "UCEcme920XpCPYzwMsldhD7g",
-     "published": "2026-11-06",
-     "seconds": 74,
-     "views": 1219,
-     "likes": 8,
-     "type": "ad",
-     "tags": [],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [],
-     "like_rate": 0.6563
-    },
-    {
-     "id": "r-x6yoMVoWk",
-     "title": "에스트라 vs 일리윤, ml당 가격 약 4배 차이 🧴 #shorts",
-     "channel": "딜톡톡 (DealTokTok)",
-     "channel_id": "UCS1JyscYmQdnGkdsM7YVqqg",
-     "published": "2026-11-23",
-     "seconds": 27,
-     "views": 1038,
-     "likes": 1,
-     "type": "ad",
-     "tags": [
-      "스타 모델",
-      "성분·기술",
-      "혜택·세일"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "세라마이드",
-      "올리브영"
-     ],
-     "like_rate": 0.0963
-    },
-    {
-     "id": "_DBhH3bAl08",
-     "title": "건조하고 화장까지 들뜬다면? 에스트라 아토베리어365 크림으로 보습 관리 #에스트라 #아토베리어365크림 #보습크림",
-     "channel": "오늘도찌니",
-     "channel_id": "UCRjFThyYk7A19LIYJPjvdaA",
-     "published": "2026-11-03",
-     "seconds": 42,
-     "views": 671,
-     "likes": 13,
-     "type": "ad",
-     "tags": [
-      "스타 모델",
-      "제약·더마",
-      "성분·기술"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "세라마이드"
-     ],
-     "like_rate": 1.9374
-    },
-    {
-     "id": "azglayj9jwM",
-     "title": "#유료광고포함 세안 후 당기는 피부🥲 에스트라 아토베리어365크림으로 보습 챙기기  #에스트라 #아토베리어크림 #아토베리어365크림 #올영1등크림 #캡슐보습",
-     "channel": "수영 suyoung ",
-     "channel_id": "UCO9ISES3N5Mk6v8CJMYkeEg",
-     "published": "2026-11-05",
-     "seconds": 31,
-     "views": 655,
-     "likes": 2,
-     "type": "ad",
-     "tags": [
-      "제약·더마",
-      "성분·기술",
-      "제형·무드",
-      "혜택·세일"
-     ],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "세라마이드",
-      "올리브영"
-     ],
-     "like_rate": 0.3053
-    }
-   ],
-   "logo": "https://yt3.ggpht.com/AfZUu-Hy3KISeOfc_r4uaNjCJ1OBUmU4AYz7u-SJR1XAlBTXzzKK_OXK9Xyrxmbw4qhnXZ8HQw=s240-c-k-c0x00ffffff-no-rj"
-  },
-  {
-   "brand": "클리오",
-   "count": 13,
-   "views": 40064,
-   "channel_id": "UCrGTSXWMiAWoPlowSuMVZ4Q",
-   "videos": [
-    {
-     "id": "w3-cAS6FyZg",
-     "title": "이건 꼭 소장해야만..! ˗ˋˏ12월 올영세일 필수템ˎˊ- 돌고돌아 클리오 어워즈템으로 정착‼️",
-     "channel": "아르몽Ahrumongg",
-     "channel_id": "UCaxyM3FMUgdIcP0iPZl0FGg",
-     "published": "2026-11-25",
-     "seconds": 67,
-     "views": 10036,
-     "likes": 174,
-     "type": "ad",
-     "tags": [
-      "제형·무드",
-      "혜택·세일"
-     ],
-     "product": [
-      "베이스",
-      "립·색조"
-     ],
-     "words": [
-      "글로우"
-     ],
-     "like_rate": 1.7338
-    },
-    {
-     "id": "8jBBhtPMNE4",
-     "title": "데일리부터 연말룩까지 실패없는 ‘클리오’꿀조합🔥",
-     "channel": "또유진",
-     "channel_id": "UCrt1iDPNZzo4vODbSTx--1A",
-     "published": "2026-11-25",
-     "seconds": 51,
-     "views": 7240,
-     "likes": 123,
-     "type": "ad",
-     "tags": [
-      "혜택·세일"
-     ],
-     "product": [
-      "베이스",
-      "립·색조"
-     ],
-     "words": [
-      "모공"
-     ],
-     "like_rate": 1.6989
-    },
-    {
-     "id": "yLrSX5EyZzc",
-     "title": "미지근 핑크 1코어 아이팔레트 추천 #아이메이크업 #클리오뮤즈마스터팔레트",
-     "channel": "꼬다",
-     "channel_id": "UCNCLcMGvY5SYH3GPO82dfFQ",
-     "published": "2026-11-10",
-     "seconds": 11,
-     "views": 6898,
-     "likes": 72,
-     "type": "ad",
-     "tags": [],
-     "product": [],
-     "words": [],
-     "like_rate": 1.0438
-    },
-    {
-     "id": "LHCAUb1UUck",
-     "title": "12월 올영세일 추천템 3가지! 클리오 기획세트깡★",
-     "channel": "민됴 o.min_dyo",
-     "channel_id": "UC5TJGSApJo7dM52PMBpKYew",
-     "published": "2026-11-25",
-     "seconds": 52,
-     "views": 3783,
-     "likes": 65,
-     "type": "ad",
-     "tags": [
-      "혜택·세일"
-     ],
-     "product": [
-      "베이스",
-      "립·색조"
-     ],
-     "words": [],
-     "like_rate": 1.7182
-    },
-    {
-     "id": "5VyY7yKdR-8",
-     "title": "*타채널광고 클리오 로즈 커넥트 vs 라떼는 선임 💭 #클리오 #아이팔레트 #메이크업 #아이메이크업 #메이크업튜토리얼 #올영 #올영세일 #올리브영",
-     "channel": "방구석코덕",
-     "channel_id": "UCh-NZ-SoNfWH0_dC_MmSBlg",
-     "published": "2026-11-27",
-     "seconds": 57,
-     "views": 2203,
-     "likes": 40,
-     "type": "ad",
-     "tags": [
-      "혜택·세일"
-     ],
-     "product": [],
-     "words": [
-      "올리브영"
-     ],
-     "like_rate": 1.8157
-    },
-    {
-     "id": "72O_QOMWt18",
-     "title": "제품제공) 클리오 풍년다방 컬렉션으로•••🍁미지근쿨 가을메이크업🤎 #클리오#프로아이팔레트#쿨톤메이크업",
-     "channel": "뷰하루beautyharu",
-     "channel_id": "UCU8fctGh4wlWESYMwlOYWxg",
-     "published": "2026-10-31",
-     "seconds": 53,
-     "views": 1648,
-     "likes": 15,
-     "type": "ad",
-     "tags": [],
-     "product": [
-      "립·색조"
-     ],
-     "words": [],
-     "like_rate": 0.9102
-    },
-    {
-     "id": "Ma7jj0O8Vn8",
-     "title": "#제품제공 분위기 있는 가을 음영 메이크업🍂 #클리오 #프로아이팔레트 #가을뮤트 #음영메이크업 #가을웜톤",
-     "channel": "러프",
-     "channel_id": "UCxEPr2q2YFLz1i4CPSUIQTw",
-     "published": "2026-11-12",
-     "seconds": 31,
-     "views": 1326,
-     "likes": 9,
-     "type": "ad",
-     "tags": [],
-     "product": [],
-     "words": [],
-     "like_rate": 0.6787
-    },
-    {
-     "id": "DZ5urMIB72M",
-     "title": "*클리오 킬 커버 파운웨어 쿠션 앙딱정 리뷰* #cosmetics #fyp #ㅊㅊ#makeup 노래출처 :에이티즈(캡컷)",
-     "channel": "졍가지",
-     "channel_id": "UC2GHzrCfeYTwqYPlPSaOK3w",
-     "published": "2026-11-21",
-     "seconds": 32,
-     "views": 1319,
-     "likes": 3,
-     "type": "ad",
-     "tags": [],
-     "product": [
-      "베이스"
-     ],
-     "words": [],
-     "like_rate": 0.2274
-    }
-   ],
-   "logo": "https://yt3.ggpht.com/njaKhBr7kyxtmndwq4nGF-Uh2k7WvNoVKuuQQfRQW1vyXuHlaY9w1Qw0RydSdzfEdIbxH7rWbBA=s240-c-k-c0x00ffffff-no-rj"
-  },
-  {
-   "brand": "롬앤",
-   "count": 9,
-   "views": 28461,
-   "channel_id": "UC2uKY1XseEBI5Gorsy2DRZg",
-   "videos": [
-    {
-     "id": "UDG-UZTARMM",
-     "title": "롬앤 10주년 명예의 전당 스페셜 에디션 역대급 할인가!!!",
-     "channel": "아르몽Ahrumongg",
-     "channel_id": "UCaxyM3FMUgdIcP0iPZl0FGg",
-     "published": "2026-10-31",
-     "seconds": 30,
-     "views": 6944,
-     "likes": 81,
-     "type": "ad",
-     "tags": [
-      "혜택·세일"
-     ],
-     "product": [
-      "립·색조"
-     ],
-     "words": [],
-     "like_rate": 1.1665
-    },
-    {
-     "id": "pZ44U-8JVrM",
-     "title": "#광고 롬앤 10주년 한정 에디션 전제품깡🎀",
-     "channel": "누룽찌",
-     "channel_id": "UCuDBXgAFm_f7Te2KrRlVmkA",
-     "published": "2026-10-31",
-     "seconds": 27,
-     "views": 5522,
-     "likes": 65,
-     "type": "ad",
-     "tags": [
-      "혜택·세일"
-     ],
-     "product": [
-      "립·색조"
-     ],
-     "words": [
-      "올리브영"
-     ],
-     "like_rate": 1.1771
-    },
-    {
-     "id": "yg_xSyjNnc0",
-     "title": "롬앤 10주년 NEW 틴트 전컬러 리뷰💗💗",
-     "channel": "다움 dawoom",
-     "channel_id": "UCceiBsuQNRmfc-oxftkHt1w",
-     "published": "2026-10-31",
-     "seconds": 37,
-     "views": 4724,
-     "likes": 35,
-     "type": "ad",
-     "tags": [],
-     "product": [
-      "립·색조"
-     ],
-     "words": [
-      "올리브영"
-     ],
-     "like_rate": 0.7409
-    },
-    {
-     "id": "TO4rVaU6zlA",
-     "title": "*광고 올영에 롬앤 10주년 한정판 떳다.! @romand8164 #립추천 #올영추천템 #롬앤 #추천 #fyp #makeup",
-     "channel": "김와짝",
-     "channel_id": "UCw5wXTGBqrjOKgo2pPeNArw",
-     "published": "2026-10-30",
-     "seconds": 18,
-     "views": 4110,
-     "likes": 47,
-     "type": "ad",
-     "tags": [],
-     "product": [
-      "립·색조"
-     ],
-     "words": [
-      "올리브영"
-     ],
-     "like_rate": 1.1436
-    },
-    {
-     "id": "riFNBwVZCRg",
-     "title": "11월 롬앤 생일파티 해보세염",
-     "channel": "핑크덕후 코덕쨀💓",
-     "channel_id": "UC2ZZaHss6TEAgX6idfD5VJw",
-     "published": "2026-10-31",
-     "seconds": 43,
-     "views": 2258,
-     "likes": 25,
-     "type": "ad",
-     "tags": [
-      "혜택·세일"
-     ],
-     "product": [
-      "립·색조"
-     ],
-     "words": [
-      "올리브영"
-     ],
-     "like_rate": 1.1072
-    },
-    {
-     "id": "dMwgEnfeZfw",
-     "title": "#타채널광고 롬앤 10주년 스페셜 에디션 등장💝 #롬앤 #롬앤10주년 #올리브영 #올영추천템",
-     "channel": "하트",
-     "channel_id": "UCf0TBJCKs9iFwrR4TuaM7yg",
-     "published": "2026-10-31",
-     "seconds": 38,
-     "views": 1773,
-     "likes": 18,
-     "type": "ad",
-     "tags": [],
-     "product": [],
-     "words": [
-      "올리브영"
-     ],
-     "like_rate": 1.0152
-    },
-    {
-     "id": "yil1AK36l8w",
-     "title": "#광고 10년 동안 가장 많이 사랑받은 롬앤템은 과연?! 👀",
-     "channel": "리뷰요정 여지니",
-     "channel_id": "UCs1p3n5uPJl52hWKnFvyJXw",
-     "published": "2026-10-31",
-     "seconds": 34,
-     "views": 1447,
-     "likes": 13,
-     "type": "ad",
-     "tags": [],
-     "product": [
-      "립·색조"
-     ],
-     "words": [
-      "올리브영"
-     ],
-     "like_rate": 0.8984
-    },
-    {
-     "id": "-Zu_AOv90EY",
-     "title": "롬앤 베스트 셀러만 싹 모았다👀🩷",
-     "channel": "cosyoungs",
-     "channel_id": "UCVrTevqR9NuUpKsbvYuSMqA",
-     "published": "2026-10-31",
-     "seconds": 23,
-     "views": 1292,
-     "likes": 13,
-     "type": "ad",
-     "tags": [],
-     "product": [
-      "립·색조"
-     ],
-     "words": [
-      "올리브영"
-     ],
-     "like_rate": 1.0062
-    }
-   ],
-   "logo": "https://yt3.ggpht.com/pNAHQyGIFMUGmOp9j9bQZgNkVOgA4oeUedYPaDPdsX9tkRIw7sZYKTwfU8FT_tfrq48KH5eX=s240-c-k-c0x00ffffff-no-rj"
-  },
-  {
-   "brand": "마녀공장",
-   "count": 1,
-   "views": 1022,
-   "channel_id": "UCnmJi6WvxeG7n0zx-d96tYw",
-   "videos": [
-    {
-     "id": "g3c2dxPvHs8",
-     "title": "마녀공장(439090), 올리브영 클렌징 5년 연속 1위! 미국 코스트코까지 간 오일 #shorts",
-     "channel": "깐마늘 아카이브",
-     "channel_id": "UCssfaPuMWyXZygG5stLd2Iw",
-     "published": "2026-11-22",
-     "seconds": 72,
-     "views": 1022,
-     "likes": 9,
-     "type": "ad",
-     "tags": [],
-     "product": [
-      "스킨케어"
-     ],
-     "words": [
-      "올리브영"
-     ],
-     "like_rate": 0.8806
-    }
-   ],
-   "logo": "https://yt3.ggpht.com/plwwxwqnsqT8v_lCjMAtYRnSH-FSvraYXsllYYxnNFeYAj92XvJHTJ2yMJAckJ6V_ekbhnpHyg=s240-c-k-c0x00ffffff-no-rj"
-  }
- ],
+ "brands": [],
  "queries": [
   "스킨케어 광고",
   "화장품 광고",
