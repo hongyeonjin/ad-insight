@@ -49,8 +49,25 @@ PRODUCT_RULES = {
 }
 NOT_AD = ["광고❌", "광고 ❌", "광고없", "광고 X", "광고X", "광고 x", "내돈내산", "광고아님", "노광고", "NO광고", "No 광고"]
 AD_MAX_SECONDS = 75
-BEAUTY = ["피부", "화장", "메이크업", "세럼", "크림", "쿠션", "립", "선크림", "선세럼", "앰플", "올영",
-          "올리브영", "스킨", "뷰티", "토너", "클렌징", "마스크팩", "블러셔", "파데", "에센스", "로션", "beauty", "skin"]
+# Beauty check. One loose word (e.g. "피부", "크림") used to be enough, so food and travel
+# videos slipped in. Now a video must clearly be about cosmetics and must not be about food/travel.
+BEAUTY_STRONG = ["화장품", "메이크업", "세럼", "선크림", "선세럼", "선스틱", "쿠션", "앰플", "토너", "클렌징", "클렌저",
+                 "마스크팩", "블러셔", "파운데이션", "파데", "에센스", "스킨케어", "뷰티", "립스틱", "틴트", "립밤",
+                 "올리브영", "올영", "코스메틱", "아이섀도", "마스카라", "컨실러", "프라이머", "수분크림", "로션",
+                 "cosmetic", "skincare", "makeup", "beauty", "serum", "cushion"]
+BEAUTY_WEAK = ["피부", "크림", "립", "스킨", "보습", "모공", "각질", "광채", "물광", "향수"]
+NOT_BEAUTY = ["먹방", "맥주", "안주", "과자", "음식", "맛집", "요리", "레시피", "기내식", "비행기", "여행", "디저트",
+              "라면", "치킨", "소주", "와인", "술안주", "편의점", "mukbang", "food", "asmr 먹", "카페투어", "빵"]
+
+
+def is_beauty(title, desc, channel):
+    t, d, c = title.lower(), desc.lower(), channel.lower()
+    if any(w in t or w in c for w in NOT_BEAUTY):
+        return False
+    strong_t = sum(w in t for w in BEAUTY_STRONG)
+    strong_all = sum(w in t or w in d for w in BEAUTY_STRONG)
+    weak_t = sum(w in t for w in BEAUTY_WEAK)
+    return strong_t >= 1 or strong_all >= 2 or (strong_all >= 1 and weak_t >= 1)
 # Words counted inside ad titles/descriptions (free keyword signal, no Naver needed).
 AD_WORDS = ["PDRN", "엑소좀", "레티놀", "세라마이드", "콜라겐", "펩타이드", "나이아신", "시카", "히알루론",
             "비타민", "어성초", "병풀", "선세럼", "톤업", "물광", "글로우", "진정", "미백", "주름", "모공",
@@ -101,7 +118,7 @@ def yt_videos(key, ids):
             # Korean-market only: keep videos whose title or channel has Hangul.
             if not HANGUL.search(sn.get("title", "") + sn.get("channelTitle", "")):
                 continue
-            if not any(w in text.lower() for w in BEAUTY):
+            if not is_beauty(sn.get("title", ""), sn.get("description", ""), sn.get("channelTitle", "")):
                 continue
             is_ad = dur <= AD_MAX_SECONDS and not any(w in text for w in NOT_AD)
             out[v["id"]] = {
