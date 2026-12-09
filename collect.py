@@ -275,16 +275,16 @@ def collect_instagram(token, ig_user):
 # Brand -> candidate official handles, tried in order; the first business account found is used.
 # The board shows the handle that matched, so a wrong one is easy to spot and fix here.
 IG_ACCOUNTS = {
-    "메디큐브": ["medicube_officialkorea", "medicube_official", "medicube_global"],
-    "달바": ["dalba_official", "dalba_global"],
+    "메디큐브": ["medicube_korea", "medicube_official_kr", "medicube_officialkorea", "medicube_global"],
+    "달바": ["dalba_kr", "dalba.official", "dalba_official", "dalba_global"],
     "토리든": ["torriden_official", "torriden_global"],
     "아누아": ["anua_kr", "anua.global", "anua_official"],
-    "라운드랩": ["roundlab_official", "roundlab_global"],
+    "라운드랩": ["roundlab.official", "roundlab_kr", "round_lab_official", "roundlab", "roundlab_global"],
     "닥터지": ["drg_official", "dr.g_official", "drg_global"],
-    "에스트라": ["aestura_official", "aestura_kr"],
+    "에스트라": ["aestura.official", "aestura", "aestura_korea", "aestura_global"],
     "클리오": ["clio_official", "clio_global_official"],
     "롬앤": ["romandyou", "romand_official"],
-    "마녀공장": ["manyo_official", "manyofactory_official", "manyo_global"],
+    "마녀공장": ["manyofactory", "manyo_kr", "manyo.official", "manyo_korea", "manyo_global"],
 }
 IG_MEDIA_FIELDS = "id,caption,media_type,media_product_type,media_url,thumbnail_url,permalink,timestamp,like_count,comments_count,view_count"
 
