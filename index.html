@@ -145,6 +145,10 @@ section{padding-block:120px 0}
 .chip .blogo{width:22px;height:22px;border-radius:50%;vertical-align:middle;margin:-3px 8px -3px -8px;background:#fff;border:1px solid var(--line)}
 .chip small{opacity:.6;margin-left:6px;font-size:12.5px;letter-spacing:-.005em;font-variant-numeric:tabular-nums}
 #brand-chips{margin-bottom:32px}
+.qrow{margin-bottom:10px}
+.q{font:inherit;font-size:14px;letter-spacing:-.01em;line-height:1.4;padding:7px 16px;border:1px solid var(--line);border-radius:50px;width:min(420px,100%);background:#fff;color:var(--fg);outline:none}
+.q:focus{border-color:var(--fg)}
+.q::placeholder{color:var(--muted)}
 #igb-chips{margin-bottom:10px}
 .chip{white-space:nowrap}
 @media (max-width:640px){
@@ -225,6 +229,7 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 
 <section class="gut" id="sec-explore">
   <div class="sh"><span class="mono num">05 / Explorer</span><span class="src">출처 · YouTube</span><h2>Creative explorer<small>소재 태그로 골라보는 최근 90일 TOP 광고</small></h2><p>제품군·소구점·길이로 눌러서 걸러보세요. 조회수에는 유료 노출이 포함돼서, 실제 반응은 좋아요 비율로 보는 게 정확해요.</p></div>
+  <div class="chips qrow"><span class="lbl">검색</span><input class="q" id="yt-q" type="search" placeholder="브랜드·채널·제목 (예: 메디큐브, 선크림)" aria-label="유튜브 광고 검색"></div>
   <div class="filters" id="filters"></div>
   <div class="grid" id="top"></div>
 </section>
@@ -242,6 +247,7 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 
 <section class="gut" id="igb-sec" hidden>
   <div class="sh"><span class="mono num">08 / Instagram brands</span><span class="src ig">출처 · Instagram 공식 API</span><h2>Brand feed ranking<small>브랜드 공식 인스타 최근 30일 반응 순위</small></h2><p>브랜드 공식 계정의 게시물·릴스를 좋아요·댓글·조회수로 줄 세워요. 조회수는 인스타가 알려주는 릴스에만 있고 유료 노출이 포함돼요. 참여율은 (좋아요+댓글) ÷ 팔로워예요.</p></div>
+  <div class="chips qrow"><span class="lbl">검색</span><input class="q" id="igb-q" type="search" placeholder="브랜드·계정·캡션 (예: 롬앤, PDRN)" aria-label="인스타 브랜드 검색"></div>
   <div class="chips" id="igb-chips"></div>
   <div class="filters" id="igb-filters"></div>
   <div class="grid" id="igb"></div>
@@ -294,6 +300,15 @@ function regrid(el) {
   if (window.gsap && !reduce) gsap.from(el.children, {y: 30, opacity: 0, duration: .5, stagger: .04, ease: "power2.out", clearProps: "transform,opacity"});
 }
 
+const norm = t => String(t || "").toLowerCase().replace(/[\s._'&:-]/g, "");
+// A query also matches the other-language name of a watched brand (메디큐브 ↔ medicube).
+function hit(q, ...fields) {
+  if (!q) return true;
+  const n = norm(q), alt = Object.entries(BRAND_EN).filter(([k, e]) => norm(k).startsWith(n) || norm(e).startsWith(n)).flat().map(norm);
+  const keys = [n, ...alt], txt = fields.map(norm);
+  return keys.some(k => txt.some(f => f.includes(k)));
+}
+
 function explorer(ads) {
   const sel = {product: null, tag: null, len: null, word: null};
   const SORTS = [["조회수", v => v.views], ["좋아요", v => v.likes || 0], ["좋아요 비율", v => v.like_rate || 0]];
@@ -304,7 +319,8 @@ function explorer(ads) {
     ["길이", "len", LEN.map(l => l[0])],
   ];
   const box = document.getElementById("filters"), grid = document.getElementById("top");
-  const match = v => (!sel.word || (v.words || []).includes(sel.word)) && (!sel.product || (v.product || []).includes(sel.product)) && (!sel.tag || v.tags.includes(sel.tag)) && (!sel.len || LEN.find(l => l[0] === sel.len)[1](v));
+  const ytq = document.getElementById("yt-q");
+  const match = v => hit(ytq.value, v.title, v.channel) && (!sel.word || (v.words || []).includes(sel.word)) && (!sel.product || (v.product || []).includes(sel.product)) && (!sel.tag || v.tags.includes(sel.tag)) && (!sel.len || LEN.find(l => l[0] === sel.len)[1](v));
   const draw = first => {
     box.innerHTML = groups.filter(g => g[2].length).map(([label, key, opts]) => `<div class="chips"><span class="lbl">${label}</span><button class="chip${sel[key] ? "" : " on"}" data-k="${key}" data-v="">전체</button>${opts.map(o => `<button class="chip${sel[key] === o ? " on" : ""}" data-k="${key}" data-v="${esc(o)}">${esc(o)}<small>${ads.filter(v => key === "len" ? LEN.find(l => l[0] === o)[1](v) : key === "tag" ? v.tags.includes(o) : (v.product || []).includes(o)).length}</small></button>`).join("")}</div>`).join("");
     if (sel.word) box.innerHTML = `<div class="chips"><span class="lbl">키워드</span><button class="chip on" data-k="word" data-v="">${esc(sel.word)} ✕</button></div>` + box.innerHTML;
@@ -314,6 +330,7 @@ function explorer(ads) {
     grid.innerHTML = list.slice(0, sel.word ? 40 : 16).map((v, i) => card(v, i)).join("") || empty("이 조건에 맞는 광고가 없어요.");
     if (!first) regrid(grid);
   };
+  ytq.addEventListener("input", () => draw(true));
   box.addEventListener("click", e => {
     const b = e.target.closest(".chip"); if (!b) return;
     if (b.dataset.sort) sortBy = b.dataset.sort; else sel[b.dataset.k] = b.dataset.v || null;
@@ -336,16 +353,16 @@ function igBrands(accs) {
   document.getElementById("igb-sec").hidden = !accs.length;
   if (!accs.length) return;
   const all = accs.flatMap(a => a.posts.map(p => ({...p, picture: a.picture})));
-  const sel = {brand: null, kind: null}; let sortBy = "좋아요";
+  const sel = {brand: null, kind: null}; let sortBy = "좋아요"; const q = document.getElementById("igb-q");
   const SORTS = [["좋아요", p => p.likes || 0], ["댓글", p => p.comments || 0], ["조회수", p => p.views || 0], ["참여율", p => p.eng_rate || 0]];
   const chips = document.getElementById("igb-chips"), box = document.getElementById("igb-filters"), grid = document.getElementById("igb");
   const draw = first => {
-    chips.innerHTML = `<span class="lbl">브랜드</span><button class="chip${sel.brand ? "" : " on"}" data-b="">전체</button>` + accs.slice().sort((a, b) => b.followers - a.followers).map(a =>
+    chips.innerHTML = `<span class="lbl">브랜드</span><button class="chip${sel.brand ? "" : " on"}" data-b="">전체</button>` + accs.filter(a => !q.value || hit(q.value, a.brand, BRAND_EN[a.brand], a.username, a.name) || all.some(p => p.brand === a.brand && hit(q.value, p.caption))).sort((a, b) => b.followers - a.followers).map(a =>
       `<button class="chip${sel.brand === a.brand ? " on" : ""}" data-b="${esc(a.brand)}">${a.picture ? `<img class="blogo" src="${esc(a.picture)}" alt="" onerror="this.remove()">` : ""}${esc(a.brand)}<small>@${esc(a.username)} · 팔로워 ${fmt(a.followers)} · 평균 좋아요 ${fmt(a.avg_likes)}</small></button>`).join("");
     box.innerHTML = `<div class="chips"><span class="lbl">종류</span>${["", "릴스", "게시물"].map(k => `<button class="chip${(sel.kind || "") === k ? " on" : ""}" data-kind="${k}">${k || "전체"}</button>`).join("")}</div>
       <div class="chips"><span class="lbl">정렬</span>${SORTS.map(([n]) => `<button class="chip${sortBy === n ? " on" : ""}" data-sort="${n}">${n}순</button>`).join("")}</div>`;
     const key = SORTS.find(x => x[0] === sortBy)[1];
-    const list = all.filter(p => (!sel.brand || p.brand === sel.brand) && (!sel.kind || p.kind === sel.kind)).sort((a, b) => key(b) - key(a));
+    const list = all.filter(p => hit(q.value, p.brand, BRAND_EN[p.brand], p.username, p.caption) && (!sel.brand || p.brand === sel.brand) && (!sel.kind || p.kind === sel.kind)).sort((a, b) => key(b) - key(a));
     grid.innerHTML = list.slice(0, 16).map((p, i) => `<a class="ad ig" href="${esc(p.link || "")}" target="_blank" rel="noopener">
       <div class="thumb">${p.image ? `<img loading="lazy" src="${esc(p.image)}" alt="" onerror="this.remove()">` : esc(p.kind)}
         <span class="rank">${String(i + 1).padStart(2, "0")}</span><span class="plat">${esc(p.kind)}</span></div>
@@ -354,6 +371,7 @@ function igBrands(accs) {
         <div class="tags">${p.tags.map(t => `<span class="tag" data-k="${t}">${t}</span>`).join("")}</div></div></a>`).join("") || empty("이 조건에 맞는 게시물이 없어요.");
     if (!first) regrid(grid);
   };
+  q.addEventListener("input", () => { sel.brand = null; draw(true); });
   chips.addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; sel.brand = b.dataset.b || null; draw(false); });
   box.addEventListener("click", e => {
     const b = e.target.closest(".chip"); if (!b) return;
