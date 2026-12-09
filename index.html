@@ -136,15 +136,24 @@ section{padding-block:120px 0}
 /* FILTER CHIPS */
 .filters{display:grid;gap:10px;margin-bottom:32px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.chips .lbl{font-size:13px;font-weight:500;color:var(--muted);width:5em}
+.chips{--lw:72px}
+.chips:has(> .lbl){padding-left:calc(var(--lw) + 8px)}
+.chips .lbl{font-size:13px;font-weight:500;color:var(--muted);width:var(--lw);margin-left:calc(-1 * var(--lw) - 8px);align-self:flex-start;min-height:35px;display:flex;align-items:center}
 .chip{font:inherit;font-size:14px;font-weight:450;letter-spacing:-.01em;line-height:1.4;background:#fff;color:var(--fg);border:1px solid var(--line);border-radius:50px;padding:7px 16px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
 .chip:hover{border-color:var(--fg)}
 .chip.on{background:var(--fg);color:#fff;border-color:var(--fg)}
 .chip .blogo{width:22px;height:22px;border-radius:50%;vertical-align:middle;margin:-3px 8px -3px -8px;background:#fff;border:1px solid var(--line)}
 .chip small{opacity:.6;margin-left:6px;font-size:12.5px;letter-spacing:-.005em;font-variant-numeric:tabular-nums}
 #brand-chips{margin-bottom:32px}
-#igb-chips{margin-bottom:20px}
-#igb-filters{margin-bottom:32px;display:grid;gap:12px}
+#igb-chips{margin-bottom:10px}
+.chip{white-space:nowrap}
+@media (max-width:640px){
+  .chips{--lw:44px}
+  #igb-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-24px;padding:0 24px 0 0}
+  #igb-chips .lbl{width:var(--lw)}
+  #igb-chips .lbl{position:sticky;left:0;z-index:1;background:#fff;align-self:stretch;margin-left:0;padding-left:0;flex:none}
+}
+#igb-filters{margin-bottom:32px;display:grid;gap:10px}
 .empty{border:1px dashed var(--line);border-radius:16px;padding:28px;color:var(--muted)}
 
 footer{margin-top:120px;padding-block:64px 80px;color:var(--muted);font-size:14px;line-height:1.6;border-top:1px solid var(--line)}
@@ -331,7 +340,7 @@ function igBrands(accs) {
   const SORTS = [["좋아요", p => p.likes || 0], ["댓글", p => p.comments || 0], ["조회수", p => p.views || 0], ["참여율", p => p.eng_rate || 0]];
   const chips = document.getElementById("igb-chips"), box = document.getElementById("igb-filters"), grid = document.getElementById("igb");
   const draw = first => {
-    chips.innerHTML = `<button class="chip${sel.brand ? "" : " on"}" data-b="">전체</button>` + accs.slice().sort((a, b) => b.followers - a.followers).map(a =>
+    chips.innerHTML = `<span class="lbl">브랜드</span><button class="chip${sel.brand ? "" : " on"}" data-b="">전체</button>` + accs.slice().sort((a, b) => b.followers - a.followers).map(a =>
       `<button class="chip${sel.brand === a.brand ? " on" : ""}" data-b="${esc(a.brand)}">${a.picture ? `<img class="blogo" src="${esc(a.picture)}" alt="" onerror="this.remove()">` : ""}${esc(a.brand)}<small>@${esc(a.username)} · 팔로워 ${fmt(a.followers)} · 평균 좋아요 ${fmt(a.avg_likes)}</small></button>`).join("");
     box.innerHTML = `<div class="chips"><span class="lbl">종류</span>${["", "릴스", "게시물"].map(k => `<button class="chip${(sel.kind || "") === k ? " on" : ""}" data-kind="${k}">${k || "전체"}</button>`).join("")}</div>
       <div class="chips"><span class="lbl">정렬</span>${SORTS.map(([n]) => `<button class="chip${sortBy === n ? " on" : ""}" data-sort="${n}">${n}순</button>`).join("")}</div>`;
