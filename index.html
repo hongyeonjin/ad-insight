@@ -43,6 +43,13 @@ a{color:inherit}
 .scrollhint{position:absolute;bottom:32px;left:max(24px,env(safe-area-inset-left))}
 
 /* MARQUEE */
+.jump{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.jump .gut{display:flex;gap:8px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+.jump a{flex:none;padding:7px 14px;border-radius:50px;border:1px solid var(--line);color:var(--fg);text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap}
+.jump a.on{background:var(--fg);color:#fff;border-color:var(--fg)}
+.jump a.ig{border-color:#dd2a7b;color:#c1246b}
+.jump a.ig.on{background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af);color:#fff;border-color:transparent}
+section[id]{scroll-margin-top:64px}
 .marquee{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding-block:16px;background:var(--bg)}
 .marquee .track{display:inline-flex;gap:56px;will-change:transform}
 .marquee .logo{display:inline-flex;align-items:center;gap:10px}
@@ -165,6 +172,19 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 
 <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
 
+<nav class="jump" aria-label="섹션 바로가기"><div class="gut" id="jump">
+  <a href="#brief-sec">요약</a>
+  <a href="#igb-sec" class="ig" data-need="igb-sec">Instagram 브랜드</a>
+  <a href="#sec-rising">YouTube 급상승</a>
+  <a href="#sec-new">새 광고</a>
+  <a href="#sec-style">스타일</a>
+  <a href="#sec-kw">키워드</a>
+  <a href="#sec-explore">광고 탐색</a>
+  <a href="#brands-sec" data-need="brands-sec">브랜드 워치</a>
+  <a href="#sec-creators">리뷰 영상</a>
+  <a href="#ig-sec" class="ig" data-need="ig-sec">인스타 해시태그</a>
+</div></nav>
+
 <section class="gut" id="brief-sec">
   <div class="sh"><span class="mono num">00 / Brief</span><span class="src all">출처 · YouTube · 네이버 종합</span><h2>This week's brief<small>이번 주 자동 요약 리포트</small></h2><p>매주 모은 숫자를 규칙대로 읽어서 자동으로 써요. AI 비용은 들지 않아요.</p></div>
   <ol class="brief" id="brief"></ol>
@@ -180,19 +200,19 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
   <div class="grid" id="rail-new"></div>
 </section>
 
-<section class="gut">
+<section class="gut" id="sec-style">
   <div class="sh"><span class="mono num">03 / Styles</span><span class="src">출처 · YouTube</span><h2>What's working<small>요즘 광고 스타일 분포</small></h2><p>조회수 상위 30개 광고에 붙은 스타일 태그예요. 제목·설명란 키워드로 분류해요.</p></div>
   <div class="bars" id="bars"></div>
 </section>
 
-<section class="gut">
+<section class="gut" id="sec-kw">
   <div class="sh"><span class="mono num">04 / Keywords</span><span class="src">출처 · YouTube 광고</span><h2>Keyword signals<small>광고에 많이 나온 키워드</small></h2><p>이번 주 광고 제목·설명에 각 단어가 나온 광고 수예요. 지난주와 비교한 증감도 같이 보여요.</p></div>
   <div class="bars" id="adkw"></div>
   <div id="blog-wrap" hidden><h3 class="sub">네이버 블로그 언급량 <span class="src nv">출처 · 네이버 블로그</span> <small>최근 7일 동안 쓴 블로그 글 수 (많은 키워드는 추정치)</small></h3><div class="bars" id="blog"></div></div>
   <div id="naver-wrap" hidden><h3 class="sub">네이버 검색량 <span class="src nv">출처 · 네이버 검색</span> <small>지난주 대비 변화율 · 최근 12주 흐름</small></h3><div class="kw" id="keywords"></div></div>
 </section>
 
-<section class="gut">
+<section class="gut" id="sec-explore">
   <div class="sh"><span class="mono num">05 / Explorer</span><span class="src">출처 · YouTube</span><h2>Creative explorer<small>소재 태그로 골라보는 최근 90일 TOP 광고</small></h2><p>제품군·소구점·길이로 눌러서 걸러보세요. 조회수에는 유료 노출이 포함돼서, 실제 반응은 좋아요 비율로 보는 게 정확해요.</p></div>
   <div class="filters" id="filters"></div>
   <div class="grid" id="top"></div>
@@ -204,7 +224,7 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
   <div class="grid" id="brand-grid"></div>
 </section>
 
-<section class="gut">
+<section class="gut" id="sec-creators">
   <div class="sh"><span class="mono num">07 / Creators</span><span class="src">출처 · YouTube</span><h2>Real reviews<small>사람들이 직접 찾아본 리뷰 영상</small></h2><p>"광고❌", "내돈내산" 같은 크리에이터 영상 중 조회수 상위예요.</p></div>
   <div class="grid" id="creators"></div>
 </section>
@@ -448,6 +468,19 @@ function render(d) {
   document.getElementById("creators").innerHTML = creators.slice(0, 8).map((v, i) => card(v, i)).join("") || empty("리뷰 영상이 아직 없어요.");
 }
 
+
+function jumpNav() {
+  const links = [...document.querySelectorAll("#jump a")];
+  links.forEach(a => { if (a.dataset.need && document.getElementById(a.dataset.need).hidden) a.remove(); });
+  const live = [...document.querySelectorAll("#jump a")];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    live.forEach(a => a.classList.toggle("on", a.hash === "#" + e.target.id));
+    const on = live.find(a => a.classList.contains("on")), box = document.getElementById("jump"); if (on) box.scrollTo({left: on.offsetLeft - 24, behavior: "smooth"});
+  }), {rootMargin: "-40% 0px -55% 0px"});
+  live.forEach(a => io.observe(document.querySelector(a.hash)));
+}
+
 function animate() {
   const counters = document.querySelectorAll("[data-count]");
   if (reduce || !window.gsap) {
@@ -492,7 +525,7 @@ function animate() {
 
 fetch("data/latest.json", {cache: "no-store"})
   .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(d => { render(d); animate(); })
+  .then(d => { render(d); jumpNav(); animate(); })
   .catch(() => { document.getElementById("updated").textContent = "아직 첫 수집 전이에요"; animate(); });
 </script>
 </body>
