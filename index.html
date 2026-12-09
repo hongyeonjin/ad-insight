@@ -210,7 +210,7 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 </section>
 
 <section class="gut" id="igb-sec" hidden>
-  <div class="sh"><span class="mono num">08 / Instagram brands</span><span class="src ig">출처 · Instagram 공식 API</span><h2>Brand feed ranking<small>브랜드 공식 인스타 최근 30일 반응 순위</small></h2><p>브랜드 공식 계정의 게시물·릴스를 좋아요·댓글로 줄 세워요. 다른 계정 릴스의 조회수는 인스타 공식 API가 주지 않아서 보여주지 않아요. 참여율은 (좋아요+댓글) ÷ 팔로워예요.</p></div>
+  <div class="sh"><span class="mono num">08 / Instagram brands</span><span class="src ig">출처 · Instagram 공식 API</span><h2>Brand feed ranking<small>브랜드 공식 인스타 최근 30일 반응 순위</small></h2><p>브랜드 공식 계정의 게시물·릴스를 좋아요·댓글·조회수로 줄 세워요. 조회수는 인스타가 알려주는 릴스에만 있고 유료 노출이 포함돼요. 참여율은 (좋아요+댓글) ÷ 팔로워예요.</p></div>
   <div class="chips" id="igb-chips"></div>
   <div class="filters" id="igb-filters"></div>
   <div class="grid" id="igb"></div>
@@ -226,7 +226,7 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
   <ul>
     <li>YouTube Data API로 검색어 <span id="queries"></span>를 조회수 순으로 모아요. 한국어 뷰티 영상 중 75초 이하이고 "광고❌" 표시가 없는 것을 숏폼 광고로 봐요.</li>
     <li>스타일 태그는 제목과 설명란 키워드로 붙여요. 영상 화면을 분석하진 않아요.</li>
-    <li>인스타그램은 Instagram Graph API(Business Discovery)로 브랜드 공식 계정의 공개 게시물만 가져와요. 스크래핑은 하지 않고, 다른 계정 릴스의 조회수는 공식 API가 주지 않아 표시하지 않아요.</li>
+    <li>인스타그램은 Instagram Graph API(Business Discovery)로 브랜드 공식 계정의 공개 게시물만 가져와요. 스크래핑은 하지 않고, 조회수는 공식 API가 주는 릴스에만 표시해요.</li>
     <li>키워드 검색량은 네이버 데이터랩 상대값이에요.</li>
   </ul>
 </footer>
@@ -306,7 +306,7 @@ function igBrands(accs) {
   if (!accs.length) return;
   const all = accs.flatMap(a => a.posts.map(p => ({...p, picture: a.picture})));
   const sel = {brand: null, kind: null}; let sortBy = "좋아요";
-  const SORTS = [["좋아요", p => p.likes || 0], ["댓글", p => p.comments || 0], ["참여율", p => p.eng_rate || 0]];
+  const SORTS = [["좋아요", p => p.likes || 0], ["댓글", p => p.comments || 0], ["조회수", p => p.views || 0], ["참여율", p => p.eng_rate || 0]];
   const chips = document.getElementById("igb-chips"), box = document.getElementById("igb-filters"), grid = document.getElementById("igb");
   const draw = first => {
     chips.innerHTML = `<button class="chip${sel.brand ? "" : " on"}" data-b="">전체</button>` + accs.slice().sort((a, b) => b.followers - a.followers).map(a =>
@@ -319,7 +319,7 @@ function igBrands(accs) {
       <div class="thumb">${p.image ? `<img loading="lazy" src="${esc(p.image)}" alt="" onerror="this.remove()">` : esc(p.kind)}
         <span class="rank">${String(i + 1).padStart(2, "0")}</span><span class="plat">${esc(p.kind)}</span></div>
       <div class="body"><span class="t">${esc(p.caption || "(캡션 없음)")}</span><span class="c">${esc(p.brand)} @${esc(p.username)} · ${p.published}</span>
-        <div class="stats"><span>좋아요 <b>${p.likes == null ? "숨김" : fmt(p.likes)}</b></span><span>댓글 <b>${fmt(p.comments)}</b></span>${p.eng_rate == null ? "" : `<span>참여율 <b>${p.eng_rate}%</b></span>`}</div>
+        <div class="stats"><span>좋아요 <b>${p.likes == null ? "숨김" : fmt(p.likes)}</b></span><span>댓글 <b>${fmt(p.comments)}</b></span>${p.views == null ? "" : `<span>조회 <b>${fmt(p.views)}</b></span>`}${p.eng_rate == null ? "" : `<span>참여율 <b>${p.eng_rate}%</b></span>`}</div>
         <div class="tags">${p.tags.map(t => `<span class="tag" data-k="${t}">${t}</span>`).join("")}</div></div></a>`).join("") || empty("이 조건에 맞는 게시물이 없어요.");
     if (!first) regrid(grid);
   };

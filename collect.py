@@ -286,7 +286,7 @@ IG_ACCOUNTS = {
     "롬앤": ["romandyou", "romand_official"],
     "마녀공장": ["manyo_official", "manyofactory_official", "manyo_global"],
 }
-IG_MEDIA_FIELDS = "id,caption,media_type,media_product_type,media_url,thumbnail_url,permalink,timestamp,like_count,comments_count"
+IG_MEDIA_FIELDS = "id,caption,media_type,media_product_type,media_url,thumbnail_url,permalink,timestamp,like_count,comments_count,view_count"
 
 
 def ig_discover(token, ig_user, handle):
@@ -297,7 +297,7 @@ def ig_discover(token, ig_user, handle):
 
 
 def collect_ig_brands(token, ig_user):
-    """Last 30 days of posts and reels from each brand's official account. No view counts: the API doesn't give them."""
+    """Last 30 days of posts and reels from each brand's official account (views only where Instagram returns view_count)."""
     since = (NOW - timedelta(days=30)).strftime("%Y-%m-%d")
     out = []
     for brand, handles in IG_ACCOUNTS.items():
@@ -329,7 +329,7 @@ def collect_ig_brands(token, ig_user):
                 "id": m["id"], "brand": brand, "username": acc.get("username"),
                 "caption": (m.get("caption") or "")[:200], "kind": "릴스" if reel else "게시물",
                 "image": m.get("thumbnail_url") or (m.get("media_url") if m.get("media_type") != "VIDEO" else None),
-                "link": m.get("permalink"), "published": day, "likes": likes, "comments": comments,
+                "link": m.get("permalink"), "published": day, "likes": likes, "comments": comments, "views": m.get("view_count"),
                 "eng_rate": round(((likes or 0) + comments) / followers * 100, 3) if followers else None,
                 "tags": tags_for(m.get("caption") or ""),
             })
