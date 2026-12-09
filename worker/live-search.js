@@ -35,8 +35,9 @@ export default {
       ytSearch(q, env).catch(e => ({ error: String(e.message || e) })),
     ]);
     const body = { q, at: new Date().toISOString(), instagram, youtube };
-    const res = json(body, 200, { ...cors, "Cache-Control": "public, max-age=21600" });
-    ctx.waitUntil(cache.put(cacheKey, res.clone()));
+    const failed = (instagram && instagram.error) || (youtube && youtube.error);
+    const res = json(body, 200, { ...cors, "Cache-Control": failed ? "no-store" : "public, max-age=21600" });
+    if (!failed) ctx.waitUntil(cache.put(cacheKey, res.clone()));  // don't keep errors (e.g. YouTube quota) for 6h
     return res;
   },
 };
