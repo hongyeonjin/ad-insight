@@ -3,12 +3,13 @@
 Collects popular Korean beauty ads from YouTube (Data API v3) and keyword
 search trends from the Naver Cloud API HUB (optional), then writes data/latest.json for the board.
 Uses only the Python standard library. Keys come from environment variables:
-YOUTUBE_API_KEY, NAVER_CLIENT_ID, NAVER_CLIENT_SECRET.
+YOUTUBE_API_KEY, NAVER_CLIENT_ID, NAVER_CLIENT_SECRET, IG_TOKEN, IG_USER_ID.
 """
 import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -270,6 +271,79 @@ def collect_instagram(token, ig_user):
     return sorted(posts.values(), key=lambda p: -((p["likes"] or 0) + (p["comments"] or 0) * 3))
 
 
+# ---------------- Instagram brand accounts (Graph API Business Discovery, free) ----------------
+# Brand -> candidate official handles, tried in order; the first business account found is used.
+# The board shows the handle that matched, so a wrong one is easy to spot and fix here.
+IG_ACCOUNTS = {
+    "메디큐브": ["medicube_officialkorea", "medicube_official", "medicube_global"],
+    "달바": ["dalba_official", "dalba_global"],
+    "토리든": ["torriden_official", "torriden_global"],
+    "아누아": ["anua_kr", "anua.global", "anua_official"],
+    "라운드랩": ["roundlab_official", "roundlab_global"],
+    "닥터지": ["drg_official", "dr.g_official", "drg_global"],
+    "에스트라": ["aestura_official", "aestura_kr"],
+    "클리오": ["clio_official", "clio_global_official"],
+    "롬앤": ["romandyou", "romand_official"],
+    "마녀공장": ["manyo_official", "manyofactory_official", "manyo_global"],
+}
+IG_MEDIA_FIELDS = "id,caption,media_type,media_product_type,media_url,thumbnail_url,permalink,timestamp,like_count,comments_count"
+
+
+def ig_discover(token, ig_user, handle):
+    fields = (f"business_discovery.username({handle})"
+              f"{{username,name,profile_picture_url,followers_count,media_count,media.limit(30){{{IG_MEDIA_FIELDS}}}}}")
+    q = urllib.parse.urlencode({"fields": fields, "access_token": token})
+    return get_json(GRAPH + ig_user + "?" + q).get("business_discovery")
+
+
+def collect_ig_brands(token, ig_user):
+    """Last 30 days of posts and reels from each brand's official account. No view counts: the API doesn't give them."""
+    since = (NOW - timedelta(days=30)).strftime("%Y-%m-%d")
+    out = []
+    for brand, handles in IG_ACCOUNTS.items():
+        acc = None
+        for h in handles:
+            try:
+                acc = ig_discover(token, ig_user, h)
+            except urllib.error.HTTPError as e:
+                try:
+                    msg = json.loads(e.read().decode("utf-8")).get("error", {}).get("message", "")
+                except Exception:
+                    msg = ""
+                print(f"Instagram @{h}: {e.code} {msg}")
+            except Exception as e:
+                print(f"Instagram @{h}: {e}")
+            if acc:
+                break
+        if not acc:
+            continue
+        followers = acc.get("followers_count") or 0
+        posts = []
+        for m in acc.get("media", {}).get("data", []):
+            day = m.get("timestamp", "")[:10]
+            if day < since:
+                continue
+            likes, comments = m.get("like_count"), m.get("comments_count", 0)
+            reel = m.get("media_product_type") == "REELS"
+            posts.append({
+                "id": m["id"], "brand": brand, "username": acc.get("username"),
+                "caption": (m.get("caption") or "")[:200], "kind": "릴스" if reel else "게시물",
+                "image": m.get("thumbnail_url") or (m.get("media_url") if m.get("media_type") != "VIDEO" else None),
+                "link": m.get("permalink"), "published": day, "likes": likes, "comments": comments,
+                "eng_rate": round(((likes or 0) + comments) / followers * 100, 3) if followers else None,
+                "tags": tags_for(m.get("caption") or ""),
+            })
+        out.append({
+            "brand": brand, "username": acc.get("username"), "name": acc.get("name"),
+            "picture": acc.get("profile_picture_url"), "followers": followers,
+            "posts_30d": len(posts),
+            "avg_likes": round(sum(p["likes"] or 0 for p in posts) / len(posts)) if posts else 0,
+            "avg_comments": round(sum(p["comments"] for p in posts) / len(posts)) if posts else 0,
+            "posts": posts,
+        })
+    return out
+
+
 # ---------------- Naver blog mentions (NAVER Cloud API HUB, same keys as search trend) ----------------
 def naver_blog_mentions(cid, secret, previous):
     """Blog posts written in the last 7 days that mention each keyword."""
@@ -360,12 +434,17 @@ def main():
     except Exception as e:
         print("Brand watch failed:", e)
 
-    instagram = []
+    instagram, ig_brands = [], []
     if os.environ.get("IG_TOKEN") and os.environ.get("IG_USER_ID"):
         try:
+            ig_brands = collect_ig_brands(os.environ["IG_TOKEN"], os.environ["IG_USER_ID"])
+        except Exception as e:
+            print("Instagram brand accounts failed:", e)
+        try:
+            # Hashtag search needs Meta's "Instagram Public Content Access" approval; skipped quietly without it.
             instagram = collect_instagram(os.environ["IG_TOKEN"], os.environ["IG_USER_ID"])
         except Exception as e:
-            print("Instagram failed:", e)
+            print("Instagram hashtags failed:", e)
 
     HISTORY.mkdir(parents=True, exist_ok=True)
     snapshot = {"date": TODAY, "videos": videos, "blog": blog}
@@ -379,6 +458,7 @@ def main():
         "ad_keywords": ad_keywords(videos, previous),
         "blog": blog,
         "instagram": instagram[:24],
+        "ig_brands": ig_brands,
         "brands": brands,
         "queries": QUERIES,
     }
