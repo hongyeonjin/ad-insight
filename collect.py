@@ -446,6 +446,14 @@ def main():
         except Exception as e:
             print("Instagram hashtags failed:", e)
 
+    if not ig_brands:  # token expired or API down: keep last good Instagram ranking instead of blanking the board
+        try:
+            ig_brands = json.loads((DATA / "latest.json").read_text(encoding="utf-8")).get("ig_brands") or []
+            if ig_brands:
+                print("Instagram: kept the previous ranking (" + str(len(ig_brands)) + " brands)")
+        except Exception:
+            pass
+
     HISTORY.mkdir(parents=True, exist_ok=True)
     snapshot = {"date": TODAY, "videos": videos, "blog": blog}
     (HISTORY / f"{TODAY}.json").write_text(json.dumps(snapshot, ensure_ascii=False), encoding="utf-8")
