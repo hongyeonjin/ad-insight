@@ -506,7 +506,7 @@ function render(d) {
 
 
 // Live search goes through a small Cloudflare Worker that holds the API keys. Empty = section hidden.
-const LIVE_URL = "";
+const LIVE_URL = "https://ad-insight-search.hyjin8715.workers.dev/";
 function liveSearch() {
   if (!LIVE_URL) return;
   document.getElementById("live-sec").hidden = false;
