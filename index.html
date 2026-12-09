@@ -188,6 +188,7 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
 
 <nav class="jump" aria-label="섹션 바로가기"><div class="gut" id="jump">
+  <a href="#live-sec" data-need="live-sec">실시간 검색</a>
   <a href="#brief-sec">요약</a>
   <a href="#igb-sec" class="ig" data-need="igb-sec">Instagram 브랜드</a>
   <a href="#sec-rising">YouTube 급상승</a>
@@ -199,6 +200,12 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
   <a href="#sec-creators">리뷰 영상</a>
   <a href="#ig-sec" class="ig" data-need="ig-sec">인스타 해시태그</a>
 </div></nav>
+
+<section class="gut" id="live-sec" hidden>
+  <div class="sh"><span class="mono num">Live / Search</span><span class="src ig">출처 · Instagram · YouTube 실시간</span><h2>Search any brand<small>아무 브랜드나 지금 바로 검색</small></h2><p>브랜드 이름이나 인스타 계정 아이디를 넣으면 지금 시점의 인스타 공식 계정 최근 30일 게시물과 유튜브 광고를 가져와요. 같은 검색어는 6시간 동안 저장된 결과를 보여줘요.</p></div>
+  <form class="chips qrow" id="live-form"><span class="lbl">검색</span><input class="q" id="live-q" type="search" placeholder="예: 메디큐브, romandyou, 라운드랩" aria-label="실시간 브랜드 검색" required><button class="chip on" type="submit">검색</button></form>
+  <div id="live-out"></div>
+</section>
 
 <section class="gut" id="brief-sec">
   <div class="sh"><span class="mono num">00 / Brief</span><span class="src all">출처 · YouTube · 네이버 종합</span><h2>This week's brief<small>이번 주 자동 요약 리포트</small></h2><p>매주 모은 숫자를 규칙대로 읽어서 자동으로 써요. AI 비용은 들지 않아요.</p></div>
@@ -498,6 +505,41 @@ function render(d) {
 }
 
 
+// Live search goes through a small Cloudflare Worker that holds the API keys. Empty = section hidden.
+const LIVE_URL = "";
+function liveSearch() {
+  if (!LIVE_URL) return;
+  document.getElementById("live-sec").hidden = false;
+  const out = document.getElementById("live-out"), input = document.getElementById("live-q");
+  const igCard = (p, i, user) => `<a class="ad ig" href="${esc(p.link || "")}" target="_blank" rel="noopener">
+    <div class="thumb">${p.image ? `<img loading="lazy" src="${esc(p.image)}" alt="" onerror="this.remove()">` : esc(p.kind)}
+      <span class="rank">${String(i + 1).padStart(2, "0")}</span><span class="plat">${esc(p.kind)}</span></div>
+    <div class="body"><span class="t">${esc(p.caption || "(캡션 없음)")}</span><span class="c">@${esc(user)} · ${p.published}</span>
+      <div class="stats"><span>좋아요 <b>${p.likes == null ? "숨김" : fmt(p.likes)}</b></span><span>댓글 <b>${fmt(p.comments)}</b></span>${p.views == null ? "" : `<span>조회 <b>${fmt(p.views)}</b></span>`}</div></div></a>`;
+  document.getElementById("live-form").addEventListener("submit", async e => {
+    e.preventDefault();
+    const q = input.value.trim(); if (!q) return;
+    out.innerHTML = empty(`"${esc(q)}" 찾는 중이에요…`);
+    try {
+      const d = await (await fetch(LIVE_URL + "?q=" + encodeURIComponent(q))).json();
+      const ig = d.instagram, yt = Array.isArray(d.youtube) ? d.youtube : [];
+      let html = "";
+      if (ig && ig.username) {
+        html += `<h3 class="sub">${ig.picture ? `<img class="blogo" src="${esc(ig.picture)}" alt="" onerror="this.remove()" style="width:28px;height:28px;border-radius:50%">` : ""}@${esc(ig.username)} <span class="src ig">Instagram</span> <small>팔로워 ${fmt(ig.followers)} · 최근 30일 게시물 ${ig.posts.length}개 · 좋아요 순</small></h3>`;
+        html += `<div class="grid">${ig.posts.slice(0, 8).map((p, i) => igCard(p, i, ig.username)).join("") || empty("최근 30일 게시물이 없어요.")}</div>`;
+      } else if (ig && ig.notFound) {
+        html += `<h3 class="sub">Instagram <span class="src ig">Instagram</span></h3>` + empty(`공식 계정을 못 찾았어요. 인스타 아이디로 검색해 보세요 (예: romandyou).`);
+      }
+      html += `<h3 class="sub">YouTube 광고 <span class="src">YouTube</span> <small>"${esc(q)} 광고" 최근 30일 · 조회수 순</small></h3>`;
+      html += yt.length ? `<div class="grid">${yt.slice(0, 8).map((v, i) => card({...v, tags: [], like_rate: v.likes != null && v.views ? +(v.likes / v.views * 100).toFixed(4) : null}, i)).join("")}</div>` : empty("최근 30일 유튜브 광고가 없어요.");
+      out.innerHTML = html + `<p class="mono" style="margin-top:16px">${esc((d.at || "").slice(0, 16).replace("T", " "))} UTC 기준</p>`;
+      regrid(out);
+    } catch (err) {
+      out.innerHTML = empty("검색이 잠깐 안 돼요. 조금 뒤 다시 해보세요.");
+    }
+  });
+}
+
 function jumpNav() {
   const links = [...document.querySelectorAll("#jump a")];
   links.forEach(a => { if (a.dataset.need && document.getElementById(a.dataset.need).hidden) a.remove(); });
@@ -554,7 +596,7 @@ function animate() {
 
 fetch("data/latest.json", {cache: "no-store"})
   .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(d => { render(d); jumpNav(); animate(); })
+  .then(d => { render(d); liveSearch(); jumpNav(); animate(); })
   .catch(() => { document.getElementById("updated").textContent = "아직 첫 수집 전이에요"; animate(); });
 </script>
 </body>
