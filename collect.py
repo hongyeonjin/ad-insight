@@ -279,12 +279,12 @@ IG_ACCOUNTS = {
     "달바": ["dalba_kr", "dalba.official", "dalba_official", "dalba_global"],
     "토리든": ["torriden_official", "torriden_global"],
     "아누아": ["anua_kr", "anua.global", "anua_official"],
-    "라운드랩": ["roundlab.official", "roundlab_kr", "round_lab_official", "roundlab", "roundlab_global"],
+    "라운드랩": ["roundlab_official", "roundlab.official", "roundlab_kr", "roundlab.global", "roundlab_global"],
     "닥터지": ["drg_official", "dr.g_official", "drg_global"],
     "에스트라": ["aestura.official", "aestura", "aestura_korea", "aestura_global"],
     "클리오": ["clio_official", "clio_global_official"],
     "롬앤": ["romandyou", "romand_official"],
-    "마녀공장": ["manyofactory", "manyo_kr", "manyo.official", "manyo_korea", "manyo_global"],
+    "마녀공장": ["manyo_global", "manyo_official", "manyofactory_official", "manyo.official", "manyo_korea"],
 }
 IG_MEDIA_FIELDS = "id,caption,media_type,media_product_type,media_url,thumbnail_url,permalink,timestamp,like_count,comments_count,view_count"
 
@@ -313,6 +313,9 @@ def collect_ig_brands(token, ig_user):
                 print(f"Instagram @{h}: {e.code} {msg}")
             except Exception as e:
                 print(f"Instagram @{h}: {e}")
+            if acc and (acc.get("followers_count") or 0) < 5000:  # tiny look-alike account, not the brand
+                print(f"Instagram @{h}: skipped, only {acc.get('followers_count')} followers")
+                acc = None
             if acc:
                 break
         if not acc:
