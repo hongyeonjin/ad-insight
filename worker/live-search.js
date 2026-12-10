@@ -1,6 +1,6 @@
 // Live brand search for the Beauty Ad Insight board (Cloudflare Worker, free plan).
 // Keys live only here, as Worker secrets: IG_TOKEN, IG_USER_ID, YOUTUBE_API_KEY.
-// GET ?q=<brand or instagram handle>  ->  { q, instagram: {...} | null, youtube: [...] }
+// GET ?q=<brand or instagram handle>[&ig=<verified handle from the board's suggestions>]  ->  { q, instagram: {...} | null, youtube: [...] }
 // Results are cached for 6 hours per query so repeated searches cost no API quota.
 
 const ALLOWED = ["https://hongyeonjin.github.io"];
@@ -22,16 +22,18 @@ export default {
     if (req.method === "OPTIONS") return new Response(null, { headers: cors });
     const url = new URL(req.url);
     const q = (url.searchParams.get("q") || "").trim().slice(0, 40);
+    const ig = (url.searchParams.get("ig") || "").trim().toLowerCase();
+    const igHandle = /^[a-z0-9._]{1,30}$/.test(ig) ? ig : "";
     if (!q) return json({ error: "q is required" }, 400, cors);
     if (origin && !ALLOWED.includes(origin)) return json({ error: "origin not allowed" }, 403, cors);
 
-    const cacheKey = new Request("https://cache.local/v1?q=" + encodeURIComponent(q.toLowerCase()));
+    const cacheKey = new Request("https://cache.local/v2?q=" + encodeURIComponent(q.toLowerCase()) + "&ig=" + igHandle);
     const cache = caches.default;
     const hit = await cache.match(cacheKey);
     if (hit) return new Response(hit.body, { headers: { ...Object.fromEntries(hit.headers), ...cors } });
 
     const [instagram, youtube] = await Promise.all([
-      igSearch(q, env).catch(e => ({ error: String(e.message || e) })),
+      igSearch(q, env, igHandle).catch(e => ({ error: String(e.message || e) })),
       ytSearch(q, env).catch(e => ({ error: String(e.message || e) })),
     ]);
     const body = { q, at: new Date().toISOString(), instagram, youtube };
@@ -55,10 +57,10 @@ function handles(q) {
   return [...new Set(list.filter(h => h && /^[a-z0-9._]+$/.test(h)))].slice(0, 6);
 }
 
-async function igSearch(q, env) {
+async function igSearch(q, env, first = "") {
   if (!env.IG_TOKEN || !env.IG_USER_ID) return null;
   const since = Date.now() - 30 * 864e5;
-  for (const h of handles(q)) {
+  for (const h of [...new Set([first, ...handles(q)].filter(Boolean))].slice(0, 6)) {
     const fields = `business_discovery.username(${h}){username,name,profile_picture_url,followers_count,media_count,media.limit(30){${MEDIA}}}`;
     const r = await fetch(GRAPH + env.IG_USER_ID + "?" + new URLSearchParams({ fields, access_token: env.IG_TOKEN }));
     if (!r.ok) continue;

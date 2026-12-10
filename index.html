@@ -146,6 +146,14 @@ section{padding-block:120px 0}
 .chip small{opacity:.6;margin-left:6px;font-size:12.5px;letter-spacing:-.005em;font-variant-numeric:tabular-nums}
 #brand-chips{margin-bottom:32px}
 .qrow{margin-bottom:10px}
+.sugwrap{position:relative;display:inline-block;width:min(420px,100%)}
+.sugwrap .q{width:100%}
+.sug{position:absolute;top:100%;left:0;right:0;z-index:30;margin-top:6px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.08);max-height:360px;overflow:auto;padding:4px}
+.sug[hidden]{display:none}
+.sug button{display:flex;align-items:center;gap:10px;width:100%;padding:7px 10px;border:0;border-radius:10px;background:none;text-align:left;font:inherit;font-size:14px;letter-spacing:-.01em;color:var(--fg);cursor:pointer}
+.sug button:hover,.sug button.on{background:#f3f3f3}
+.sug img,.sug .ph{width:28px;height:28px;border-radius:50%;flex:none;background:#eee;object-fit:cover}
+.sug small{color:var(--muted,#888);font-size:12px;margin-left:auto;white-space:nowrap}
 .q{font:inherit;font-size:14px;letter-spacing:-.01em;line-height:1.4;padding:7px 16px;border:1px solid var(--line);border-radius:50px;width:min(420px,100%);background:#fff;color:var(--fg);outline:none}
 .q:focus{border-color:var(--fg)}
 .q::placeholder{color:var(--muted)}
@@ -203,7 +211,7 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 
 <section class="gut" id="live-sec" hidden>
   <div class="sh"><span class="mono num">Live / Search</span><span class="src ig">출처 · Instagram · YouTube 실시간</span><h2>Search any brand<small>아무 브랜드나 지금 바로 검색</small></h2><p>브랜드 이름이나 인스타 계정 아이디를 넣으면 지금 시점의 인스타 공식 계정 최근 30일 게시물과 유튜브 광고를 가져와요. 같은 검색어는 6시간 동안 저장된 결과를 보여줘요.</p></div>
-  <form class="chips qrow" id="live-form"><span class="lbl">검색</span><input class="q" id="live-q" type="search" placeholder="예: 메디큐브, romandyou, 라운드랩" aria-label="실시간 브랜드 검색" required><button class="chip on" type="submit">검색</button></form>
+  <form class="chips qrow" id="live-form"><span class="lbl">검색</span><span class="sugwrap"><input class="q" id="live-q" type="search" placeholder="브랜드 이름 일부만 써도 돼요 (예: 에스, ㄹㅇ, clio)" aria-label="실시간 브랜드 검색" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="live-sug" required><div class="sug" id="live-sug" role="listbox" hidden></div></span><button class="chip on" type="submit">검색</button></form>
   <div id="live-out"></div>
 </section>
 
@@ -516,12 +524,56 @@ function liveSearch() {
       <span class="rank">${String(i + 1).padStart(2, "0")}</span><span class="plat">${esc(p.kind)}</span></div>
     <div class="body"><span class="t">${esc(p.caption || "(캡션 없음)")}</span><span class="c">@${esc(user)} · ${p.published}</span>
       <div class="stats"><span>좋아요 <b>${p.likes == null ? "숨김" : fmt(p.likes)}</b></span><span>댓글 <b>${fmt(p.comments)}</b></span>${p.views == null ? "" : `<span>조회 <b>${fmt(p.views)}</b></span>`}</div></div></a>`;
-  document.getElementById("live-form").addEventListener("submit", async e => {
-    e.preventDefault();
+  // Suggestions: verified brand accounts (data/ig_directory.json) matched by any part of the Korean or English name,
+  // the handle, or Korean initials (ㅇㅅ → 에스쁘아), so nobody has to know the exact Instagram ID.
+  const sugBox = document.getElementById("live-sug"), form = document.getElementById("live-form");
+  const CHO = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ";
+  const cho = t => [...t].map(c => { const k = c.charCodeAt(0) - 0xac00; return k >= 0 && k < 11172 ? CHO[Math.floor(k / 588)] : c; }).join("");
+  const key = t => (t || "").toLowerCase().replace(/[\s'&:.\-_+]/g, "");
+  let dir = [], picked = null, list = [], idx = -1;
+  fetch("data/ig_directory.json", { cache: "no-store" }).then(r => r.ok ? r.json() : { brands: [] })
+    .then(j => { dir = j.brands || []; }).catch(() => {});
+  const match = q => {
+    const k = key(q); if (!k) return [];
+    const onlyCho = /^[ㄱ-ㅎ]+$/.test(k);
+    return dir.map(b => {
+      const names = [key(b.brand), key(b.en), key(b.handle)];
+      let score = -1;
+      if (onlyCho) { if (cho(key(b.brand)).startsWith(k)) score = 2; }
+      else if (names.some(n => n.startsWith(k))) score = 2;
+      else if (names.some(n => n.includes(k))) score = 1;
+      return { b, score };
+    }).filter(x => x.score > 0).sort((a, c) => c.score - a.score || (c.b.followers || 0) - (a.b.followers || 0)).slice(0, 8).map(x => x.b);
+  };
+  const close = () => { sugBox.hidden = true; input.setAttribute("aria-expanded", "false"); idx = -1; };
+  const show = () => {
+    list = match(input.value);
+    if (!list.length) return close();
+    sugBox.innerHTML = list.map((b, i) => `<button type="button" role="option" data-i="${i}">${b.picture ? `<img src="${esc(b.picture)}" alt="" onerror="this.className='ph';this.removeAttribute('src')">` : `<span class="ph"></span>`}<span><b>${esc(b.brand)}</b> @${esc(b.handle)}</span><small>팔로워 ${fmt(b.followers)}</small></button>`).join("");
+    sugBox.hidden = false; input.setAttribute("aria-expanded", "true"); idx = -1;
+  };
+  const choose = b => { picked = b; input.value = b.brand; close(); form.requestSubmit(); };
+  input.addEventListener("input", () => { picked = null; show(); });
+  input.addEventListener("focus", show);
+  input.addEventListener("keydown", e => {
+    if (sugBox.hidden) return;
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault(); idx = (idx + (e.key === "ArrowDown" ? 1 : -1) + list.length) % list.length;
+      sugBox.querySelectorAll("button").forEach((el, i) => el.classList.toggle("on", i === idx));
+    } else if (e.key === "Enter" && idx >= 0) { e.preventDefault(); choose(list[idx]); }
+    else if (e.key === "Escape") close();
+  });
+  sugBox.addEventListener("mousedown", e => { const el = e.target.closest("button"); if (el) { e.preventDefault(); choose(list[+el.dataset.i]); } });
+  document.addEventListener("click", e => { if (!e.target.closest(".sugwrap")) close(); });
+
+  form.addEventListener("submit", async e => {
+    e.preventDefault(); close();
     const q = input.value.trim(); if (!q) return;
+    const k = key(q);
+    const hitB = picked || dir.find(b => [key(b.brand), key(b.en), key(b.handle)].includes(k));
     out.innerHTML = empty(`"${esc(q)}" 찾는 중이에요…`);
     try {
-      const d = await (await fetch(LIVE_URL + "?q=" + encodeURIComponent(q))).json();
+      const d = await (await fetch(LIVE_URL + "?q=" + encodeURIComponent(hitB ? hitB.brand : q) + (hitB ? "&ig=" + encodeURIComponent(hitB.handle) : ""))).json();
       const ig = d.instagram, yt = Array.isArray(d.youtube) ? d.youtube : [];
       let html = "";
       if (ig && ig.username) {
