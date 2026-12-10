@@ -279,7 +279,7 @@ IG_ACCOUNTS = {
     "달바": ["dalba_kr", "dalba.official", "dalba_official", "dalba_global"],
     "토리든": ["torriden_official", "torriden_global"],
     "아누아": ["anua_kr", "anua.global", "anua_official"],
-    "라운드랩": ["roundlab_official", "roundlab.official", "roundlab_kr", "roundlab.global", "roundlab_global"],
+    "라운드랩": ["roundlab.global", "roundlab_official", "roundlab.official"],
     "닥터지": ["drg_official", "dr.g_official", "drg_global"],
     "에스트라": ["aestura.official", "aestura", "aestura_korea", "aestura_global"],
     "클리오": ["clio_official", "clio_global_official"],

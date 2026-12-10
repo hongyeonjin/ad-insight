@@ -210,7 +210,7 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 </div></nav>
 
 <section class="gut" id="live-sec" hidden>
-  <div class="sh"><span class="mono num">Live / Search</span><span class="src ig">출처 · Instagram · YouTube 실시간</span><h2>Search any brand<small>아무 브랜드나 지금 바로 검색</small></h2><p>브랜드 이름이나 인스타 계정 아이디를 넣으면 지금 시점의 인스타 공식 계정 최근 30일 게시물과 유튜브 광고를 가져와요. 같은 검색어는 6시간 동안 저장된 결과를 보여줘요.</p></div>
+  <div class="sh"><span class="mono num">Live / Search</span><span class="src ig">출처 · Instagram · YouTube 실시간</span><h2>Search any brand<small>아무 브랜드나 지금 바로 검색</small></h2><p>브랜드 이름 일부나 초성만 써도 인스타 공식 계정 후보가 떠요. 고르면 지금 시점의 인스타 공식 계정 최근 30일 게시물과 유튜브 광고를 가져와요. 같은 검색어는 6시간 동안 저장된 결과를 보여줘요.</p></div>
   <form class="chips qrow" id="live-form"><span class="lbl">검색</span><span class="sugwrap"><input class="q" id="live-q" type="search" placeholder="브랜드 이름 일부만 써도 돼요 (예: 에스, ㄹㅇ, clio)" aria-label="실시간 브랜드 검색" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="live-sug" required><div class="sug" id="live-sug" role="listbox" hidden></div></span><button class="chip on" type="submit">검색</button></form>
   <div id="live-out"></div>
 </section>
@@ -549,7 +549,7 @@ function liveSearch() {
   const show = () => {
     list = match(input.value);
     if (!list.length) return close();
-    sugBox.innerHTML = list.map((b, i) => `<button type="button" role="option" data-i="${i}">${b.picture ? `<img src="${esc(b.picture)}" alt="" onerror="this.className='ph';this.removeAttribute('src')">` : `<span class="ph"></span>`}<span><b>${esc(b.brand)}</b> @${esc(b.handle)}</span><small>팔로워 ${fmt(b.followers)}</small></button>`).join("");
+    sugBox.innerHTML = list.map((b, i) => `<button type="button" role="option" data-i="${i}">${b.picture ? `<img src="${esc(b.picture)}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph'}))">` : `<span class="ph"></span>`}<span><b>${esc(b.brand)}</b> @${esc(b.handle)}</span><small>팔로워 ${fmt(b.followers)}</small></button>`).join("");
     sugBox.hidden = false; input.setAttribute("aria-expanded", "true"); idx = -1;
   };
   const choose = b => { picked = b; input.value = b.brand; close(); form.requestSubmit(); };
