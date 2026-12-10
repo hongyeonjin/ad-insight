@@ -24,6 +24,12 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python collect.py
+      - name: Instagram brand directory (for search suggestions)
+        continue-on-error: true
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python ig_directory.py
       - name: Save data
         run: |
           git config user.name "ad-insight-bot"
