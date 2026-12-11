@@ -595,13 +595,35 @@ function liveSearch() {
 function jumpNav() {
   const links = [...document.querySelectorAll("#jump a")];
   links.forEach(a => { if (a.dataset.need && document.getElementById(a.dataset.need).hidden) a.remove(); });
-  const live = [...document.querySelectorAll("#jump a")];
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return;
-    live.forEach(a => a.classList.toggle("on", a.hash === "#" + e.target.id));
-    const on = live.find(a => a.classList.contains("on")), box = document.getElementById("jump"); if (on) box.scrollTo({left: on.offsetLeft - 24, behavior: "smooth"});
-  }), {rootMargin: "-40% 0px -55% 0px"});
-  live.forEach(a => io.observe(document.querySelector(a.hash)));
+  const live = [...document.querySelectorAll("#jump a")], box = document.getElementById("jump");
+  const secs = live.map(a => document.querySelector(a.hash));
+  let lockUntil = 0;
+  const mark = a => {
+    live.forEach(x => x.classList.toggle("on", x === a));
+    if (a) box.scrollTo({left: a.offsetLeft - 24, behavior: "smooth"});
+  };
+  // Active chip = the section whose top has passed just under the sticky bar (works for short sections too,
+  // and doesn't depend on the order of sections on the page).
+  const current = () => {
+    const line = 140;
+    let best = null, bestTop = -Infinity;
+    secs.forEach((el, i) => { const t = el.getBoundingClientRect().top; if (t <= line && t > bestTop) { bestTop = t; best = live[i]; } });
+    return best;
+  };
+  let ticking = false;
+  window.addEventListener("scroll", () => {
+    if (ticking || Date.now() < lockUntil) return;
+    ticking = true;
+    requestAnimationFrame(() => { ticking = false; const a = current(); if (a && !a.classList.contains("on")) mark(a); });
+  }, {passive: true});
+  // Clicking a chip always jumps, back or forward, even to the section already in the address bar.
+  live.forEach((a, i) => a.addEventListener("click", e => {
+    e.preventDefault();
+    lockUntil = Date.now() + 900;
+    mark(a);
+    secs[i].scrollIntoView({block: "start"});
+    history.replaceState(null, "", a.hash);
+  }));
 }
 
 function animate() {
