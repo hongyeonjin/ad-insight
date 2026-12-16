@@ -88,7 +88,7 @@ CANDIDATES = [
     ("랑콤", "Lancome", ["lancomekr", "lancome_kr"]),
     ("디올뷰티", "Dior Beauty", ["diorbeauty_kr", "diorbeautykr"]),
     # 2026-12-16: more Korean beauty brands (and a few brands 연진 works with). Guesses; the script keeps only verified ones.
-    ("티젠", "TEAZEN", ["teazen_official", "teazen.official", "teazen"]),
+    ("티젠", "TEAZEN", ["teazenofficial", "teazen_official", "teazen.official", "teazen"]),
     ("한율", "HANYUL", ["hanyul_official", "hanyul.official"]),
     ("프리메라", "primera", ["primera_official", "primera.official"]),
     ("마몽드", "Mamonde", ["mamonde_official", "mamonde_kr", "mamonde"]),
