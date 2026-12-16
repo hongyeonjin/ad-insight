@@ -101,6 +101,7 @@ section{padding-block:120px 0}
 .bar-row[data-go]::after{content:"광고 보기 →";position:absolute;top:18px;right:18px;font-size:12px;color:var(--accent);opacity:0;transition:opacity .2s}
 .bar-row[data-go]:hover::after{opacity:1}
 .bar-row[data-ext]::after{content:"블로그 보기 ↗"}
+.bar-row[data-go=rep]::after{content:"리포트 →"}
 @media (max-width:600px){.bars{grid-template-columns:1fr 1fr;gap:10px}.bar-row{padding:16px}.bar-row .val b{font-size:34px}}
 
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px}
@@ -168,6 +169,67 @@ section{padding-block:120px 0}
 #igb-filters{margin-bottom:32px;display:grid;gap:10px}
 .empty{border:1px dashed var(--line);border-radius:16px;padding:28px;color:var(--muted)}
 
+
+/* ENGAGEMENT / COMPARE / WORDS / ALERTS */
+.fmt3{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.tbl{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}
+.tbl th,.tbl td{padding:14px 18px;text-align:left;border-top:1px solid var(--line);vertical-align:middle;white-space:nowrap}
+.tbl thead th{border-top:0;font-size:12px;font-weight:500;color:var(--muted);font-family:var(--mono);letter-spacing:.04em;text-transform:uppercase}
+.tbl td b{font-weight:520}
+.tbl thead th .src{text-transform:none;font-family:var(--sans);letter-spacing:0;margin-left:4px}
+.tbl .who{display:flex;align-items:center;gap:10px;font-weight:520}
+.tbl .who img{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);object-fit:cover;background:#fff}
+.tbl svg{width:120px;height:32px;display:block}
+.tbl .best{color:var(--accent);font-weight:600}
+.pill{display:inline-block;font-size:11.5px;font-weight:600;border-radius:8px;padding:3px 8px;margin-left:6px;vertical-align:middle;white-space:nowrap}
+.pill.new{background:var(--lime-wash)}
+.pill.up{background:#d9f5e6;color:var(--up)}
+.pill.gap{background:var(--lilac)}
+.pill.opp{background:var(--aqua)}
+.d-up{color:var(--up);font-size:12.5px;font-weight:600;margin-left:6px}.d-down{color:var(--down);font-size:12.5px;font-weight:600;margin-left:6px}
+.alerts{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.alerts li{display:grid;grid-template-columns:auto auto 1fr auto;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px}
+.alerts .ak{font-size:12px;font-weight:600;border-radius:8px;padding:4px 10px;background:var(--bg2);white-space:nowrap}
+.alerts .ak[data-k=new_ad]{background:var(--lime-wash)}.alerts .ak[data-k=views_jump]{background:var(--aqua)}.alerts .ak[data-k=eng_jump],.alerts .ak[data-k=post_hot]{background:var(--blush)}
+.alerts a{font-size:13px;color:var(--accent);text-decoration:none;white-space:nowrap}
+@media (max-width:600px){.alerts li{grid-template-columns:auto 1fr}.alerts li > :nth-child(3){grid-column:1/-1}}
+.note{color:var(--muted);font-size:14px;margin-top:16px;line-height:1.5}
+.btnrow{display:flex;gap:8px;flex-wrap:wrap}
+a.chip{text-decoration:none;display:inline-block}
+
+/* BRAND REPORT (?brand=) */
+#report{display:none}
+body.report #report{display:block}
+body.report > :not(#report):not(script){display:none!important}
+.rp-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-block:24px;border-bottom:1px solid var(--line)}
+.rp-head{display:flex;align-items:center;gap:20px;padding-block:56px 32px}
+.rp-head img{width:72px;height:72px;border-radius:50%;border:1px solid var(--line);object-fit:cover;background:#fff}
+.rp-head h1{font-family:var(--display);font-weight:320;font-size:clamp(2.6rem,6vw,4.5rem);letter-spacing:-.03em;line-height:1;margin:0}
+.rp-head p{margin:10px 0 0;color:var(--muted)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.kpi{border:1px solid var(--line);border-radius:16px;padding:18px 20px;background:var(--card)}
+.kpi span{display:block;font-size:13px;color:var(--muted)}
+.kpi b{display:block;font-family:var(--display);font-weight:320;font-size:34px;letter-spacing:-.03em;line-height:1.15;margin-top:6px}
+.kpi small{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.rp-trend{border:1px solid var(--line);border-radius:16px;padding:20px}
+.rp-trend svg{width:100%;height:90px;display:block}
+#report section{padding-block:56px 0}
+#report .sub{margin-top:0}
+#report footer{margin-top:64px;padding-block:24px 40px}
+@media print{
+  @page{size:A4;margin:12mm}
+  body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .rp-top{display:none!important}
+  .sub{break-after:avoid}
+  #report section{padding-block:22px 0}
+  .rp-head{padding-block:12px 12px}.rp-head h1{font-size:40px}
+  .grid{grid-template-columns:repeat(4,1fr)!important;gap:10px}
+  .ad{break-inside:avoid}.ad .t{font-size:12px}.ad .body{padding:8px 10px}.ad .stats,.ad .c{font-size:11px}
+  .kpis{grid-template-columns:repeat(4,1fr)}.kpi{padding:10px 12px}.kpi b{font-size:22px}
+  .bars{grid-template-columns:repeat(4,1fr)}.bar-row{padding:12px}.bar-row .val b{font-size:26px}
+}
+
 footer{margin-top:120px;padding-block:64px 80px;color:var(--muted);font-size:14px;line-height:1.6;border-top:1px solid var(--line)}
 footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 
@@ -199,6 +261,11 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
   <a href="#live-sec" data-need="live-sec">실시간 검색</a>
   <a href="#brief-sec">요약</a>
   <a href="#igb-sec" class="ig" data-need="igb-sec">Instagram 브랜드</a>
+  <a href="#eng-sec" class="ig" data-need="eng-sec">인스타 참여율</a>
+  <a href="#cmp-sec" data-need="cmp-sec">브랜드 비교</a>
+  <a href="#rep-sec" data-need="rep-sec">브랜드 리포트</a>
+  <a href="#ws-sec" data-need="ws-sec">광고 vs 검색</a>
+  <a href="#alerts-sec">변화 알림</a>
   <a href="#sec-rising">YouTube 급상승</a>
   <a href="#sec-new">새 광고</a>
   <a href="#sec-style">스타일</a>
@@ -273,6 +340,41 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
   <div class="grid" id="ig"></div>
 </section>
 
+<section class="gut" id="eng-sec" hidden>
+  <div class="sh"><span class="mono num">10 / Engagement</span><span class="src ig">출처 · Instagram 공식 API</span><h2>Engagement ranking<small>인스타 참여율 랭킹</small></h2><p>참여율 = (좋아요 + 댓글) ÷ 팔로워예요. 팔로워 수가 달라도 브랜드끼리 반응을 비교할 수 있어요.</p></div>
+  <h3 class="sub" style="margin-top:0">브랜드별 평균 참여율 <small>최근 30일 게시물 평균 · 누르면 리포트</small></h3>
+  <div class="bars" id="eng-brands"></div>
+  <h3 class="sub">형식별 평균 참여율 <small id="eng-fmt-note">최근 30일 전체 브랜드 게시물</small></h3>
+  <div class="bars" id="eng-fmt"></div>
+  <h3 class="sub">이번 주 참여율 TOP 10 <small id="eng-top-note">최근 7일 동안 올라온 브랜드 게시물</small></h3>
+  <div class="grid" id="eng-top"></div>
+</section>
+
+<section class="gut" id="cmp-sec" hidden>
+  <div class="sh"><span class="mono num">11 / Compare</span><span class="src all">출처 · YouTube · Instagram · 네이버</span><h2>Brand vs brand<small>브랜드 2~3개 나란히 비교</small></h2><p>브랜드를 2~3개 눌러 고르세요. 가장 좋은 값은 파란색으로 표시해요.</p></div>
+  <div class="chips" id="cmp-chips" style="margin-bottom:24px"></div>
+  <div class="tbl-wrap"><table class="tbl" id="cmp"></table></div>
+  <p class="note">유튜브는 최근 30일 광고, 좋아요 비율은 광고별 (좋아요 ÷ 조회수) 평균이에요. 네이버 검색량은 브랜드끼리 같은 기준으로 맞춘 상대값(최근 12주)이에요.</p>
+</section>
+
+<section class="gut" id="rep-sec" hidden>
+  <div class="sh"><span class="mono num">12 / Report</span><span class="src all">출처 · YouTube · Instagram · 네이버</span><h2>One-page brand report<small>브랜드 한 장 리포트</small></h2><p>브랜드를 누르면 최근 90일 유튜브 광고, 인스타 반응, 소구점, 네이버 검색 흐름을 한 장으로 모아 보여줘요. 링크로 공유하거나 PDF로 저장할 수 있어요.</p></div>
+  <div class="chips" id="rep-chips"></div>
+</section>
+
+<section class="gut" id="ws-sec" hidden>
+  <div class="sh"><span class="mono num">13 / Ad vs Search</span><span class="src all">출처 · YouTube · Instagram · 네이버 검색</span><h2>Ad words vs search words<small>광고가 미는 말 vs 사람들이 찾는 말</small></h2><p>브랜드가 유튜브 광고 문구와 인스타 캡션(최근 7일)에서 많이 쓴 단어 옆에 네이버 검색량 변화를 붙였어요. 광고엔 많은데 검색이 빠지면 "광고만", 검색이 크게 오르는데 광고가 적으면 "기회"로 표시해요.</p></div>
+  <div class="tbl-wrap"><table class="tbl" id="ws"></table></div>
+  <div id="ws-tags-wrap"><h3 class="sub">브랜드 인스타 해시태그 <span class="src ig">출처 · Instagram</span> <small>최근 7일 브랜드 게시물에서 2번 이상 나온 태그 · 브랜드명 제외</small></h3>
+  <div class="chips" id="ws-tags"></div></div>
+</section>
+
+<section class="gut" id="alerts-sec">
+  <div class="sh"><span class="mono num">14 / Alerts</span><span class="src all">출처 · YouTube · Instagram</span><h2>Change alerts<small>지켜보는 브랜드 변화 알림</small></h2><p>수집할 때마다 지난 수집과 비교해서 새 유튜브 광고, 조회수 급증(+5만 회이면서 30% 이상), 인스타 평균 참여율 30% 이상 상승, 평균의 2배 넘는 새 게시물을 잡아요. 변화가 있으면 GitHub 이슈가 열리고 메일로 알려줘요.</p></div>
+  <ul class="alerts" id="alerts"></ul>
+  <p class="note"><a href="https://github.com/hongyeonjin/ad-insight/issues" target="_blank" rel="noopener">지난 알림 전체 보기 (GitHub 이슈) ↗</a></p>
+</section>
+
 <footer class="gut">
   <div class="mono" style="color:var(--fg)">기준</div>
   <ul>
@@ -282,6 +384,8 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
     <li>키워드 검색량은 네이버 데이터랩 상대값이에요.</li>
   </ul>
 </footer>
+
+<main id="report" class="gut"></main>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
@@ -361,6 +465,7 @@ function explorer(ads) {
 document.addEventListener("click", e => {
   const t = e.target.closest(".bar-row[data-go]"); if (!t) return;
   if (t.dataset.go === "blog") window.open("https://search.naver.com/search.naver?ssc=tab.blog.all&query=" + encodeURIComponent(t.dataset.v), "_blank", "noopener");
+  else if (t.dataset.go === "rep") location.href = "?brand=" + encodeURIComponent(t.dataset.v);
   else if (window.explore) window.explore(t.dataset.go, t.dataset.v);
 });
 
@@ -444,6 +549,8 @@ function brief(d, ads, fresh, styleRows) {
   }
   if ((d.blog || []).length) out.push(`네이버 블로그에서는 <b>${esc(d.blog[0].keyword)}</b> 이야기가 가장 많았어요(최근 7일 ${d.blog[0].estimated ? "약 " : ""}${fmt(d.blog[0].week)}개 글).`);
   const br = (d.brands || []).map(b => { const vs = b.videos.filter(v => (v.type === "ad" && v.title.includes(b.brand)) || v.channel.includes(b.brand)); return {...b, count: vs.length, views: vs.reduce((n, v) => n + v.views, 0)}; }).filter(b => b.count).sort((a, b) => b.views - a.views)[0];
+  const eg = (d.ig_brands || []).filter(a => a.posts.length).map(a => ({a, e: engOf(a)})).sort((x, y) => y.e - x.e)[0];
+  if (eg) out.push(`인스타 공식 계정 평균 참여율 1위는 <b>${esc(eg.a.brand)}</b>(${pct(eg.e)})예요.`);
   if (br) out.push(`지켜보는 브랜드 중 최근 30일 광고 조회수 1위는 <b>${esc(br.brand)}</b>(${br.count}개 광고, ${fmt(br.views)}회)예요.`);
   document.getElementById("brief").innerHTML = out.map(t => `<li><span>${t}</span></li>`).join("") || "<li><span>데이터가 쌓이면 요약이 나와요.</span></li>";
 }
@@ -500,6 +607,10 @@ function render(d) {
   explorer(ads);
   brandWatch(d.brands || []);
   igBrands(d.ig_brands || []);
+  engagement(d);
+  compare(d);
+  wordsVsSearch(d);
+  alertList(d);
   brief(d, ads, fresh, rows);
   const ig = d.instagram || [];
   document.getElementById("ig-sec").hidden = !ig.length;
@@ -512,6 +623,180 @@ function render(d) {
   document.getElementById("creators").innerHTML = creators.slice(0, 8).map((v, i) => card(v, i)).join("") || empty("리뷰 영상이 아직 없어요.");
 }
 
+
+
+// ---------------- Brand helpers shared by engagement / compare / report ----------------
+const isBrandAd = (b, v) => (v.type === "ad" && v.title.includes(b)) || norm(v.channel).includes(norm(BRAND_EN[b] || b)) || v.channel.includes(b);
+const avg = a => a.length ? a.reduce((n, x) => n + x, 0) / a.length : null;
+const pct = x => x == null ? "–" : (x < 0.01 && x > 0 ? x.toFixed(3) : x.toFixed(2)) + "%";
+const signed = x => x == null ? "–" : (x > 0 ? "+" : "") + x + "%";
+const FORMATS = ["릴스", "캐러셀", "이미지", "동영상", "게시물"];
+const igFmt = p => p.format || p.kind;
+const engOf = a => a.avg_eng != null ? a.avg_eng : avg(a.posts.map(p => p.eng_rate || 0));
+function brandStats(d, b) {
+  const yb = (d.brands || []).find(x => x.brand === b) || {videos: []};
+  const yt = yb.videos.filter(v => isBrandAd(b, v));
+  const ads90 = ((d.brand_ads || {})[b] || []).filter(v => isBrandAd(b, v));
+  const ig = (d.ig_brands || []).find(x => x.brand === b);
+  const lr = yt.map(v => v.like_rate).filter(x => x != null);
+  return {brand: b, yt, ads90, ig, eng: ig && ig.posts.length ? engOf(ig) : null, tr: (d.brand_trends || {})[b],
+    count: yt.length, avgViews: yt.length ? avg(yt.map(v => v.views)) : null, likeRate: avg(lr),
+    logo: yb.logo || (ig && ig.picture)};
+}
+const brandList = d => Object.keys(BRAND_EN).filter(b => (d.brands || []).some(x => x.brand === b) || (d.ig_brands || []).some(x => x.brand === b));
+const logoImg = (src, size) => src ? `<img src="${esc(src)}" alt="" onerror="this.remove()"${size ? ` style="width:${size}px;height:${size}px"` : ""}>` : "";
+function igCard(p, i) {
+  return `<a class="ad ig" href="${esc(p.link || "")}" target="_blank" rel="noopener">
+    <div class="thumb">${p.image ? `<img loading="lazy" src="${esc(p.image)}" alt="" onerror="this.remove()">` : esc(igFmt(p))}
+      <span class="rank">${String(i + 1).padStart(2, "0")}</span><span class="plat">${esc(igFmt(p))}</span>${p.eng_rate != null ? `<span class="gain">참여율 ${pct(p.eng_rate)}</span>` : ""}</div>
+    <div class="body"><span class="t">${esc(p.caption || "(캡션 없음)")}</span><span class="c">${esc(p.brand)} @${esc(p.username)} · ${p.published}</span>
+      <div class="stats"><span>좋아요 <b>${p.likes == null ? "숨김" : fmt(p.likes)}</b></span><span>댓글 <b>${fmt(p.comments)}</b></span>${p.views == null ? "" : `<span>조회 <b>${fmt(p.views)}</b></span>`}</div>
+      <div class="tags">${(p.tags || []).map(t => `<span class="tag" data-k="${t}">${t}</span>`).join("")}</div></div></a>`;
+}
+function fmtRows(posts) {
+  const g = {};
+  posts.forEach(p => { const f = igFmt(p); (g[f] = g[f] || []).push(p); });
+  return FORMATS.filter(f => g[f]).map(f => ({f, n: g[f].length, eng: avg(g[f].map(p => p.eng_rate || 0)), likes: avg(g[f].map(p => p.likes || 0))}));
+}
+const barRow = (name, w, val, attrs = "") => `<div class="bar-row"${attrs}><span class="name">${name}</span><div class="bar-track"><div class="bar-fill" data-w="${w}"${document.body.classList.contains("report") ? ` style="width:${w}%"` : ""}></div></div><span class="val">${val}</span></div>`;
+
+// 10 / Engagement ranking
+function engagement(d) {
+  const accs = (d.ig_brands || []).filter(a => a.posts.length);
+  document.getElementById("eng-sec").hidden = !accs.length;
+  if (!accs.length) return;
+  const rows = accs.map(a => ({a, eng: engOf(a)})).sort((x, y) => y.eng - x.eng), max = rows[0].eng || 1;
+  document.getElementById("eng-brands").innerHTML = rows.map(({a, eng}) =>
+    barRow(esc(a.brand), eng / max * 100, `<b>${pct(eng)}</b>@${esc(a.username)} · 게시물 ${a.posts.length}개`, ` data-go="rep" data-v="${esc(a.brand)}"`)).join("");
+  const all = accs.flatMap(a => a.posts), fr = fmtRows(all), maxF = Math.max(...fr.map(r => r.eng), 0.001);
+  document.getElementById("eng-fmt").innerHTML = fr.map(r => barRow(r.f, r.eng / maxF * 100, `<b>${pct(r.eng)}</b>게시물 ${r.n}개 · 평균 좋아요 ${fmt(Math.round(r.likes))}`)).join("");
+  if (!all.some(p => p.format)) document.getElementById("eng-fmt-note").textContent = "최근 30일 전체 브랜드 게시물 · 캐러셀과 이미지 구분은 다음 수집부터 나와요";
+  const since = new Date(new Date(d.updated.slice(0, 10)) - 7 * 864e5).toISOString().slice(0, 10);
+  let top = all.filter(p => p.published >= since && p.eng_rate != null);
+  if (top.length < 3) { top = all.filter(p => p.eng_rate != null); document.getElementById("eng-top-note").textContent = "이번 주 게시물이 적어서 최근 30일 기준이에요"; }
+  top.sort((a, b) => b.eng_rate - a.eng_rate);
+  document.getElementById("eng-top").innerHTML = top.slice(0, 10).map((p, i) => igCard(p, i)).join("");
+}
+
+// 11 / Brand comparison
+function compare(d) {
+  const list = brandList(d);
+  document.getElementById("cmp-sec").hidden = list.length < 2;
+  if (list.length < 2) return;
+  const stats = Object.fromEntries(list.map(b => [b, brandStats(d, b)]));
+  let sel = [...list].sort((a, b) => ((stats[b].ig || {}).followers || 0) - ((stats[a].ig || {}).followers || 0)).slice(0, 3);
+  const chips = document.getElementById("cmp-chips"), tbl = document.getElementById("cmp");
+  const last = s => s.tr && s.tr.points.length ? s.tr.points[s.tr.points.length - 1].value : null;
+  const ROWS = [
+    ["유튜브 광고 수", "30일", "", s => s.count, x => x + "개"],
+    ["광고 평균 조회수", "", "", s => s.avgViews, x => fmt(Math.round(x)) + "회"],
+    ["광고 좋아요 비율", "", "", s => s.likeRate, pct],
+    ["인스타 팔로워", "", "ig", s => s.ig ? s.ig.followers : null, fmt],
+    ["인스타 평균 참여율", "30일", "ig", s => s.eng, pct],
+    ["인스타 게시물 수", "30일", "ig", s => s.ig ? s.ig.posts.length : null, x => x + "개"],
+    ["네이버 검색량", "최근 주", "nv", last, x => x.toFixed(1)],
+    ["네이버 검색 변화", "지난주 대비", "nv", s => s.tr ? s.tr.change : null, signed],
+  ];
+  const draw = () => {
+    chips.innerHTML = `<span class="lbl">브랜드</span>` + list.map(b => `<button class="chip${sel.includes(b) ? " on" : ""}" data-b="${esc(b)}">${stats[b].logo ? `<img class="blogo" src="${esc(stats[b].logo)}" alt="" onerror="this.remove()">` : ""}${esc(b)}</button>`).join("");
+    const ss = sel.map(b => stats[b]);
+    const head = `<thead><tr><th>지표</th>${ss.map(s => `<th><span class="who">${logoImg(s.logo)}${esc(s.brand)}</span></th>`).join("")}</tr></thead>`;
+    const body = ROWS.map(([label, note, src, get, f]) => {
+      const vals = ss.map(get), ok = vals.filter(v => v != null), best = ok.length > 1 ? Math.max(...ok) : null;
+      return `<tr><td>${label} <span class="src ${src}">${src === "ig" ? "Instagram" : src === "nv" ? "네이버" : "YouTube"}</span>${note ? ` <small style="color:var(--muted)">${note}</small>` : ""}</td>${vals.map(v => `<td class="${v != null && v === best ? "best" : ""}">${v == null ? "–" : f(v)}</td>`).join("")}</tr>`;
+    }).join("") +
+      `<tr><td>네이버 12주 흐름 <span class="src nv">네이버</span></td>${ss.map(s => `<td>${s.tr ? spark(s.tr.points) : "–"}</td>`).join("")}</tr>` +
+      `<tr><td>인스타 게시물별 참여율 <span class="src ig">Instagram</span></td>${ss.map(s => `<td>${s.ig && s.ig.posts.length > 1 ? spark([...s.ig.posts].sort((a, b) => a.published < b.published ? -1 : 1).map(p => ({value: p.eng_rate || 0}))) : "–"}</td>`).join("")}</tr>` +
+      `<tr><td>한 장 리포트</td>${ss.map(s => `<td><a class="chip" href="?brand=${encodeURIComponent(s.brand)}">${esc(s.brand)} 리포트 →</a></td>`).join("")}</tr>`;
+    tbl.innerHTML = head + `<tbody>${body}</tbody>`;
+  };
+  chips.addEventListener("click", e => {
+    const c = e.target.closest(".chip[data-b]"); if (!c) return;
+    const b = c.dataset.b;
+    if (sel.includes(b)) { if (sel.length > 1) sel = sel.filter(x => x !== b); }
+    else { sel.push(b); if (sel.length > 3) sel.shift(); }
+    draw();
+  });
+  draw();
+  document.getElementById("rep-sec").hidden = false;
+  document.getElementById("rep-chips").innerHTML = `<span class="lbl">브랜드</span>` + list.map(b => `<a class="chip" href="?brand=${encodeURIComponent(b)}">${stats[b].logo ? `<img class="blogo" src="${esc(stats[b].logo)}" alt="" onerror="this.remove()">` : ""}${esc(b)} <small>리포트 →</small></a>`).join("");
+}
+
+// 12 / One-page brand report (?brand=)
+function report(d, b) {
+  document.body.classList.add("report");
+  document.title = `${b} 브랜드 리포트 · Beauty Ad Insight`;
+  const s = brandStats(d, b), el = document.getElementById("report");
+  const top = `<div class="rp-top"><a class="chip" href="./">← 보드로</a><div class="btnrow"><button class="chip" id="rp-copy">링크 복사</button><button class="chip on" onclick="print()">PDF로 저장</button></div></div>`;
+  if (!s.ads90.length && !s.ig && !s.tr) { el.innerHTML = top + `<div class="rp-head"><div><h1>${esc(b)}</h1></div></div>` + empty("이 브랜드는 아직 모은 데이터가 없어요. 보드에서 지켜보는 브랜드만 리포트가 나와요."); return; }
+  const ads = [...s.ads90].sort((a, b) => b.views - a.views), total = ads.reduce((n, v) => n + v.views, 0);
+  const lr = avg(ads.map(v => v.like_rate).filter(x => x != null));
+  const tagC = {};
+  ads.forEach(v => [...v.tags, ...(v.product || [])].forEach(t => tagC[t] = (tagC[t] || 0) + 1));
+  const tags = Object.entries(tagC).sort((a, b) => b[1] - a[1]), maxT = tags.length ? tags[0][1] : 1;
+  const wordC = {};
+  ads.forEach(v => (v.words || []).forEach(w => wordC[w] = (wordC[w] || 0) + 1));
+  (s.ig ? s.ig.posts : []).forEach(p => (p.words || []).forEach(w => wordC[w] = (wordC[w] || 0) + 1));
+  const words = Object.entries(wordC).sort((a, b) => b[1] - a[1]).slice(0, 12);
+  const igTop = s.ig ? [...s.ig.posts].filter(p => p.eng_rate != null).sort((a, b) => b.eng_rate - a.eng_rate).slice(0, 4) : [];
+  const fr = s.ig ? fmtRows(s.ig.posts) : [], maxF = Math.max(...fr.map(r => r.eng), 0.001);
+  const kpi = (label, val, note) => `<div class="kpi"><span>${label}</span><b>${val}</b>${note ? `<small>${note}</small>` : ""}</div>`;
+  const range = ads.length ? `${ads.map(v => v.published).sort()[0]} ~ ${d.updated.slice(0, 10)}` : "";
+  el.innerHTML = top + `
+    <div class="rp-head">${logoImg(s.logo)}<div><div class="mono">Brand report · ${esc(BRAND_EN[b] || "")}</div><h1>${esc(b)}</h1><p>최근 90일 광고와 최근 30일 인스타 반응 · ${esc(d.updated)} 기준</p></div></div>
+    <div class="kpis">
+      ${kpi("유튜브 광고 (90일)", ads.length + "개", range)}
+      ${kpi("광고 총 조회수", fmt(total) + "회", ads[0] ? "1위 " + fmt(ads[0].views) + "회" : "")}
+      ${kpi("광고 좋아요 비율", pct(lr), "광고별 평균")}
+      ${s.ig ? kpi("인스타 팔로워", fmt(s.ig.followers), "@" + esc(s.ig.username)) : ""}
+      ${s.ig ? kpi("인스타 평균 참여율", pct(s.eng), "최근 30일 " + s.ig.posts.length + "개 게시물") : ""}
+      ${s.ig ? kpi("인스타 평균 좋아요", fmt(s.ig.avg_likes), "댓글 평균 " + fmt(s.ig.avg_comments)) : ""}
+      ${s.tr ? kpi("네이버 검색 변화", signed(s.tr.change), "지난주 대비") : ""}
+    </div>
+    ${s.tr ? `<section><h3 class="sub">네이버 검색 흐름 <span class="src nv">출처 · 네이버 검색</span> <small>최근 12주, 지켜보는 브랜드끼리 같은 기준의 상대값</small></h3><div class="rp-trend">${spark(s.tr.points)}<div class="stats" style="justify-content:space-between"><span>${s.tr.points[0].week}</span><span>${s.tr.points[s.tr.points.length - 1].week}</span></div></div></section>` : ""}
+    <section><h3 class="sub">조회수 TOP 광고 <span class="src">출처 · YouTube</span> <small>최근 90일 · 조회수에는 유료 노출이 포함돼요</small></h3>
+      <div class="grid">${ads.slice(0, 8).map((v, i) => card(v, i)).join("") || empty("최근 90일 광고가 아직 없어요.")}</div></section>
+    ${tags.length ? `<section><h3 class="sub">주요 소구점 · 스타일 · 제품군 <span class="src">출처 · YouTube</span> <small>광고 ${ads.length}개의 제목·설명 기준</small></h3><div class="bars">${tags.slice(0, 8).map(([t, n]) => barRow(esc(t), n / maxT * 100, `<b>${n}</b>개 광고`)).join("")}</div></section>` : ""}
+    ${words.length ? `<section><h3 class="sub">자주 쓴 단어 <span class="src all">출처 · YouTube 광고 · Instagram 캡션</span></h3><div class="chips">${words.map(([w, n]) => `<span class="chip">${esc(w)}<small>${n}</small></span>`).join("")}</div></section>` : ""}
+    ${s.ig ? `<section><h3 class="sub">인스타 참여율 TOP <span class="src ig">출처 · Instagram 공식 API</span> <small>최근 30일 @${esc(s.ig.username)}</small></h3><div class="grid">${igTop.map((p, i) => igCard(p, i)).join("") || empty("최근 30일 게시물이 없어요.")}</div>
+      ${fr.length ? `<h3 class="sub" style="margin-top:32px">형식별 평균 참여율 <span class="src ig">출처 · Instagram</span></h3><div class="bars">${fr.map(r => barRow(r.f, r.eng / maxF * 100, `<b>${pct(r.eng)}</b>게시물 ${r.n}개`)).join("")}</div>` : ""}</section>` : ""}
+    <footer>Beauty Ad Insight · hongyeonjin.github.io/ad-insight/?brand=${esc(b)}<br>유튜브는 YouTube Data API 공개 조회수·좋아요, 인스타는 Instagram Graph API(Business Discovery) 공개 게시물, 검색량은 네이버 데이터랩 상대값이에요.</footer>`;
+  document.getElementById("rp-copy").addEventListener("click", e => {
+    navigator.clipboard.writeText(location.href).then(() => { e.target.textContent = "복사했어요"; setTimeout(() => e.target.textContent = "링크 복사", 1500); });
+  });
+}
+
+// 13 / Ad words vs search words
+function wordsVsSearch(d) {
+  const ww = d.word_watch;
+  document.getElementById("ws-sec").hidden = !(ww && ww.words.length);
+  if (!ww || !ww.words.length) return;
+  const delta = (n, p) => p == null ? "" : n > p ? `<span class="d-up">▲${n - p}</span>` : n < p ? `<span class="d-down">▼${p - n}</span>` : "";
+  const sig = r => {
+    const out = [], ad = r.yt + r.ig;
+    if (r.new) out.push(`<span class="pill new">새로 등장</span>`);
+    if (r.yt_prev != null && (r.yt - r.yt_prev) + (r.ig - (r.ig_prev || 0)) >= 3) out.push(`<span class="pill up">광고 증가</span>`);
+    if (r.search_change != null && r.search_change >= 10 && ad <= 5) out.push(`<span class="pill opp">기회</span>`);
+    if (r.search_change != null && r.search_change <= -5 && ad >= 10) out.push(`<span class="pill gap">광고만</span>`);
+    return out.join("") || "–";
+  };
+  document.getElementById("ws").innerHTML = `<thead><tr><th>단어</th><th>유튜브 광고 <span class="src">YouTube</span></th><th>인스타 캡션 <span class="src ig">Instagram</span></th><th>네이버 검색 <span class="src nv">네이버</span></th><th>12주 흐름</th><th>신호</th></tr></thead><tbody>` +
+    ww.words.slice(0, 15).map(r => `<tr><td><b>${esc(r.word)}</b></td><td>${r.yt}개${delta(r.yt, r.yt_prev)}</td><td>${r.ig}개${delta(r.ig, r.ig_prev)}</td>
+      <td style="color:${r.search_change == null ? "var(--muted)" : r.search_change >= 0 ? "var(--up)" : "var(--down)"}">${r.search_change == null ? "–" : signed(r.search_change)}</td>
+      <td>${r.search && r.search.length ? spark(r.search.map(v => ({value: v}))) : "–"}</td><td>${sig(r)}</td></tr>`).join("") + `</tbody>`;
+  const tags = ww.hashtags || [];
+  document.getElementById("ws-tags-wrap").hidden = !tags.length;
+  document.getElementById("ws-tags").innerHTML = tags.map(t => `<a class="chip" href="https://www.instagram.com/explore/tags/${encodeURIComponent(t.tag)}/" target="_blank" rel="noopener">#${esc(t.tag)}<small>${t.count}</small>${t.new ? `<span class="pill new">NEW</span>` : ""}</a>`).join("");
+}
+
+// 14 / Change alerts
+function alertList(d) {
+  const KIND = {new_ad: "새 광고", views_jump: "조회수 급증", eng_jump: "참여율 상승", post_hot: "반응 높은 새 게시물"};
+  const a = d.alerts;
+  document.getElementById("alerts").innerHTML = a == null ? `<li style="display:block">${"다음 수집부터 지난 수집과 비교한 변화가 여기에 떠요."}</li>`
+    : a.length ? a.map(x => `<li><span class="ak" data-k="${x.kind}">${KIND[x.kind] || x.kind}</span><b>${esc(x.brand)}</b><span>${esc(x.text)} <span class="src${x.platform === "Instagram" ? " ig" : ""}">${esc(x.platform)}</span></span>${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener">보기 ↗</a>` : ""}</li>`).join("")
+    : `<li style="display:block">${esc(d.updated)} 수집에서는 지켜보는 브랜드에 눈에 띄는 변화가 없었어요.</li>`;
+}
 
 // Live search goes through a small Cloudflare Worker that holds the API keys. Empty = section hidden.
 const LIVE_URL = "https://ad-insight-search.hyjin8715.workers.dev/";
@@ -648,7 +933,11 @@ function animate() {
 
 fetch("data/latest.json", {cache: "no-store"})
   .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(d => { render(d); liveSearch(); jumpNav(); animate(); })
+  .then(d => {
+    const b = new URLSearchParams(location.search).get("brand");
+    if (b) { report(d, b); return; }
+    render(d); liveSearch(); jumpNav(); animate();
+  })
   .catch(() => { document.getElementById("updated").textContent = "아직 첫 수집 전이에요"; animate(); });
 </script>
 </body>
