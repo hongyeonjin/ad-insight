@@ -233,13 +233,14 @@ body.report > :not(#report):not(script){display:none!important}
 }
 
 /* CHAPTERS: one tinted band per data source group */
-.chapter{--ch:#fff;--chc:var(--fg);background:var(--ch);padding-bottom:120px;margin-top:120px;border-top:1px solid var(--line)}
-.chapter[data-ch=yt]{--ch:#fdf1f1;--chc:#ff0033}
-.chapter[data-ch=ig]{--ch:#fcf0f7;--chc:#dd2a7b}
-.chapter[data-ch=brand]{--ch:#f1f1ff;--chc:var(--accent)}
-.chapter[data-ch=kw]{--ch:#ecf8f0;--chc:#03a84e}
+.chapter{--ch:#fff;--chc:var(--fg);background:var(--ch);padding-bottom:40px;margin-top:160px}
+.chapter[data-ch=yt]{--ch:#fff;--chc:#ff0033}
+.chapter[data-ch=ig]{--ch:#fff;--chc:#dd2a7b}
+.chapter[data-ch=brand]{--ch:#fff;--chc:var(--accent)}
+.chapter[data-ch=kw]{--ch:#fff;--chc:#03a84e}
 .chapter[hidden]{display:none}
-.ch-head{padding-top:96px;display:flex;flex-direction:column;gap:14px}
+.chapter{scroll-margin-top:72px}
+.ch-head{padding-top:28px;border-top:2px solid var(--fg);display:flex;flex-direction:column;gap:14px}
 .ch-head h2{font-family:var(--display);font-weight:320;font-size:clamp(3.2rem,9vw,7rem);line-height:1;letter-spacing:-.04em;margin:8px 0 0;display:flex;align-items:baseline;flex-wrap:wrap;gap:0 .25em}
 .ch-head h2 .dot{margin-right:-.08em}
 .ch-head h2 .dot{width:.32em;height:.32em;border-radius:50%;background:var(--chc);align-self:center;flex:none}
@@ -248,7 +249,7 @@ body.report > :not(#report):not(script){display:none!important}
 .ch-head p{margin:0;color:var(--muted);font-size:16px}
 .ch-head + section{padding-top:72px}
 .chapter section .sh .num{color:var(--chc)}
-.chapter section + section{border-top:1px solid rgba(0,0,0,.06);margin-top:96px;padding-top:96px}
+.chapter section + section{border-top:1px solid var(--line);margin-top:96px;padding-top:96px}
 .jump .grp{flex:none;align-self:center;display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);padding:0 4px 0 14px;margin-left:6px;border-left:1px solid var(--line);white-space:nowrap}
 .jump .grp::before{content:"";width:7px;height:7px;border-radius:50%;background:#ff0033}
 .jump .grp[data-ch=ig]::before{background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af)}
