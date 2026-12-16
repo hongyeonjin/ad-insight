@@ -23,7 +23,7 @@ CANDIDATES = [
     ("에스트라", "AESTURA", ["aestura.official", "aestura_global"]),
     ("클리오", "CLIO", ["clio_official", "clio_global_official"]),
     ("롬앤", "rom&nd", ["romandyou", "romand_global"]),
-    ("마녀공장", "ma:nyo", ["manyo_global", "manyo_official", "manyofactory_official"]),
+    ("마녀공장", "ma:nyo", ["manyo_global", "manyo_official", "manyofactory_official", "manyo_kr", "manyofactory", "manyo.official"]),
     ("에스쁘아", "espoir", ["espoir_makeup", "espoir_official", "espoir.official"]),
     ("이니스프리", "innisfree", ["innisfreeofficial", "innisfree_kr", "innisfree.kr"]),
     ("설화수", "Sulwhasoo", ["sulwhasoo_official", "sulwhasoo.official", "sulwhasoo_kr"]),
@@ -78,6 +78,8 @@ CANDIDATES = [
     ("맥", "MAC", ["maccosmeticskorea", "maccosmetics_kr"]),
     ("나스", "NARS", ["narskorea", "nars_korea"]),
     ("에스티로더", "Estee Lauder", ["esteelauderkr", "esteelauder_kr"]),
+    ("잇츠스킨", "It's skin", ["itsskin_official", "itsskin.global"]),
+    ("바닐라코", "BANILA CO", ["banilaco_official", "banilaco.official", "banilaco_kr"]),
     ("랑콤", "Lancome", ["lancomekr", "lancome_kr"]),
     ("디올뷰티", "Dior Beauty", ["diorbeauty_kr", "diorbeautykr"]),
 ]
