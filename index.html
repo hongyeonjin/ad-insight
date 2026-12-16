@@ -44,7 +44,8 @@ a{color:inherit}
 
 /* MARQUEE */
 .jump{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.jump .gut{display:flex;gap:8px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+.jump .gut{display:flex;gap:8px;overflow-x:auto;padding-block:10px;scrollbar-width:none;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 28px,#000 calc(100% - 28px),transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 28px,#000 calc(100% - 28px),transparent 100%)}
+.jump .gut::-webkit-scrollbar{display:none}
 .jump a{flex:none;padding:7px 16px;border-radius:50px;border:1px solid var(--line);color:var(--fg);text-decoration:none;font-size:14px;font-weight:450;letter-spacing:-.01em;line-height:1.4;white-space:nowrap}
 .jump a.on{background:var(--fg);color:#fff;border-color:var(--fg)}
 .jump a.ig{border-color:#dd2a7b;color:#c1246b}
@@ -352,9 +353,10 @@ footer ul{margin:10px 0 0;padding-left:1.2em;max-width:80ch}
 
 <section class="gut" id="cmp-sec" hidden>
   <div class="sh"><span class="mono num">11 / Compare</span><span class="src all">출처 · YouTube · Instagram · 네이버</span><h2>Brand vs brand<small>브랜드 2~3개 나란히 비교</small></h2><p>브랜드를 2~3개 눌러 고르세요. 가장 좋은 값은 파란색으로 표시해요.</p></div>
+  <form class="chips qrow" id="cmp-form"><span class="lbl">검색</span><span class="sugwrap"><input class="q" id="cmp-q" type="search" placeholder="다른 브랜드 검색해서 넣기 (예: 잇츠스킨, ㅂㄴ)" aria-label="비교할 브랜드 검색" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="cmp-sug"><div class="sug" id="cmp-sug" role="listbox" hidden></div></span><button class="chip on" type="submit">추가</button><span id="cmp-msg" class="c" style="color:var(--muted);font-size:13px"></span></form>
   <div class="chips" id="cmp-chips" style="margin-bottom:24px"></div>
   <div class="tbl-wrap"><table class="tbl" id="cmp"></table></div>
-  <p class="note">유튜브는 최근 30일 광고, 좋아요 비율은 광고별 (좋아요 ÷ 조회수) 평균이에요. 네이버 검색량은 브랜드끼리 같은 기준으로 맞춘 상대값(최근 12주)이에요.</p>
+  <p class="note">검색해서 넣은 브랜드(실시간)는 지금 시점의 인스타 공식 계정과 "브랜드명 광고" 유튜브 검색 결과로 계산하고, 네이버 검색량과 리포트는 매주 모으는 브랜드만 있어요. 유튜브는 최근 30일 광고, 좋아요 비율은 광고별 (좋아요 ÷ 조회수) 평균이에요. 네이버 검색량은 브랜드끼리 같은 기준으로 맞춘 상대값(최근 12주)이에요.</p>
 </section>
 
 <section class="gut" id="rep-sec" hidden>
@@ -678,12 +680,53 @@ function engagement(d) {
   document.getElementById("eng-top").innerHTML = top.slice(0, 10).map((p, i) => igCard(p, i)).join("");
 }
 
+// Brand directory (verified Instagram accounts) for search suggestions, loaded once.
+const DIR = fetch("data/ig_directory.json", {cache: "no-store"}).then(r => r.ok ? r.json() : {brands: []}).then(j => j.brands || []).catch(() => []);
+const CHO = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ";
+const choOf = t => [...t].map(c => { const k = c.charCodeAt(0) - 0xac00; return k >= 0 && k < 11172 ? CHO[Math.floor(k / 588)] : c; }).join("");
+const dkey = t => (t || "").toLowerCase().replace(/[\s'&:.\-_+]/g, "");
+function dirMatch(dir, q) {
+  const k = dkey(q); if (!k) return [];
+  const onlyCho = /^[ㄱ-ㅎ]+$/.test(k);
+  return dir.map(b => {
+    const names = [dkey(b.brand), dkey(b.en), dkey(b.handle)];
+    const score = onlyCho ? (choOf(dkey(b.brand)).startsWith(k) ? 2 : 0) : names.some(n => n.startsWith(k)) ? 2 : names.some(n => n.includes(k)) ? 1 : 0;
+    return {b, score};
+  }).filter(x => x.score > 0).sort((a, c) => c.score - a.score || (c.b.followers || 0) - (a.b.followers || 0)).slice(0, 8).map(x => x.b);
+}
+// Suggestion dropdown on an input; onPick(brandEntry) when one is chosen.
+function suggest(input, box, onPick) {
+  let dir = [], list = [], idx = -1;
+  DIR.then(x => dir = x);
+  const close = () => { box.hidden = true; input.setAttribute("aria-expanded", "false"); idx = -1; };
+  const show = () => {
+    list = dirMatch(dir, input.value);
+    if (!list.length) return close();
+    box.innerHTML = list.map((b, i) => `<button type="button" role="option" data-i="${i}">${b.picture ? `<img src="${esc(b.picture)}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph'}))">` : `<span class="ph"></span>`}<span><b>${esc(b.brand)}</b> @${esc(b.handle)}</span><small>팔로워 ${fmt(b.followers)}</small></button>`).join("");
+    box.hidden = false; input.setAttribute("aria-expanded", "true"); idx = -1;
+  };
+  input.addEventListener("input", show);
+  input.addEventListener("focus", show);
+  input.addEventListener("keydown", e => {
+    if (box.hidden) return;
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault(); idx = (idx + (e.key === "ArrowDown" ? 1 : -1) + list.length) % list.length;
+      box.querySelectorAll("button").forEach((el, i) => el.classList.toggle("on", i === idx));
+    } else if (e.key === "Enter" && idx >= 0) { e.preventDefault(); const b = list[idx]; close(); onPick(b); }
+    else if (e.key === "Escape") close();
+  });
+  box.addEventListener("mousedown", e => { const el = e.target.closest("button"); if (el) { e.preventDefault(); const b = list[+el.dataset.i]; close(); onPick(b); } });
+  document.addEventListener("click", e => { if (!e.target.closest(".sugwrap")) close(); });
+  return () => dir;
+}
+
 // 11 / Brand comparison
 function compare(d) {
-  const list = brandList(d);
+  let list = brandList(d);
   document.getElementById("cmp-sec").hidden = list.length < 2;
   if (list.length < 2) return;
   const stats = Object.fromEntries(list.map(b => [b, brandStats(d, b)]));
+  const live = new Set();
   let sel = [...list].sort((a, b) => ((stats[b].ig || {}).followers || 0) - ((stats[a].ig || {}).followers || 0)).slice(0, 3);
   const chips = document.getElementById("cmp-chips"), tbl = document.getElementById("cmp");
   const last = s => s.tr && s.tr.points.length ? s.tr.points[s.tr.points.length - 1].value : null;
@@ -698,7 +741,7 @@ function compare(d) {
     ["네이버 검색 변화", "지난주 대비", "nv", s => s.tr ? s.tr.change : null, signed],
   ];
   const draw = () => {
-    chips.innerHTML = `<span class="lbl">브랜드</span>` + list.map(b => `<button class="chip${sel.includes(b) ? " on" : ""}" data-b="${esc(b)}">${stats[b].logo ? `<img class="blogo" src="${esc(stats[b].logo)}" alt="" onerror="this.remove()">` : ""}${esc(b)}</button>`).join("");
+    chips.innerHTML = `<span class="lbl">브랜드</span>` + list.map(b => `<button class="chip${sel.includes(b) ? " on" : ""}" data-b="${esc(b)}">${stats[b].logo ? `<img class="blogo" src="${esc(stats[b].logo)}" alt="" onerror="this.remove()">` : ""}${esc(b)}${live.has(b) ? "<small>실시간</small>" : ""}</button>`).join("");
     const ss = sel.map(b => stats[b]);
     const head = `<thead><tr><th>지표</th>${ss.map(s => `<th><span class="who">${logoImg(s.logo)}${esc(s.brand)}</span></th>`).join("")}</tr></thead>`;
     const body = ROWS.map(([label, note, src, get, f]) => {
@@ -707,7 +750,7 @@ function compare(d) {
     }).join("") +
       `<tr><td>네이버 12주 흐름 <span class="src nv">네이버</span></td>${ss.map(s => `<td>${s.tr ? spark(s.tr.points) : "–"}</td>`).join("")}</tr>` +
       `<tr><td>인스타 게시물별 참여율 <span class="src ig">Instagram</span></td>${ss.map(s => `<td>${s.ig && s.ig.posts.length > 1 ? spark([...s.ig.posts].sort((a, b) => a.published < b.published ? -1 : 1).map(p => ({value: p.eng_rate || 0}))) : "–"}</td>`).join("")}</tr>` +
-      `<tr><td>한 장 리포트</td>${ss.map(s => `<td><a class="chip" href="?brand=${encodeURIComponent(s.brand)}">${esc(s.brand)} 리포트 →</a></td>`).join("")}</tr>`;
+      `<tr><td>한 장 리포트</td>${ss.map(s => `<td>${live.has(s.brand) ? `<span style="color:var(--muted);font-size:13px">매주 모으는 브랜드만</span>` : `<a class="chip" href="?brand=${encodeURIComponent(s.brand)}">${esc(s.brand)} 리포트 →</a>`}</td>`).join("")}</tr>`;
     tbl.innerHTML = head + `<tbody>${body}</tbody>`;
   };
   chips.addEventListener("click", e => {
@@ -718,6 +761,33 @@ function compare(d) {
     draw();
   });
   draw();
+
+  // Search: a watched brand is just selected; any other brand is fetched live (Instagram + YouTube) and added.
+  const form = document.getElementById("cmp-form"), q = document.getElementById("cmp-q"), msg = document.getElementById("cmp-msg");
+  const add = b => { if (!sel.includes(b)) { sel.push(b); if (sel.length > 3) sel.shift(); } draw(); };
+  const fetchLive = async (name, handle) => {
+    const known = list.find(b => dkey(b) === dkey(name) || dkey(BRAND_EN[b]) === dkey(name));
+    if (known) { add(known); q.value = ""; return; }
+    if (!LIVE_URL) { msg.textContent = "실시간 검색을 쓸 수 없어요."; return; }
+    msg.textContent = `"${name}" 가져오는 중…`;
+    try {
+      const r = await (await fetch(LIVE_URL + "?q=" + encodeURIComponent(name) + (handle ? "&ig=" + encodeURIComponent(handle) : ""))).json();
+      const ig = r.instagram && r.instagram.username ? r.instagram : null, yt = Array.isArray(r.youtube) ? r.youtube : [];
+      if (!ig && !yt.length) { msg.textContent = `"${name}"는 인스타 공식 계정과 최근 30일 유튜브 광고를 못 찾았어요.`; return; }
+      const posts = ig ? ig.posts : [], lr = yt.filter(v => v.likes != null && v.views).map(v => v.likes / v.views * 100);
+      stats[name] = {brand: name, yt, ads90: [], tr: null, count: yt.length, avgViews: yt.length ? avg(yt.map(v => v.views)) : null, likeRate: avg(lr),
+        ig: ig ? {followers: ig.followers, posts, username: ig.username} : null, eng: posts.length ? avg(posts.map(p => p.eng_rate || 0)) : null, logo: ig && ig.picture};
+      live.add(name); list.push(name); add(name);
+      q.value = ""; msg.textContent = ig ? "" : "인스타 공식 계정은 못 찾아서 유튜브 값만 넣었어요.";
+    } catch (e) { msg.textContent = "검색이 잠깐 안 돼요. 조금 뒤 다시 해보세요."; }
+  };
+  const getDir = suggest(q, document.getElementById("cmp-sug"), b => { q.value = b.brand; fetchLive(b.brand, b.handle); });
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    const name = q.value.trim(); if (!name) return;
+    const hitB = getDir().find(b => [dkey(b.brand), dkey(b.en), dkey(b.handle)].includes(dkey(name)));
+    fetchLive(hitB ? hitB.brand : name, hitB ? hitB.handle : "");
+  });
   document.getElementById("rep-sec").hidden = false;
   document.getElementById("rep-chips").innerHTML = `<span class="lbl">브랜드</span>` + list.map(b => `<a class="chip" href="?brand=${encodeURIComponent(b)}">${stats[b].logo ? `<img class="blogo" src="${esc(stats[b].logo)}" alt="" onerror="this.remove()">` : ""}${esc(b)} <small>리포트 →</small></a>`).join("");
 }
@@ -884,7 +954,7 @@ function jumpNav() {
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (!e.isIntersecting) return;
     live.forEach(a => a.classList.toggle("on", a.hash === "#" + e.target.id));
-    const on = live.find(a => a.classList.contains("on")), box = document.getElementById("jump"); if (on) box.scrollTo({left: on.offsetLeft - 24, behavior: "smooth"});
+    const on = live.find(a => a.classList.contains("on")), box = document.getElementById("jump"); if (on) { const prev = on.previousElementSibling; box.scrollTo({left: prev ? prev.offsetLeft - 24 : 0, behavior: "smooth"}); }
   }), {rootMargin: "-40% 0px -55% 0px"});
   live.forEach(a => io.observe(document.querySelector(a.hash)));
 }
