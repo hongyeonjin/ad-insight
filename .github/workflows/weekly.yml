@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   collect:
@@ -43,3 +44,8 @@ jobs:
           git add data
           git diff --cached --quiet || git commit -m "Weekly data $(date +%F)"
           git push
+      - name: Change alerts → GitHub issue (email)
+        if: ${{ hashFiles('alerts_issue.md') != '' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh issue create --repo "$GITHUB_REPOSITORY" --title "브랜드 변화 알림 $(TZ=Asia/Seoul date +%F)" --body-file alerts_issue.md

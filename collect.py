@@ -289,6 +289,20 @@ IG_ACCOUNTS = {
 IG_MEDIA_FIELDS = "id,caption,media_type,media_product_type,media_url,thumbnail_url,permalink,timestamp,like_count,comments_count,view_count"
 
 
+HASHTAG = re.compile(r"#([0-9A-Za-z_\uac00-\ud7a3]+)")
+# Hashtags that say nothing about the product or message.
+HASHTAG_SKIP = {"광고", "협찬", "이벤트", "event", "giveaway", "shorts", "reels", "릴스", "인스타그램", "instagram"}
+
+
+def hashtags(caption):
+    out = []
+    for t in HASHTAG.findall(caption):
+        t = t.lower()
+        if t not in HASHTAG_SKIP and t not in out and len(t) > 1:
+            out.append(t)
+    return out
+
+
 def ig_discover(token, ig_user, handle):
     fields = (f"business_discovery.username({handle})"
               f"{{username,name,profile_picture_url,followers_count,media_count,media.limit(30){{{IG_MEDIA_FIELDS}}}}}")
@@ -328,6 +342,7 @@ def collect_ig_brands(token, ig_user):
                 continue
             likes, comments = m.get("like_count"), m.get("comments_count", 0)
             reel = m.get("media_product_type") == "REELS"
+            fmt = "릴스" if reel else {"CAROUSEL_ALBUM": "캐러셀", "IMAGE": "이미지", "VIDEO": "동영상"}.get(m.get("media_type"), "게시물")
             posts.append({
                 "id": m["id"], "brand": brand, "username": acc.get("username"),
                 "caption": (m.get("caption") or "")[:200], "kind": "릴스" if reel else "게시물",
@@ -335,6 +350,8 @@ def collect_ig_brands(token, ig_user):
                 "link": m.get("permalink"), "published": day, "likes": likes, "comments": comments, "views": m.get("view_count"),
                 "eng_rate": round(((likes or 0) + comments) / followers * 100, 3) if followers else None,
                 "tags": tags_for(m.get("caption") or ""),
+                "format": fmt, "hashtags": hashtags(m.get("caption") or ""),
+                "words": [w for w in AD_WORDS if w.lower() in (m.get("caption") or "").lower()],
             })
         out.append({
             "brand": brand, "username": acc.get("username"), "name": acc.get("name"),
@@ -342,6 +359,7 @@ def collect_ig_brands(token, ig_user):
             "posts_30d": len(posts),
             "avg_likes": round(sum(p["likes"] or 0 for p in posts) / len(posts)) if posts else 0,
             "avg_comments": round(sum(p["comments"] for p in posts) / len(posts)) if posts else 0,
+            "avg_eng": round(sum(p["eng_rate"] or 0 for p in posts) / len(posts), 3) if posts else None,
             "posts": posts,
         })
     return out
@@ -410,11 +428,165 @@ def collect_naver(cid, secret):
     return trends
 
 
+# ---------------- Brand search trend (same Naver API, brands on one shared scale) ----------------
+def naver_series(cid, secret, words, weeks=12):
+    """Weekly Naver search trend for any words. Up to 5 per request, so every request after the first
+    repeats words[0] as an anchor and is rescaled to it: all words end up on one comparable scale."""
+    end = NOW.date()
+    start = end - timedelta(weeks=weeks)
+    headers = {"X-NCP-APIGW-API-KEY-ID": cid, "X-NCP-APIGW-API-KEY": secret, "Content-Type": "application/json"}
+    anchor, rest = words[0], words[1:]
+    out, anchor_pts = {}, None
+    chunks = [rest[i:i + 4] for i in range(0, len(rest), 4)] or [[]]
+    for chunk in chunks:
+        group = [anchor] + chunk
+        body = {"startDate": start.isoformat(), "endDate": end.isoformat(), "timeUnit": "week",
+                "keywordGroups": [{"groupName": k, "keywords": [k]} for k in group]}
+        res = get_json(NAVER_URL, data=json.dumps(body).encode("utf-8"), headers=headers)
+        got = {r["title"]: [d["ratio"] for d in r["data"]] for r in res.get("results", [])}
+        weeks_ = [d["period"] for d in (res.get("results") or [{"data": []}])[0]["data"]]
+        a = got.get(anchor) or []
+        scale = 1.0
+        if anchor_pts is None:
+            anchor_pts = a
+        elif sum(a):
+            scale = sum(anchor_pts) / sum(a)
+        for k, vals in got.items():
+            if k == anchor and anchor in out:
+                continue
+            out[k] = [{"week": w, "value": round(v * scale, 3)} for w, v in zip(weeks_, vals)]
+    rows = {}
+    for k, pts in out.items():
+        full = pts[:-1] if len(pts) > 2 else pts  # current week is partial
+        change = None
+        if len(full) >= 2 and full[-2]["value"]:
+            change = round((full[-1]["value"] - full[-2]["value"]) / full[-2]["value"] * 100, 1)
+        rows[k] = {"points": full, "change": change}
+    return rows
+
+
+# ---------------- Brand ad archive (90 days, built up week by week, no extra quota) ----------------
+ARCHIVE = DATA / "brand_archive.json"
+
+
+def update_archive(brands):
+    try:
+        arc = json.loads(ARCHIVE.read_text(encoding="utf-8"))
+    except Exception:
+        arc = {}
+    cutoff = (NOW - timedelta(days=90)).strftime("%Y-%m-%d")
+    for b in brands:
+        keep = {v["id"]: v for v in arc.get(b["brand"], [])}
+        for v in b.get("videos", []):
+            keep[v["id"]] = {k: v.get(k) for k in ("id", "title", "channel", "published", "seconds", "views", "likes",
+                                                   "like_rate", "type", "tags", "product", "words")}
+        arc[b["brand"]] = sorted((v for v in keep.values() if v["published"] >= cutoff), key=lambda v: -v["views"])
+    ARCHIVE.write_text(json.dumps(arc, ensure_ascii=False), encoding="utf-8")
+    return arc
+
+
+# ---------------- Ad words vs search words ----------------
+def word_watch(videos, ig_brands, prev_latest, word_trends):
+    """Words brands push (YouTube ad copy + Instagram captions in the last 7 days) next to Naver search."""
+    week_ago = (NOW - timedelta(days=7)).strftime("%Y-%m-%d")
+    yt = {}
+    for v in videos.values():
+        if v.get("type") == "ad":
+            for w in v.get("words", []):
+                yt[w] = yt.get(w, 0) + 1
+    ig, tags = {}, {}
+    alnum = lambda x: re.sub(r"[^0-9a-z\uac00-\ud7a3]", "", x.lower())
+    brand_names = {alnum(b) for b in BRANDS} | {alnum(e) for e in BRAND_EN.values()}
+    for a in ig_brands:
+        for p in a.get("posts", []):
+            if p.get("published", "") < week_ago:
+                continue
+            for w in p.get("words", []):
+                ig[w] = ig.get(w, 0) + 1
+            for t in p.get("hashtags", []):
+                u = alnum(a["username"])
+                if not any(alnum(t).startswith(n) for n in brand_names) and alnum(t) not in u and u not in alnum(t):
+                    tags[t] = tags.get(t, 0) + 1
+    prev = (prev_latest or {}).get("word_watch") or {}
+    prev_words = {r["word"]: r for r in prev.get("words", [])}
+    prev_tags = {r["tag"]: r["count"] for r in prev.get("hashtags", [])}
+    has_prev = bool(prev_words)
+    words = []
+    for w in set(yt) | set(ig):
+        p = prev_words.get(w)
+        t = word_trends.get(w) or {}
+        words.append({"word": w, "yt": yt.get(w, 0), "ig": ig.get(w, 0),
+                      "yt_prev": p["yt"] if p else (0 if has_prev else None),
+                      "ig_prev": p["ig"] if p else (0 if has_prev else None),
+                      "new": has_prev and not p,
+                      "search_change": t.get("change"), "search": [x["value"] for x in t.get("points", [])]})
+    words.sort(key=lambda r: -(r["yt"] + r["ig"]))
+    htags = [{"tag": t, "count": c, "prev": prev_tags.get(t, 0) if prev_tags else None, "new": bool(prev_tags) and t not in prev_tags}
+             for t, c in sorted(tags.items(), key=lambda x: -x[1]) if c >= 2][:30]
+    return {"words": words, "hashtags": htags}
+
+
+# ---------------- Change alerts for watched brands ----------------
+ALERT_VIEW_GAIN = 50000      # a brand ad gained this many views since the last run ...
+ALERT_VIEW_RATIO = 0.3       # ... and at least 30% more than before
+ALERT_ENG_RATIO = 0.3        # brand's average Instagram engagement rate up 30%+
+ALERT_POST_X = 2.0           # a new Instagram post at 2x the brand's average engagement
+
+
+def make_alerts(brands, ig_brands, prev_latest):
+    if not prev_latest:
+        return []
+    alerts = []
+    prev_vid = {v["id"]: v for b in prev_latest.get("brands", []) for v in b.get("videos", [])}
+    try:
+        seen = {v["id"] for vs in json.loads(ARCHIVE.read_text(encoding="utf-8")).values() for v in vs}
+    except Exception:
+        seen = set()
+    seen |= set(prev_vid)
+    have_prev_brands = bool(prev_latest.get("brands"))
+    for b in brands:
+        for v in b.get("videos", []):
+            p = prev_vid.get(v["id"])
+            if have_prev_brands and v["id"] not in seen:
+                alerts.append({"brand": b["brand"], "kind": "new_ad", "platform": "YouTube",
+                               "text": f"새 유튜브 광고: {v['title'][:60]}", "views": v["views"],
+                               "link": f"https://www.youtube.com/watch?v={v['id']}"})
+            elif p and p.get("views"):
+                gain = v["views"] - p["views"]
+                if gain >= ALERT_VIEW_GAIN and gain >= p["views"] * ALERT_VIEW_RATIO:
+                    alerts.append({"brand": b["brand"], "kind": "views_jump", "platform": "YouTube",
+                                   "text": f"조회수 급증 +{gain:,}회 ({round(gain / p['views'] * 100)}%): {v['title'][:50]}",
+                                   "views": v["views"], "link": f"https://www.youtube.com/watch?v={v['id']}"})
+    prev_ig = {a["brand"]: a for a in prev_latest.get("ig_brands", [])}
+    for a in ig_brands:
+        p = prev_ig.get(a["brand"])
+        if not p:
+            continue
+        old_ids = {x["id"] for x in p.get("posts", [])}
+        avg = a.get("avg_eng") or 0
+        prev_avg = p.get("avg_eng")
+        if prev_avg is None and p.get("posts"):
+            prev_avg = sum(x.get("eng_rate") or 0 for x in p["posts"]) / len(p["posts"])
+        if avg and prev_avg and len(a.get("posts", [])) >= 3 and avg >= prev_avg * (1 + ALERT_ENG_RATIO):
+            alerts.append({"brand": a["brand"], "kind": "eng_jump", "platform": "Instagram",
+                           "text": f"인스타 평균 참여율 {prev_avg:.2f}% → {avg:.2f}%", "link": f"https://www.instagram.com/{a['username']}/"})
+        for x in a.get("posts", []):
+            if x["id"] not in old_ids and avg and (x.get("eng_rate") or 0) >= avg * ALERT_POST_X and len(a["posts"]) >= 3:
+                alerts.append({"brand": a["brand"], "kind": "post_hot", "platform": "Instagram",
+                               "text": f"새 {x.get('format') or x['kind']} 반응 높음: 참여율 {x['eng_rate']}% (평균의 {x['eng_rate'] / avg:.1f}배)",
+                               "link": x.get("link")})
+    return alerts
+
+
 def main():
     yt_key = os.environ.get("YOUTUBE_API_KEY")
     if not yt_key:
         sys.exit("YOUTUBE_API_KEY is not set")
     previous = load_previous()
+    try:
+        prev_latest = json.loads((DATA / "latest.json").read_text(encoding="utf-8"))
+    except Exception:
+        prev_latest = None
     videos = collect_youtube(yt_key, previous)
 
     trends = []
@@ -457,6 +629,40 @@ def main():
         except Exception:
             pass
 
+    naver_ok = os.environ.get("NAVER_CLIENT_ID") and os.environ.get("NAVER_CLIENT_SECRET")
+    brand_trends, word_trends = {}, {t["keyword"]: t for t in trends}
+    if naver_ok:
+        try:
+            brand_trends = naver_series(os.environ["NAVER_CLIENT_ID"], os.environ["NAVER_CLIENT_SECRET"], BRANDS)
+        except Exception as e:
+            print("Naver brand trend failed:", e)
+        # Search trend for the words ads push most (skip ones the keyword list already covers).
+        top = sorted({w for v in videos.values() if v.get("type") == "ad" for w in v.get("words", [])} |
+                     {w for a in ig_brands for p in a.get("posts", []) for w in p.get("words", [])},
+                     key=lambda w: -sum(w in v.get("words", []) for v in videos.values()))
+        need = [w for w in top if w not in word_trends and w not in ("1+1",)][:12]
+        if need:
+            try:
+                word_trends.update(naver_series(os.environ["NAVER_CLIENT_ID"], os.environ["NAVER_CLIENT_SECRET"], need))
+            except Exception as e:
+                print("Naver word trend failed:", e)
+
+    alerts = make_alerts(brands, ig_brands, prev_latest)
+    archive = update_archive(brands) if brands else {}
+    if alerts:
+        print(f"{len(alerts)} alerts")
+        # The workflow turns this file into a GitHub issue, so the repo owner gets an email.
+        KIND = {"new_ad": "새 광고", "views_jump": "조회수 급증", "eng_jump": "참여율 상승", "post_hot": "반응 높은 새 게시물"}
+        lines = [f"이번 수집({NOW.strftime('%Y-%m-%d %H:%M')} KST)에서 지켜보는 브랜드에 변화가 {len(alerts)}건 있어요.", ""]
+        for b in BRANDS:
+            mine = [x for x in alerts if x["brand"] == b]
+            if mine:
+                lines.append(f"### {b}")
+                lines += [f"- **{KIND[x['kind']]}** · {x['platform']} · {x['text']}" + (f" ([보기]({x['link']}))" if x.get("link") else "") for x in mine]
+                lines.append("")
+        lines.append("보드에서 보기: https://hongyeonjin.github.io/ad-insight/#alerts-sec")
+        (Path(__file__).parent / "alerts_issue.md").write_text("\n".join(lines), encoding="utf-8")
+
     HISTORY.mkdir(parents=True, exist_ok=True)
     snapshot = {"date": TODAY, "videos": videos, "blog": blog}
     (HISTORY / f"{TODAY}.json").write_text(json.dumps(snapshot, ensure_ascii=False), encoding="utf-8")
@@ -471,6 +677,10 @@ def main():
         "instagram": instagram[:24],
         "ig_brands": ig_brands,
         "brands": brands,
+        "brand_ads": archive,
+        "brand_trends": brand_trends,
+        "word_watch": word_watch(videos, ig_brands, prev_latest, word_trends),
+        "alerts": alerts,
         "queries": QUERIES,
     }
     (DATA / "latest.json").write_text(json.dumps(latest, ensure_ascii=False, indent=1), encoding="utf-8")
