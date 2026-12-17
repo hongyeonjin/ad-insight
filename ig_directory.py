@@ -184,6 +184,7 @@ CANDIDATES = [
     ("엘라스틴", "ELASTINE", ["elastine_official", "elastine_kr"]),
     ("온더바디", "ON THE BODY", ["onthebody_official", "onthebody_kr"]),
     ("체이싱래빗", "CHASIN' RABBITS", ["chasinrabbits.official", "chasinrabbits.global", "chasingrabbits_official"]),
+    ("아쿠아픽", "AQUAPICK", ["aquapick", "aquapick_official", "aquapick.official"]),
     ("오설록", "OSULLOC", ["osulloc_official", "osulloc"]),
 ]
 
