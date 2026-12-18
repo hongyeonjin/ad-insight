@@ -69,7 +69,7 @@ CANDIDATES = [
     ("셀퓨전씨", "CELL FUSION C", ["cellfusionc_official", "cellfusionc"]),
     ("메이크프렘", "make p:rem", ["makeprem_official", "makeprem"]),
     ("웰라쥬", "Wellage", ["wellage_official", "wellage.official"]),
-    ("정샘물", "JUNGSAEMMOOL", ["jungsaemmool_official", "jungsaemmool"]),
+    ("정샘물", "JUNGSAEMMOOL", ["jsmbeauty_", "jsmbeauty_global", "jungsaemmool_official"]),
     ("에이지투웨니스", "AGE 20'S", ["age20s_official", "age20s"]),
     ("리쥬란", "REJURAN", ["rejuran_official", "rejuran.official", "rejuran"]),
     ("아비브", "Abib", ["abib.official", "abib_official", "abib"]),
